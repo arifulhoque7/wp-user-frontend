@@ -1990,3 +1990,21 @@
     background: rgba(127, 127, 127, .15);
     color: inherit;
 }
+
+/* Upload hint "Only JPG, JPEG…": layouts 1 and 4 print it in #9CA3AF on the #FAFAFA
+   drop zone (2.4:1). A darker gray of the same family reads at 4.6:1 (#1942). */
+.wpuf-frontend.wpuf-form-root form.wpuf-form-add:is(.wpuf-form-layout1, .wpuf-form-layout4) ul.wpuf-form li .wpuf-fields .wpuf-upload-instructions {
+    color: #6B7280;
+}
+
+/* "Save Draft" is a text link 18px tall: an invisible strip above and below makes
+   the tap area 24px without moving the text or the submit button (#1942). */
+.wpuf-frontend.wpuf-form-root #wpuf-post-draft {
+    position: relative;
+}
+
+.wpuf-frontend.wpuf-form-root #wpuf-post-draft::before {
+    content: "";
+    position: absolute;
+    inset: -3px 0;
+}
