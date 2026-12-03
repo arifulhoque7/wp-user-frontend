@@ -259,7 +259,7 @@ const SubscriptionList = () => {
 		<div className="rounded-[10px] border border-solid border-gray-200 bg-white shadow-sm">
 			<div className="flex flex-wrap items-center justify-between gap-3 border-0 border-b border-solid border-gray-200 px-4 py-3">
 				<div className="min-w-0">
-					<h3 className="m-0 text-base font-semibold text-gray-900">{ headerTitle[ currentSubscriptionStatus ] || __( 'Subscriptions', 'wp-user-frontend' ) }</h3>
+					<h2 className="m-0 text-base font-semibold text-gray-900">{ headerTitle[ currentSubscriptionStatus ] || __( 'Subscriptions', 'wp-user-frontend' ) }</h2>
 					<p className="m-0 mt-1 text-sm text-gray-500">
 						{ headerMessage[ currentSubscriptionStatus ] || __( 'Explore and manage all subscriptions in one place', 'wp-user-frontend' ) }
 					</p>
