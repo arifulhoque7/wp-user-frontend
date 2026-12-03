@@ -1,7 +1,7 @@
 /**
  * The builder's save checks (develop's refusals): QA stories 08, 10, 14.
  */
-import { validatePaymentSettings, validateRequiredFields } from './saveValidation';
+import { validatePaymentSettings, validateRequiredFields, validateShortcodeFields } from './saveValidation';
 
 const field = ( template, extra = {} ) => ( { template, id: template, ...extra } );
 
@@ -88,5 +88,21 @@ describe( 'validateFieldMetaKeys', () => {
             { template: 'text_field', is_meta: 'yes', name: 'phone', label: 'Phone' },
             { template: 'repeat_field', is_meta: 'yes', name: 'rows', label: 'Rows', inner_fields: [ { template: 'text_field', is_meta: 'yes', name: 'phone', label: 'Row phone' } ] },
         ] ) ).toBeNull();
+    } );
+} );
+
+describe( 'validateShortcodeFields', () => {
+    test( 'an empty or sample shortcode is refused, also inside a column', () => {
+        const offending = [];
+
+        expect( validateShortcodeFields( [
+            { id: 1, template: 'shortcode', shortcode: '[your_shortcode]' },
+            { id: 2, template: 'column_field', inner_fields: { 'column-1': [ { id: 3, template: 'shortcode', shortcode: '' } ] } },
+        ], offending ) ).toMatch( /Shortcode field/ );
+        expect( offending ).toEqual( [ 1, 3 ] );
+    } );
+
+    test( 'a real shortcode passes', () => {
+        expect( validateShortcodeFields( [ { id: 1, template: 'shortcode', shortcode: '[gallery]' }, { id: 2, template: 'text_field' } ] ) ).toBeNull();
     } );
 } );
