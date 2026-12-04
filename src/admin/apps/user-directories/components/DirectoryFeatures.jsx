@@ -81,15 +81,15 @@ export default function DirectoryFeatures( { draft, options, onChange } ) {
                                 <div key={ index } className="flex items-center gap-2">
                                     <Select className="w-1/2" options={ fieldOptions } value={ row.field || '' } placeholder={ __( 'Field', 'wp-user-frontend' ) } onChange={ ( field ) => setRow( index, { field, value: '' } ) } aria-label={ __( 'Field', 'wp-user-frontend' ) } />
                                     <div className="w-1/2">{ valueControl( row, index ) }</div>
-                                    <button
-                                        type="button"
+                                    <Button
+                                        variant="icon"
+                                        size="xs"
                                         onClick={ () => onChange( { pre_filters: preFilters.filter( ( _, at ) => at !== index ) } ) }
-                                        className="cursor-pointer border-0 bg-transparent p-1 text-gray-400 hover:text-red-600"
                                         /* translators: %d: pre-filter row number */
                                         aria-label={ sprintf( __( 'Remove pre-filter %d', 'wp-user-frontend' ), index + 1 ) }
                                     >
                                         <Trash2 size={ 16 } aria-hidden="true" />
-                                    </button>
+                                    </Button>
                                 </div>
                             ) ) }
                             <div>
