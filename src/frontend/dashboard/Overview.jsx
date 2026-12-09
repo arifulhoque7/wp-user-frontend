@@ -4,7 +4,7 @@
  * recent payments. Data from Dashboard_Overview; each block only when the
  * owner switched it on (the server sends nothing otherwise).
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { __, sprintf } from '@wordpress/i18n';
 import { Avatar, Button, Card, EmptyState, Pill, StatCard, cx, icons } from '@wpuf/frontend-kit';

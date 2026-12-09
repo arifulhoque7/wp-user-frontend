@@ -6,7 +6,7 @@
  * the server prints (Frontend_Form.php, Form_Preview.php), with the same
  * values, and the spacing of paragraphs inside the body.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { __ } from '@wordpress/i18n';
 import cn from './cn';

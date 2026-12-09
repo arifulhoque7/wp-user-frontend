@@ -3,7 +3,7 @@
  * Base model
  *
  * @package WP_User_Frontend
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 
 namespace WeDevs\Wpuf\Platform\Models;
@@ -13,7 +13,7 @@ namespace WeDevs\Wpuf\Platform\Models;
  * attributes, no storage logic. Stores build models (`DataStore::find()`,
  * `query()`); models never read or write the database themselves.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 abstract class Model {
 
@@ -34,7 +34,7 @@ abstract class Model {
     /**
      * Constructor
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int   $id   Id
      * @param array $data Attributes
@@ -47,7 +47,7 @@ abstract class Model {
     /**
      * Id.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return int
      */
@@ -58,7 +58,7 @@ abstract class Model {
     /**
      * One attribute.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string $key     Attribute
      * @param mixed  $default Value when missing
@@ -72,7 +72,7 @@ abstract class Model {
     /**
      * Set one attribute (in memory only).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string $key   Attribute
      * @param mixed  $value Value
@@ -88,7 +88,7 @@ abstract class Model {
     /**
      * Id and attributes as an array.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return array
      */

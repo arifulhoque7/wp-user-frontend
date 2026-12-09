@@ -1,7 +1,7 @@
 /**
  * Small hooks the field components share.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { useEffect, useRef } from '@wordpress/element';
 

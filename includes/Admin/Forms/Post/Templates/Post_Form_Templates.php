@@ -10,7 +10,7 @@ use WeDevs\Wpuf\Platform\Stores\Stores;
  * Admin\Forms\Form_Template, which each template extends.)
  *
  * @since 2.4
- * @since WPUF_SINCE Renamed from Admin\Forms\Post\Templates\Form_Template.
+ * @since 5.0.0 Renamed from Admin\Forms\Post\Templates\Form_Template.
  */
 class Post_Form_Templates {
 
@@ -141,7 +141,7 @@ class Post_Form_Templates {
      * settings and fields, as the template link did (also used by the admin
      * forms REST route, so the React picker stays in the app).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string $template_name Template key
      *

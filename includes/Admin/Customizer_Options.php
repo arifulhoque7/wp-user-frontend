@@ -44,7 +44,7 @@ class Customizer_Options {
      *
      * The option used to be rebuilt on every page view, so existing sites already have it.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return void
      */

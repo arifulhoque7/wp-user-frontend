@@ -7,7 +7,7 @@
  * plain classes (`.wpuf-card`, the rail row, `.wpuf-pagination`, the
  * server's state card) keep their kit.css rules.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { __ } from '@wordpress/i18n';
 import { Button, cx } from './primitives';

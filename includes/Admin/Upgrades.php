@@ -52,7 +52,7 @@ class Upgrades {
      * dbDelta only adds what is missing. When no data upgrade is pending, the stored
      * version moves to the current one.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return void
      */
@@ -76,7 +76,7 @@ class Upgrades {
     /**
      * Whether an upgrade above this installed version has not run yet
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string $installed Installed version.
      *

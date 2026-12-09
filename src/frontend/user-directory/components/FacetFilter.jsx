@@ -6,7 +6,7 @@
  * A choice with no members left (given the other facets) is disabled, as
  * the classic bar. Active facets show as removable chips.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { useEffect, useState } from '@wordpress/element';
 import { __, sprintf } from '@wordpress/i18n';

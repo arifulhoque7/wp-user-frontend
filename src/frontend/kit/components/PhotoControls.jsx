@@ -6,7 +6,7 @@
  * Gravatar / initials or the plain band. The page gets the fresh profile
  * through `onChange`. Without Pro the hero only shows the photos.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { useRef, useState } from '@wordpress/element';
 import { __ } from '@wordpress/i18n';

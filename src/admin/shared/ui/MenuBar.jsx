@@ -15,7 +15,7 @@
  * place. The bar ships its CSS: every screen (and Pro's) builds its own
  * Tailwind sheet, so it must not depend on a utility one of them lacks.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { createPortal, useEffect, useLayoutEffect, useRef, useState } from '@wordpress/element';
 import { __ } from '@wordpress/i18n';

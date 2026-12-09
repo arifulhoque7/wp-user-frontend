@@ -17,7 +17,7 @@
  * - Keyboard: arrows step through every allowed position in page order,
  *   Space / Enter drops, Escape cancels.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { useCallback, useEffect, useMemo, useRef, useState } from '@wordpress/element';
 import { useSelect, useDispatch } from '@wordpress/data';

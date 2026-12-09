@@ -17,7 +17,7 @@ class Admin_Installer {
      * block theme, so a page built one way has to be found when looking the other,
      * or every run publishes another copy of it.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      */
     const USER_DIRECTORY_MARKERS = [ '[wpuf_user_listing', 'wp:wpuf-ud/directory' ];
 
@@ -514,7 +514,7 @@ HTML;
      * settings step, which calls init_pages(). That is idempotent, so it creates
      * only what is still missing and never a second copy of anything made here.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return void
      */
@@ -593,7 +593,7 @@ HTML;
      * Returns an empty array for an unset option, and for a corrupt one that
      * stored a scalar, so the caller can always merge into the result.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string $option_name
      *
@@ -611,7 +611,7 @@ HTML;
      * A setting pointing at a trashed or deleted post is treated as unset, so
      * the caller replaces it rather than keeping a dead reference.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int    $post_id
      * @param string $post_type
@@ -638,7 +638,7 @@ HTML;
      * Used so a re-run points an unset setting at the page the site is already
      * serving instead of publishing a second copy of it.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string|array $marker One or more shortcodes or block tags to look for.
      *                             Any one of them matching is enough, which is what
@@ -691,7 +691,7 @@ HTML;
      * installer idempotent, so running it twice, or running it on a site that
      * has already been set up, does not leave two of every page behind.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string $page_title
      * @param string $post_content
@@ -725,7 +725,7 @@ HTML;
      * form, is reused instead and the filter does not run. Without a listener
      * (free) nothing changes.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array $profile_options The `wpuf_profile` section
      *

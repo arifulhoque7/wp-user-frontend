@@ -2,7 +2,7 @@
  * ShortcodeCopy component — displays a shortcode with a copy-to-clipboard button.
  * Pro gets it through the `wpuf.formsList.shortcodeRender` filter (same props).
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { __ } from '@wordpress/i18n';
 import { COPY_SVG_PATH } from '../utils/constants';

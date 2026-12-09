@@ -3,7 +3,7 @@
  * sending a message (API or canned answer), pending changes with Accept /
  * Reject, checkpoints and restore, and the conversation context the API gets.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { useCallback, useEffect, useRef, useState } from '@wordpress/element';
 import { __ } from '@wordpress/i18n';

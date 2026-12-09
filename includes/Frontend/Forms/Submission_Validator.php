@@ -3,7 +3,7 @@
  * Server-side checks of a form submission
  *
  * @package WP_User_Frontend
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 
 namespace WeDevs\Wpuf\Frontend\Forms;
@@ -20,7 +20,7 @@ use WeDevs\Wpuf\Platform\Stores\Stores;
  * conditional logic may have been hidden, and passive fields (HTML, section
  * breaks, captchas, hidden inputs) have nothing to check.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 class Submission_Validator {
 
@@ -105,7 +105,7 @@ class Submission_Validator {
     /**
      * The first problem with the posted values, '' when there is none.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array $fields  Form fields (settings arrays, as Form::get_fields())
      * @param array $posted  The posted values (unslashed)
@@ -289,7 +289,7 @@ class Submission_Validator {
      * within the field's size limit (`max_size` in kB, 0 = none). An image
      * already attached to the post being edited is never refused.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array  $ids   Posted attachment ids
      * @param array  $field Field settings
@@ -487,7 +487,7 @@ class Submission_Validator {
      * Whether the field's "Read Only" setting is on (the React form's isReadOnly():
      * the builder stores true, older forms "yes" or [ "yes" ], AI templates "no").
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array $field Field settings
      *

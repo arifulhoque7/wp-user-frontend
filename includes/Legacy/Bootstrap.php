@@ -7,12 +7,12 @@ namespace WeDevs\Wpuf\Legacy;
  * Settings form posting to options.php, the classic Tools import (admin-ajax)
  * and its JSON upload. Hooked on admin_init by Admin\Ui_Switch (ADR 0010).
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 class Bootstrap {
 
     /**
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return void
      */
@@ -66,7 +66,7 @@ class Bootstrap {
      * Develop's frontend (shortcodes, form submission, login, registration,
      * account, dashboard, payment page) for a site on the classic UI.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return Frontend\Frontend
      */
@@ -92,7 +92,7 @@ class Bootstrap {
     /**
      * Develop's frontend admin-ajax actions for a site on the classic UI.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return Frontend\Ajax
      */
@@ -107,7 +107,7 @@ class Bootstrap {
      * Develop's free field types (develop's Field_Manager) in place of the new UI's
      * (wpuf_form_fields, first, so Pro and add-ons still add or replace theirs).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array $fields Field type => field object
      *

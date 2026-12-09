@@ -227,7 +227,7 @@ class Frontend_Dashboard {
      * A Delete link of the classic list (`?action=del`, bookmarked or from an
      * old page) is still handled first, with the same rules.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array $attributes Shortcode attributes
      *
@@ -278,7 +278,7 @@ class Frontend_Dashboard {
     /**
      * The React app renderer.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return Renderer
      */
@@ -289,7 +289,7 @@ class Frontend_Dashboard {
     /**
      * The dashboard list data and actions.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return Dashboard_Service
      */

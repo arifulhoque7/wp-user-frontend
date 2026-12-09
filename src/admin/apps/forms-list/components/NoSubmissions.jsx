@@ -2,7 +2,7 @@
  * "No submissions yet" of a post form (Overview, Submissions): where the
  * form is shown, or add it to a new page / copy its shortcode.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { useEffect, useState } from '@wordpress/element';
 import { __, sprintf } from '@wordpress/i18n';

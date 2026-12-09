@@ -2,7 +2,7 @@
  * User Frontend > Tools: admin app route `#/tools` (Admin\Screens\Tools), on
  * the shared components and `wpuf/v1/admin/tools/*`.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { createRoot } from '@wordpress/element';
 import { WpufProviders } from '@wpuf/components';

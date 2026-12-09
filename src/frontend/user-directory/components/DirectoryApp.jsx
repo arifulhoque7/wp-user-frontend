@@ -5,7 +5,7 @@
  * history entries (Back / Forward work), typing a search and switching a
  * profile tab only replace the current entry.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { useDispatch, useSelect } from '@wordpress/data';
 import { useCallback, useEffect, useRef } from '@wordpress/element';

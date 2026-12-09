@@ -3,7 +3,7 @@
  * after a pause) and keep the picked ones as chips. Stored as develop's
  * `{ id, name, username, avatar }` objects.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { useEffect, useId, useRef, useState } from '@wordpress/element';
 import { __, sprintf } from '@wordpress/i18n';

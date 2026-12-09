@@ -6,7 +6,7 @@
  * sit (centred, sidebar beside the tabs, banner) and how contact and
  * social links show. The card's data shows while the rest loads.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { useEffect, useRef, useState } from '@wordpress/element';
 import { __, _n, sprintf } from '@wordpress/i18n';

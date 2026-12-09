@@ -3,7 +3,7 @@
  * large screens), Regenerate and Edit with Builder (develop's
  * FormSuccessStage.vue).
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { __, _n, sprintf } from '@wordpress/i18n';
 import { useEffect, useRef, useState } from '@wordpress/element';

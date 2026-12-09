@@ -9,7 +9,7 @@
  * registration login line). The parent owns the state (useForm) and the
  * submit.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { useCallback, useRef, useState } from '@wordpress/element';
 import { __, sprintf } from '@wordpress/i18n';

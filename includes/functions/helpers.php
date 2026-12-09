@@ -6,7 +6,7 @@
  * function keeps its name.
  *
  * @package WP_User_Frontend
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 
 use WeDevs\Wpuf\Encryption_Helper;
@@ -214,7 +214,7 @@ function wpuf_get_client_ip() {
  *
  * @since 2.5.8
  * @since 2.5.29 param $nonce added
- * @since WPUF_SINCE $nonce is ignored: a fresh nonce is made for every token
+ * @since 5.0.0 $nonce is ignored: a fresh nonce is made for every token
  *
  * @param string $id
  * @param string $nonce Kept for backward compatibility, not used.
@@ -325,7 +325,7 @@ function wpuf_decryption( $id, $nonce = null ) {
  * Start of the grace window for old-format tokens: the first request after
  * the update. Set once, never moved.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  *
  * @return int Unix time.
  */
@@ -346,7 +346,7 @@ add_action( 'init', 'wpuf_legacy_token_window_start' );
  * Whether old-format tokens (links and forms issued before the update) are
  * still accepted.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  *
  * @return bool
  */
@@ -405,10 +405,10 @@ function wpuf_ini_get_byte( $val ) {
  *
  * @return string|int
  *
- * @deprecated WPUF_SINCE Not used by WP User Frontend any more; kept as public API.
+ * @deprecated 5.0.0 Not used by WP User Frontend any more; kept as public API.
  */
 function wpuf_max_upload_size() {
-    _deprecated_function( __FUNCTION__, 'WPUF_SINCE' );
+    _deprecated_function( __FUNCTION__, '5.0.0' );
 
     $post_max_size       = ini_get( 'post_max_size' );
     $upload_max_filesize = ini_get( 'upload_max_filesize' );
@@ -489,10 +489,10 @@ function wpuf_wp_timezone() {
  *
  * @return string
  *
- * @deprecated WPUF_SINCE Not used by WP User Frontend any more; kept as public API.
+ * @deprecated 5.0.0 Not used by WP User Frontend any more; kept as public API.
  */
 function wpuf_timezone_string() {
-    _deprecated_function( __FUNCTION__, 'WPUF_SINCE' );
+    _deprecated_function( __FUNCTION__, '5.0.0' );
 
     if ( function_exists( 'wp_timezone_string' ) ) {
         return wp_timezone_string();
@@ -528,10 +528,10 @@ function wpuf_timezone_string() {
  *
  * @return string
  *
- * @deprecated WPUF_SINCE Not used by WP User Frontend any more; kept as public API.
+ * @deprecated 5.0.0 Not used by WP User Frontend any more; kept as public API.
  */
 function wpuf_pagination( $total_items, $per_page, $pagination_args = [] ) {
-    _deprecated_function( __FUNCTION__, 'WPUF_SINCE' );
+    _deprecated_function( __FUNCTION__, '5.0.0' );
 
     $pagenum = isset( $_GET['pagenum'] ) ? absint( $_GET['pagenum'] ) : 1;
     $num_of_pages = ceil( $total_items / $per_page );
@@ -593,7 +593,7 @@ function wpuf_include_once( $file_location ) {
  * and the `wp_rest` nonce (sent as `X-WP-Nonce`). The classic scripts get it
  * in their localized objects (`rest`), so every request goes through REST.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  *
  * @return array root, nonce
  */
@@ -609,7 +609,7 @@ function wpuf_rest_script_data() {
  * nonce and returns the fetch promise: for the inline scripts of the admin
  * notices, which print on any admin screen without the `wpuf-rest` script.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  *
  * @param string $path Route under `wpuf/v1/`, e.g. `admin/notices/review/dismiss`
  * @param array  $data JSON body
@@ -645,10 +645,10 @@ function wpuf_rest_post_js( $path, array $data = [] ) {
  *
  * @param int $post_id Post id
  *
- * @deprecated WPUF_SINCE Not used by WP User Frontend any more; kept as public API.
+ * @deprecated 5.0.0 Not used by WP User Frontend any more; kept as public API.
  */
 function wpuf_upload_attachment( $post_id ) {
-    _deprecated_function( __FUNCTION__, 'WPUF_SINCE' );
+    _deprecated_function( __FUNCTION__, '5.0.0' );
 
     // phpcs:ignore WordPress.Security.NonceVerification.Missing -- nonce is verified by the submit/draft handler that calls this.
     if ( ! isset( $_FILES['wpuf_post_attachments'] ) ) {
@@ -743,10 +743,10 @@ function wpuf_text( $args = [] ) {
  *
  * @return bool
  *
- * @deprecated WPUF_SINCE Not used by WP User Frontend any more; kept as public API.
+ * @deprecated 5.0.0 Not used by WP User Frontend any more; kept as public API.
  */
 function wpuf_is_license_expired() {
-    _deprecated_function( __FUNCTION__, 'WPUF_SINCE' );
+    _deprecated_function( __FUNCTION__, '5.0.0' );
 
     $remote_addr = isset( $_SERVER['REMOTE_ADDR'] ) ? sanitize_text_field( wp_unslash( $_SERVER['REMOTE_ADDR'] ) ) : '';
 
@@ -779,10 +779,10 @@ function wpuf_is_license_expired() {
  *
  * @param string $status Post status
  *
- * @deprecated WPUF_SINCE Not used by WP User Frontend any more; kept as public API.
+ * @deprecated 5.0.0 Not used by WP User Frontend any more; kept as public API.
  */
 function wpuf_admin_post_status( $status ) {
-    _deprecated_function( __FUNCTION__, 'WPUF_SINCE' );
+    _deprecated_function( __FUNCTION__, '5.0.0' );
 
     $fontcolor = '#000';
     $title = '';
@@ -810,10 +810,10 @@ function wpuf_admin_post_status( $status ) {
  *
  * @return string
  *
- * @deprecated WPUF_SINCE Not used by WP User Frontend any more; kept as public API.
+ * @deprecated 5.0.0 Not used by WP User Frontend any more; kept as public API.
  */
 function wpuf_get_pro_icon() {
-    _deprecated_function( __FUNCTION__, 'WPUF_SINCE' );
+    _deprecated_function( __FUNCTION__, '5.0.0' );
 
     return WPUF_ASSET_URI . '/images/pro-badge.svg';
 }
@@ -823,10 +823,10 @@ function wpuf_get_pro_icon() {
  *
  * @param mixed $data Value
  *
- * @deprecated WPUF_SINCE The settings screen is React; prints nothing.
+ * @deprecated 5.0.0 The settings screen is React; prints nothing.
  */
 function wpuf_pre( $data = null ) {
-    _deprecated_function( __FUNCTION__, 'WPUF_SINCE' );
+    _deprecated_function( __FUNCTION__, '5.0.0' );
     // phpcs:ignore WordPress.PHP.DevelopmentFunctions.error_log_print_r -- the helper's job.
     echo '<pre>' . esc_html( print_r( $data, true ) ) . '</pre>';
 }
@@ -836,10 +836,10 @@ function wpuf_pre( $data = null ) {
  *
  * @param array $args Field arguments
  *
- * @deprecated WPUF_SINCE The settings screen is React; prints nothing.
+ * @deprecated 5.0.0 The settings screen is React; prints nothing.
  */
 function wpuf_settings_multiselect( $args = null ) {
-    _deprecated_function( __FUNCTION__, 'WPUF_SINCE' );
+    _deprecated_function( __FUNCTION__, '5.0.0' );
 }
 
 /**
@@ -847,10 +847,10 @@ function wpuf_settings_multiselect( $args = null ) {
  *
  * @param array $args Field arguments
  *
- * @deprecated WPUF_SINCE The settings screen is React; prints nothing.
+ * @deprecated 5.0.0 The settings screen is React; prints nothing.
  */
 function wpuf_settings_password_preview( $args = null ) {
-    _deprecated_function( __FUNCTION__, 'WPUF_SINCE' );
+    _deprecated_function( __FUNCTION__, '5.0.0' );
 }
 
 /**
@@ -858,10 +858,10 @@ function wpuf_settings_password_preview( $args = null ) {
  *
  * @param array $args Field arguments
  *
- * @deprecated WPUF_SINCE The settings screen is React; prints nothing.
+ * @deprecated 5.0.0 The settings screen is React; prints nothing.
  */
 function wpuf_render_login_layout_field( $args = null ) {
-    _deprecated_function( __FUNCTION__, 'WPUF_SINCE' );
+    _deprecated_function( __FUNCTION__, '5.0.0' );
 }
 
 /**
@@ -869,10 +869,10 @@ function wpuf_render_login_layout_field( $args = null ) {
  *
  * @param array $args Field arguments
  *
- * @deprecated WPUF_SINCE The settings screen is React; prints nothing.
+ * @deprecated 5.0.0 The settings screen is React; prints nothing.
  */
 function wpuf_ai_api_key_field( $args = null ) {
-    _deprecated_function( __FUNCTION__, 'WPUF_SINCE' );
+    _deprecated_function( __FUNCTION__, '5.0.0' );
 }
 
 /**
@@ -880,10 +880,10 @@ function wpuf_ai_api_key_field( $args = null ) {
  *
  * @param array $args Field arguments
  *
- * @deprecated WPUF_SINCE The settings screen is React; prints nothing.
+ * @deprecated 5.0.0 The settings screen is React; prints nothing.
  */
 function wpuf_ai_temperature_field( $args = null ) {
-    _deprecated_function( __FUNCTION__, 'WPUF_SINCE' );
+    _deprecated_function( __FUNCTION__, '5.0.0' );
 }
 
 /**
@@ -891,10 +891,10 @@ function wpuf_ai_temperature_field( $args = null ) {
  *
  * @param array $args Field arguments
  *
- * @deprecated WPUF_SINCE The settings screen is React; prints nothing.
+ * @deprecated 5.0.0 The settings screen is React; prints nothing.
  */
 function wpuf_render_login_settings_section_header( $args = null ) {
-    _deprecated_function( __FUNCTION__, 'WPUF_SINCE' );
+    _deprecated_function( __FUNCTION__, '5.0.0' );
 }
 
 /**
@@ -902,10 +902,10 @@ function wpuf_render_login_settings_section_header( $args = null ) {
  *
  * @param mixed $form Field arguments
  *
- * @deprecated WPUF_SINCE The settings screen is React; prints nothing.
+ * @deprecated 5.0.0 The settings screen is React; prints nothing.
  */
 function wpuf_settings_field_profile( $form = null ) {
-    _deprecated_function( __FUNCTION__, 'WPUF_SINCE' );
+    _deprecated_function( __FUNCTION__, '5.0.0' );
 }
 
 /**
@@ -925,7 +925,7 @@ function wpuf_settings_field_profile( $form = null ) {
  * reads the template.
  *
  * @since 4.3.14
- * @since WPUF_SINCE Handles braces written as HTML entities.
+ * @since 5.0.0 Handles braces written as HTML entities.
  *
  * @param string $value
  *
@@ -969,7 +969,7 @@ function wpuf_neutralize_template_delimiters( $value ) {
  * 'info': Informational messages.
  * 'debug': Debug-level messages.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  *
  * @param string          $message  The message to log.
  * @param string          $level    The log level. Default 'info'.
@@ -999,7 +999,7 @@ function wpuf_log( $message, $level = 'info', $log_file = null ) {
 /**
  * Trigger logging cleanup using the logging class.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  *
  * @return void
  */

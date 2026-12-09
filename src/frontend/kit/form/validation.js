@@ -4,7 +4,7 @@
  * counts. Messages are the ones the classic form shows; the server
  * validates everything again (frontend-react-architecture.md 5.3).
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { applyFilters } from '@wordpress/hooks';
 import { __, sprintf } from '@wordpress/i18n';

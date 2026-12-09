@@ -3,7 +3,7 @@
  * Pack editor schema
  *
  * @package WP_User_Frontend
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 
 namespace WeDevs\Wpuf\Admin\Subscriptions;
@@ -17,7 +17,7 @@ use WeDevs\Wpuf\Frontend\Payment;
  * the third-party CPT options filter. Read by the React subscriptions screen
  * (`enqueue_admin_scripts()`) and the classic pack metabox.
  *
- * @since WPUF_SINCE Moved out of Admin_Subscription, which keeps the hooks and delegates.
+ * @since 5.0.0 Moved out of Admin_Subscription, which keeps the hooks and delegates.
  */
 class Pack_Fields {
 
@@ -29,7 +29,7 @@ class Pack_Fields {
     protected $admin;
 
     /**
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param Admin_Subscription $admin The facade.
      */

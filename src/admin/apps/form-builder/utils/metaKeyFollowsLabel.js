@@ -4,6 +4,6 @@
  * template fields are never in it, so a label edit keeps their key; a key
  * typed by hand takes the field out.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 export const metaKeyFollowsLabel = new Set();

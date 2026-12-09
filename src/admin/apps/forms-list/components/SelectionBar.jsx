@@ -4,7 +4,7 @@
  * action of the tab (develop's actions: Move to trash; on Trash, Restore and
  * Delete Permanently) and Clear. Shown only while rows are selected.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { __, _n, sprintf } from '@wordpress/i18n';
 import { Button } from '@wpuf/components';

@@ -146,7 +146,7 @@ class Dashboard_Metabox {
     /**
      * Get the latest WP User Frontend posts from the weDevs blog RSS feed
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string $body RSS XML.
      *

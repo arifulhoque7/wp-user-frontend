@@ -49,7 +49,7 @@ class Frontend {
      * (`wpuf-frontend-runtime-style`) is queued or printed without them:
      * the kit components are styled by both.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return void
      */
@@ -80,7 +80,7 @@ class Frontend {
     /**
      * The React or classic decision for this request.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return \WeDevs\Wpuf\Frontend\Renderer
      */
@@ -91,7 +91,7 @@ class Frontend {
     /**
      * Whether this request is the pay page's React checkout.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param \WP_Post|null $post The queried page
      *
@@ -107,7 +107,7 @@ class Frontend {
      * Whether this request's `[wpuf-login]` screen renders as an app (the
      * logged-in view and a theme-overridden screen stay classic).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return bool
      */
@@ -124,7 +124,7 @@ class Frontend {
      * the classic bundle; a form the render-time filter sends back to classic
      * gets the bundle from enqueue_on_shortcode_render().
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return bool
      */
@@ -551,7 +551,7 @@ class Frontend {
      * style tag, as the setting says (the old output line had been commented
      * out since 2018, so the setting did nothing). Only when it has a value.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return void
      */

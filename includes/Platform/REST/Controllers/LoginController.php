@@ -3,7 +3,7 @@
  * REST: the `[wpuf-login]` screens (log in, lost password, reset password)
  *
  * @package WP_User_Frontend
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 
 namespace WeDevs\Wpuf\Platform\REST\Controllers;
@@ -27,7 +27,7 @@ use WP_REST_Server;
  * (`wpuf_login_action`, `wpuf_lost_pass`, `wpuf_reset_pass`) are checked
  * by Simple_Login as for the classic post.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 class LoginController extends RestController {
 
@@ -53,7 +53,7 @@ class LoginController extends RestController {
     private $limiter;
 
     /**
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param Simple_Login $login   The login handler
      * @param Rate_Limit   $limiter Rate limiter
@@ -77,7 +77,7 @@ class LoginController extends RestController {
     /**
      * Visitors only.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return true|WP_Error
      */
@@ -88,7 +88,7 @@ class LoginController extends RestController {
     /**
      * POST /login: `{ redirect }` once logged in.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param WP_REST_Request $request Request
      *
@@ -119,7 +119,7 @@ class LoginController extends RestController {
      * fields). `{ redirect }` once signed in; on failure the error carries
      * `twofa`, the step still pending (empty: log in again).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param WP_REST_Request $request Request
      *
@@ -144,7 +144,7 @@ class LoginController extends RestController {
      * than one (`wpuf_2fa_selector_token`, `wpuf_2fa_method`). `{ twofa }`
      * with the code step once the challenge is issued.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param WP_REST_Request $request Request
      *
@@ -169,7 +169,7 @@ class LoginController extends RestController {
     /**
      * The two-factor step this request left pending.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return array
      */
@@ -182,7 +182,7 @@ class LoginController extends RestController {
     /**
      * `{ twofa, message }`: the step to show next, with its prompt.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array $step pending_step()
      *
@@ -202,7 +202,7 @@ class LoginController extends RestController {
     /**
      * `{ redirect }` on this site.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string $redirect Where to go
      *
@@ -216,7 +216,7 @@ class LoginController extends RestController {
      * POST /login/lost-password: `{ message }` once the request is done.
      * The answer is the same whether an account matches or not.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param WP_REST_Request $request Request
      *
@@ -244,7 +244,7 @@ class LoginController extends RestController {
      * POST /login/reset-password: `{ redirect }` (the login form with the
      * "password reset" notice) once the new password is set.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param WP_REST_Request $request Request
      *
@@ -267,7 +267,7 @@ class LoginController extends RestController {
      * own request data (Simple_Login unslashes them). Passwords are passed
      * as sent: no cleaning that could change them.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param WP_REST_Request $request Request
      *
@@ -292,7 +292,7 @@ class LoginController extends RestController {
      * The errors Simple_Login collected, as one error: the first message,
      * every message in `data.errors`.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array|null $twofa The pending two-factor step, for the 2FA routes
      *
@@ -321,7 +321,7 @@ class LoginController extends RestController {
     /**
      * The answer once the rate limit is reached.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return WP_Error
      */

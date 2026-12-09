@@ -19,7 +19,7 @@ const TONES = {
  * the label scale (14px medium title, 14px text). Replaces the old left-bar
  * yellow / amber / green boxes.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  *
  * @param {Object}  props
  * @param {string}  [props.tone]      info|success|warning|error (default info).

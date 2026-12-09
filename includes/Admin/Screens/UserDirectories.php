@@ -3,7 +3,7 @@
  * User Directories screen
  *
  * @package WP_User_Frontend
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 
 namespace WeDevs\Wpuf\Admin\Screens;
@@ -18,14 +18,14 @@ use WeDevs\Wpuf\Platform\UserDirectory\DirectoryService;
  * hands its load and render to the screen registry; a classic site keeps
  * develop's page (Ui_Switch).
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 class UserDirectories extends Screen {
 
     /**
      * Menu slug
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return string
      */
@@ -36,7 +36,7 @@ class UserDirectories extends Screen {
     /**
      * The menu page's capability (develop).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return string
      */
@@ -47,7 +47,7 @@ class UserDirectories extends Screen {
     /**
      * The admin app routes.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return array[]
      */
@@ -130,7 +130,7 @@ class UserDirectories extends Screen {
     /**
      * The old page opens the list route.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return string
      */
@@ -141,7 +141,7 @@ class UserDirectories extends Screen {
     /**
      * Assets of the app routes.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return void
      */
@@ -171,7 +171,7 @@ class UserDirectories extends Screen {
     /**
      * What the routes need up front (directories load from REST).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return array
      */

@@ -14,7 +14,7 @@ namespace WeDevs\Wpuf\TwoFactor;
  * See `docs/2fa-framework-generalization.md` for the design rationale
  * and `docs/2fa-extending.md` for a worked example.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 interface Method_Interface {
 

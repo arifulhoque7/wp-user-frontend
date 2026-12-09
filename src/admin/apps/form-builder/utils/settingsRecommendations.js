@@ -3,7 +3,7 @@
  * settings). They mirror the submit engine: Admin\Forms\Form::is_charging_enabled()
  * and guest posting in Post_Form_Handler.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { __ } from '@wordpress/i18n';
 

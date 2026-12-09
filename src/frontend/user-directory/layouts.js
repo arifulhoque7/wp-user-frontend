@@ -5,7 +5,7 @@
  * card shows. user-directory.css styles these classes only, so a new
  * layout is one entry here.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 
 const CARD_LINES = [ 'email', 'website', 'phone' ];

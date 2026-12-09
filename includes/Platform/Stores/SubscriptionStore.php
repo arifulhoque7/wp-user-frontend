@@ -3,7 +3,7 @@
  * Subscription pack store
  *
  * @package WP_User_Frontend
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 
 namespace WeDevs\Wpuf\Platform\Stores;
@@ -22,7 +22,7 @@ use WP_REST_Request;
  * classic pack editor. Each path keeps the values and hook order it had, so
  * stored bytes do not change; the writes now live in one place.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 class SubscriptionStore implements DataStore {
 
@@ -36,7 +36,7 @@ class SubscriptionStore implements DataStore {
     /**
      * Whether an id belongs to a subscription pack.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int $id Post id
      *
@@ -49,7 +49,7 @@ class SubscriptionStore implements DataStore {
     /**
      * Whether the id is a subscription pack (DataStore).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int $id Id
      *
@@ -63,7 +63,7 @@ class SubscriptionStore implements DataStore {
      * A pack with its meta as `Admin\Subscription::get_subscription_meta()`
      * returns it (DataStore). Read only.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int $id Pack id
      *
@@ -85,7 +85,7 @@ class SubscriptionStore implements DataStore {
     /**
      * A pack as a model (DataStore).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int $id Pack id
      *
@@ -100,7 +100,7 @@ class SubscriptionStore implements DataStore {
     /**
      * Packs as models (DataStore).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array $args Query args
      *
@@ -113,7 +113,7 @@ class SubscriptionStore implements DataStore {
     /**
      * Number of packs matching the args (DataStore).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array $args Query args
      *
@@ -127,7 +127,7 @@ class SubscriptionStore implements DataStore {
      * Keep only term ids from a submitted list, leaving each id's type as sent
      * so stored values keep the shape the screen has always written.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param mixed $ids Submitted ids
      *
@@ -152,7 +152,7 @@ class SubscriptionStore implements DataStore {
      * Create or update a pack from the React screen's `subscription` payload.
      * The caller has checked the id (an existing pack) and the name (no `#`).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array           $subscription Payload (`ID`, post fields, `meta_value`)
      * @param WP_REST_Request $request      Request, handed to the hooks (term ids
@@ -288,7 +288,7 @@ class SubscriptionStore implements DataStore {
      * The app shows them under "More options" and sends their inputs back on
      * save (`extra`), so those fields keep working.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int $id Pack id (0: new)
      *
@@ -340,7 +340,7 @@ class SubscriptionStore implements DataStore {
      * Change one post field of a pack from the list screens (status toggle).
      * Only fields and values allowed by `wpuf_subscription_single_row_fields`.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int             $id      Pack id (an existing pack)
      * @param string          $row     Post field
@@ -355,7 +355,7 @@ class SubscriptionStore implements DataStore {
          * Post fields a single-row subscription edit may change, with the
          * values each accepts. The list screens only toggle the status.
          *
-         * @since WPUF_SINCE
+         * @since 5.0.0
          *
          * @param array $fields Field name => allowed values.
          */
@@ -391,7 +391,7 @@ class SubscriptionStore implements DataStore {
      * ordered by `_sort_order` with their meta in `meta_value`; a pack
      * without a sort order gets 1 stored on the way.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array $args get_posts() arguments on top of the defaults
      *
@@ -427,7 +427,7 @@ class SubscriptionStore implements DataStore {
     /**
      * Packs per post status (auto-drafts left out) plus `all` (trash left out).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return array status => count
      */
@@ -451,7 +451,7 @@ class SubscriptionStore implements DataStore {
     /**
      * Packs of one status, or every pack ('all'), as the pack class counted them.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string $status Post status or 'all'
      *
@@ -470,7 +470,7 @@ class SubscriptionStore implements DataStore {
     /**
      * Delete a pack for good.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int $id Pack id
      *
@@ -487,7 +487,7 @@ class SubscriptionStore implements DataStore {
     /**
      * Delete every pack for good, any status, trash included (Tools > Delete Forms).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return int Packs deleted
      */
@@ -507,7 +507,7 @@ class SubscriptionStore implements DataStore {
      * Give every pack without a usable `_sort_order` (missing, empty or <= 0)
      * the default order 1 (the one-off migration Admin_Subscription runs).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return int Packs updated
      */
@@ -647,7 +647,7 @@ class SubscriptionStore implements DataStore {
     /**
      * One meta value of a pack as stored (get_post_meta() single).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int    $pack_id Pack id
      * @param string $key     Meta key
@@ -661,7 +661,7 @@ class SubscriptionStore implements DataStore {
     /**
      * Ids of the published packs.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return int[]
      */
@@ -679,7 +679,7 @@ class SubscriptionStore implements DataStore {
     /**
      * Whether a published pack charges again (recurring).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return bool
      */
@@ -708,7 +708,7 @@ class SubscriptionStore implements DataStore {
      * The packs each published coupon applies to (the first 100 coupons):
      * coupon id => its `_package` meta ('all' or pack ids).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return array
      */
@@ -733,7 +733,7 @@ class SubscriptionStore implements DataStore {
     /**
      * Published packs, as wp_count_posts() counts them (cached).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return int
      */

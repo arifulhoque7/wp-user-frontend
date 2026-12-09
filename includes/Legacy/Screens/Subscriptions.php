@@ -10,14 +10,14 @@ use WeDevs\Wpuf\Legacy\Admin\Subscription_Schema;
  * schema. It talks to the same wpuf/v1/wpuf_subscription REST routes as the
  * new screen (ADR 0010).
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 class Subscriptions {
 
     /**
      * Develop's load step (Menu::subscription_menu_action() + Admin_Subscription listeners).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return void
      */
@@ -35,7 +35,7 @@ class Subscriptions {
     /**
      * Develop's Admin_Subscription::enqueue_admin_scripts().
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return void
      */
@@ -78,7 +78,7 @@ class Subscriptions {
     /**
      * Develop's views/subscriptions.php, with the classic notice.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return void
      */

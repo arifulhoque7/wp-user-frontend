@@ -5,12 +5,12 @@ namespace WeDevs\Wpuf\Legacy\Screens;
 /**
  * Classic Subscribers screen: develop's subscribers list of a pack, copied as it was (ADR 0010).
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 class Subscribers {
 
     /**
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return void
      */
@@ -19,7 +19,7 @@ class Subscribers {
     }
 
     /**
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return void
      */

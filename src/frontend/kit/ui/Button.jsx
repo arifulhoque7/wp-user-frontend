@@ -7,7 +7,7 @@
  * `--primary` and `--secondary` for the buttons the server prints
  * (Renderer.php, templates/unauthorized.php), with the same values.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { forwardRef } from '@wordpress/element';
 import cn from './cn';

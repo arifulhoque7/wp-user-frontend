@@ -6,7 +6,7 @@
  * and tabs come from `wpuf/v1/user-directories/{id}/members`. The newest
  * list request wins (older answers are dropped).
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { createReduxStore, register } from '@wordpress/data';
 import { api } from '@wpuf/frontend-kit';

@@ -2,7 +2,7 @@
  * Totals above the list: income and tax of completed payments, completed
  * and pending counts.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { __ } from '@wordpress/i18n';
 import { SkeletonBar } from '@wpuf/components';

@@ -3,7 +3,7 @@
  * lines among email / website / phone, social links, View Profile). The
  * look comes from the list's layout classes (layouts.js, user-directory.css).
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { __ } from '@wordpress/i18n';
 

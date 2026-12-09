@@ -4,7 +4,7 @@
  *   coupon, subscriber status);
  * - `pill`: round, no border, for cards and headers (module state, plan).
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { cn } from '@wedevs/plugin-ui';
 

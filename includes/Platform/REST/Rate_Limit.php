@@ -3,7 +3,7 @@
  * Transient-backed rate limit for the public frontend REST routes
  *
  * @package WP_User_Frontend
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 
 namespace WeDevs\Wpuf\Platform\REST;
@@ -18,14 +18,14 @@ use WeDevs\Wpuf\Platform\Contracts\Rate_Limiter;
  * `REMOTE_ADDR`: behind a proxy or CDN that hides it, return the real address
  * with the `wpuf_rate_limit_client_address` filter or all guests share one count.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 class Rate_Limit implements Rate_Limiter {
 
     /**
      * Transient prefix.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      */
     const PREFIX = 'wpuf_rl_';
 
@@ -34,7 +34,7 @@ class Rate_Limit implements Rate_Limiter {
      * filterable with `wpuf_rate_limit` under the key `guest_<action>` and
      * `guest_<action>_hour`; a limit of 0 turns it off.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      */
     const GUEST_LIMITS = [
         'submit' => [ 5, 30 ],
@@ -45,7 +45,7 @@ class Rate_Limit implements Rate_Limiter {
      * Whether a visitor who is not signed in may submit or upload once more.
      * Signed-in users are not limited here.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string $action `submit` or `upload`
      *
@@ -65,7 +65,7 @@ class Rate_Limit implements Rate_Limiter {
     /**
      * Whether one more hit on this key is allowed; counts the hit when it is.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string $key    What is limited, e.g. 'submit'
      * @param int    $limit  Hits allowed per window
@@ -105,7 +105,7 @@ class Rate_Limit implements Rate_Limiter {
     /**
      * Who is hitting: the user id, or the client address for a visitor.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return string
      */

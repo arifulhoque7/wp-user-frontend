@@ -3,7 +3,7 @@
  * User directories REST controller
  *
  * @package WP_User_Frontend
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 
 namespace WeDevs\Wpuf\Platform\REST\Controllers;
@@ -21,7 +21,7 @@ use WP_REST_Server;
  * needs `manage_options` (develop), so every route does too. develop's
  * `wpuf/v1/user_directory` routes stay for the classic screen and blocks.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 class UserDirectoriesController extends RestController {
 
@@ -46,7 +46,7 @@ class UserDirectoriesController extends RestController {
     private $store;
 
     /**
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param DirectoryService   $service Directory service
      * @param UserDirectoryStore $store   Directory store
@@ -59,7 +59,7 @@ class UserDirectoriesController extends RestController {
     /**
      * Register routes (only while a User Directory module runs).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return void
      */
@@ -196,7 +196,7 @@ class UserDirectoriesController extends RestController {
     /**
      * A page of directories with the status counts.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param WP_REST_Request $request Request
      *
@@ -227,7 +227,7 @@ class UserDirectoriesController extends RestController {
     /**
      * One directory with its settings.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param WP_REST_Request $request Request
      *
@@ -242,7 +242,7 @@ class UserDirectoriesController extends RestController {
     /**
      * Create a directory.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param WP_REST_Request $request Request
      *
@@ -255,7 +255,7 @@ class UserDirectoriesController extends RestController {
     /**
      * Update a directory.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param WP_REST_Request $request Request
      *
@@ -272,7 +272,7 @@ class UserDirectoriesController extends RestController {
     /**
      * Delete a directory for good.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param WP_REST_Request $request Request
      *
@@ -293,7 +293,7 @@ class UserDirectoriesController extends RestController {
     /**
      * Trash, restore or duplicate (duplicate is Pro's).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param WP_REST_Request $request Request
      *
@@ -361,7 +361,7 @@ class UserDirectoriesController extends RestController {
     /**
      * GET /admin/user-directories/member-count: users the given roles list.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param WP_REST_Request $request Request
      *

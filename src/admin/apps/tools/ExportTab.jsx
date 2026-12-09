@@ -2,7 +2,7 @@
  * Export tab: post forms and registration forms, all or picked ones, saved
  * as the same JSON file the classic page downloads.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { useDispatch, useSelect } from '@wordpress/data';
 import { useEffect, useState } from '@wordpress/element';

@@ -6,7 +6,7 @@
  * function keeps its name.
  *
  * @package WP_User_Frontend
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 
 /**
@@ -221,7 +221,7 @@ function wpuf_is_checkbox_or_toggle_on( $value ) {
  * one as `on`; very old forms stored the class itself), `wpuf-style`
  * otherwise. The layout sheets skip `.wpuf-theme-style` forms.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  *
  * @param mixed $value The stored `use_theme_css` value
  *
@@ -239,7 +239,7 @@ function wpuf_form_style_class( $value ) {
  * Sanitize a price separator: tags removed, spaces kept (a space is a common
  * thousand separator; develop stored the value as entered).
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  *
  * @param mixed $value Posted value
  *
@@ -253,7 +253,7 @@ function wpuf_sanitize_price_separator( $value ) {
  * Sanitize the frontend colour source (Settings > Appearance): one of the three
  * sources, anything else is the plugin's own colours.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  *
  * @param mixed $value Posted value
  *

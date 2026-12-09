@@ -32,7 +32,7 @@ class Ajax {
      * A frontend class as the platform container shares it (the frontend layer's
      * instance when that is loaded), so its constructor hooks are registered once.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string $class_name Class (see Platform\Providers\FrontendServiceProvider)
      *
@@ -50,7 +50,7 @@ class Ajax {
      * An admin service as the admin layer built it, so its constructor hooks are
      * not registered a second time; a new one when the admin layer is not loaded.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string $key        Key in wpuf()->admin
      * @param string $class_name Class to build otherwise

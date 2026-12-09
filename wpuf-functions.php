@@ -194,7 +194,7 @@ add_filter( 'the_content', 'wpuf_show_custom_fields' );
  *
  * @return int
  *
- * @deprecated WPUF_SINCE Not used by WP User Frontend any more; kept as public API.
+ * @deprecated 5.0.0 Not used by WP User Frontend any more; kept as public API.
  */
 
 /*

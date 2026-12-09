@@ -3,7 +3,7 @@
  * DESCRIPTION: (payments on, packs page with its shortcode, payment page, a gateway...), each with
  * DESCRIPTION: its quick action. Only unmet checks show; nothing shows when all are met.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { useCallback, useEffect, useState } from '@wordpress/element';
 import { __, _n, sprintf } from '@wordpress/i18n';

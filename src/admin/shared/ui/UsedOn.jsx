@@ -5,7 +5,7 @@
  * The dialog ends with "Add to a new page" (WordPress's new page screen with
  * the shortcode in it, newPageUrl()).
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { useState } from '@wordpress/element';
 import { __, _n, sprintf } from '@wordpress/i18n';

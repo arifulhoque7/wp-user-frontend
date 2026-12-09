@@ -6,7 +6,7 @@ Donate link: https://tareq.co/donate/
 Tags: frontend post, user directory, membership, user profile, user registration
 Requires at least: 6.6
 Tested up to: 7.2
-Stable tag: 4.3.15
+Stable tag: 5.0.0
 Requires PHP: 8.0
 License: GPLv2
 License URI: https://www.gnu.org/licenses/gpl-2.0.html

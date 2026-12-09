@@ -9,7 +9,7 @@
  * holds (expired, too many tries) sends the visitor back to the password
  * form with the server's message.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { useEffect, useRef, useState } from '@wordpress/element';
 import { __, sprintf } from '@wordpress/i18n';

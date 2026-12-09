@@ -1,7 +1,7 @@
 /**
  * The Comments tab: the member's approved comments on published posts.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { __ } from '@wordpress/i18n';
 import { icons } from '@wpuf/frontend-kit';

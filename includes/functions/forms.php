@@ -8,7 +8,7 @@ use WeDevs\Wpuf\Platform\Stores\Stores;
  * function keeps its name.
  *
  * @package WP_User_Frontend
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 
 /**
@@ -209,10 +209,10 @@ function wpuf_get_form_integrations( $form_id ) {
  *
  * @return bool
  *
- * @deprecated WPUF_SINCE Not used by WP User Frontend any more; kept as public API.
+ * @deprecated 5.0.0 Not used by WP User Frontend any more; kept as public API.
  */
 function wpuf_is_integration_active( $form_id, $integration_id ) {
-    _deprecated_function( __FUNCTION__, 'WPUF_SINCE' );
+    _deprecated_function( __FUNCTION__, '5.0.0' );
 
     $integrations = wpuf_get_form_integrations( $form_id );
 
@@ -497,7 +497,7 @@ function is_wpuf_post_form_builder() {
  *
  * @return bool
  *
- * @deprecated WPUF_SINCE Not used by WP User Frontend any more; kept as public API.
+ * @deprecated 5.0.0 Not used by WP User Frontend any more; kept as public API.
  */
 function is_wpuf_profile_form_builder() {
     $page = isset( $_GET['page'] ) ? sanitize_text_field( wp_unslash( $_GET['page'] ) ) : '';
@@ -583,7 +583,7 @@ function wpuf_show_form_limit_message( $form_id ) {
  * The form preview page's URL when it exists, without creating it (the forms
  * lists' "View in frontend"; get_wpuf_preview_page() creates the page).
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  *
  * @return string URL, or '' before the builder made the page.
  */
@@ -677,7 +677,7 @@ function wpuf_get_editor_buttons( $type = 'rich' ) {
  * picture otherwise. Pro
  * passes its own registration template pictures through it too.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  *
  * @param string $url  Classic picture URL
  * @param string $path Classic picture path on disk
@@ -733,7 +733,7 @@ function wpuf_unset_conditional( $settings ) {
     /**
      * Filters the field templates that get no conditional logic option in the form builder
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array $remove_cond_field Field templates.
      */
@@ -1544,7 +1544,7 @@ function wpuf_get_forms_counts_with_status( $post_type = 'wpuf_forms' ) {
  * tab stored the first form in the list, so a saved value is not a real choice.
  * Clearing it once keeps each site on its Default Post Form after the update.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  *
  * @return void
  */
@@ -1569,7 +1569,7 @@ function wpuf_clear_legacy_submission_form() {
  * Without it, saving the My Account tab stores the first form in the list. Added
  * through the existing filter so the legacy settings file stays untouched.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  *
  * @param array $options My Account settings fields.
  *
@@ -1596,7 +1596,7 @@ add_filter( 'wpuf_options_wpuf_my_account', 'wpuf_submission_form_empty_choice' 
  * Both services return the host the challenge was solved on. A token solved on
  * another site that uses the same keys is refused.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  *
  * @param array $answer Decoded siteverify answer.
  *
@@ -1609,7 +1609,7 @@ function wpuf_captcha_hostname_matches( $answer ) {
     /**
      * Hosts a captcha may be solved on (lower case), for sites served on more than one domain.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array $allowed Host names.
      */

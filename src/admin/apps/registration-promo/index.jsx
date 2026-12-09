@@ -3,7 +3,7 @@
  * #/registration-forms (Admin\Screens\RegistrationPromo), on the shared
  * components. The free registration shortcode, and what Pro adds.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { createRoot, useState } from '@wordpress/element';
 import { __ } from '@wordpress/i18n';

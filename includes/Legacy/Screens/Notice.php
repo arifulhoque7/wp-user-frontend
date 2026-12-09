@@ -9,14 +9,14 @@ use WeDevs\Wpuf\Admin\Ui_Switch;
  * footer, as WP ERP's classic HR pages have (not shown while the site forces
  * the classic screens).
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 class Notice {
 
     /**
      * Put the footer line on this classic page.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string $slug Menu slug
      *
@@ -35,7 +35,7 @@ class Notice {
     /**
      * The footer line.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string $slug Menu slug
      *

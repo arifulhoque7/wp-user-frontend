@@ -3,7 +3,7 @@
  * The admin layer's services, shared in the container
  *
  * @package WP_User_Frontend
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 
 namespace WeDevs\Wpuf\Platform\Providers;
@@ -17,14 +17,14 @@ use WeDevs\Wpuf\Platform\ServiceProvider;
  * Keys are the `wpuf()->admin->{key}` names; the order is the order `Admin` builds them.
  * `admin_installer` is CoreServiceProvider's and `ai_form_handler` AiServiceProvider's.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 class AdminServiceProvider extends ServiceProvider {
 
     /**
      * Admin container key => class.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      */
     const SERVICES = [
         'admin_welcome'         => \WeDevs\Wpuf\Admin\Admin_Welcome::class,
@@ -48,7 +48,7 @@ class AdminServiceProvider extends ServiceProvider {
     /**
      * Share every admin service (no arguments; the constructors add their hooks).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return void
      */
@@ -70,7 +70,7 @@ class AdminServiceProvider extends ServiceProvider {
     /**
      * The class behind an admin container key.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string $key Admin container key
      *

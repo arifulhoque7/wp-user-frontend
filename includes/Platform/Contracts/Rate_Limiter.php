@@ -3,7 +3,7 @@
  * Rate limiter contract
  *
  * @package WP_User_Frontend
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 
 namespace WeDevs\Wpuf\Platform\Contracts;
@@ -12,14 +12,14 @@ namespace WeDevs\Wpuf\Platform\Contracts;
  * Counts requests per actor (user or IP) and key in a time window, for the
  * public REST routes. Resolved from the container by this interface.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 interface Rate_Limiter {
 
     /**
      * Count one request; false once the actor passed the limit.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string $key    What is limited
      * @param int    $limit  Requests allowed in the window
@@ -32,7 +32,7 @@ interface Rate_Limiter {
     /**
      * Who is counted: the user id, or a hash of the IP.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return string
      */

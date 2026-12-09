@@ -3,7 +3,7 @@
  * Data store contract
  *
  * @package WP_User_Frontend
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 
 namespace WeDevs\Wpuf\Platform\Contracts;
@@ -17,14 +17,14 @@ use WeDevs\Wpuf\Platform\Models\Model;
  * values, which one generic create/update could not keep. Stores own all
  * storage access; REST controllers and screens read through them.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 interface DataStore {
 
     /**
      * Whether the id is an entity of this store.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int $id Id
      *
@@ -35,7 +35,7 @@ interface DataStore {
     /**
      * Raw stored data of one entity.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int $id Id
      *
@@ -46,7 +46,7 @@ interface DataStore {
     /**
      * One entity as a model.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int $id Id
      *
@@ -57,7 +57,7 @@ interface DataStore {
     /**
      * Entities as models, newest first unless `orderby` / `order` say otherwise.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array $args `status` (string|string[]), `search`, `per_page` (-1 = all),
      *                    `page`, `orderby`, `order`, plus store specific keys
@@ -69,7 +69,7 @@ interface DataStore {
     /**
      * Number of entities matching the same args as query() (paging ignored).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array $args Query args
      *

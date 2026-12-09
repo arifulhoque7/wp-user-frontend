@@ -18,7 +18,7 @@ namespace WeDevs\Wpuf\TwoFactor;
  *   - `wpuf_2fa_method_disable`   → Method_Interface::reset() after
  *                                   verifying password + current code
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 class Enrollment_Controller {
 

@@ -3,7 +3,7 @@
  * User store
  *
  * @package WP_User_Frontend
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 
 namespace WeDevs\Wpuf\Platform\Stores;
@@ -16,7 +16,7 @@ use WeDevs\Wpuf\Platform\Contracts\DataStore;
  * profile photo (`wpuf_profile_photo`) and the cover photo
  * (`wpuf_cover_photo`), both attachment ids.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 class UserStore implements DataStore {
 
@@ -29,14 +29,14 @@ class UserStore implements DataStore {
     /**
      * Option bumped when users or roles change (the cached directory member counts).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      */
     const COUNTS_VERSION = 'wpuf_ud_counts_version';
 
     /**
      * Whether a user exists.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int $id User id
      *
@@ -49,7 +49,7 @@ class UserStore implements DataStore {
     /**
      * A user (DataStore).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int $id User id
      *
@@ -62,7 +62,7 @@ class UserStore implements DataStore {
     /**
      * A user (DataStore).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int $id User id
      *
@@ -75,7 +75,7 @@ class UserStore implements DataStore {
     /**
      * Users (get_users() arguments).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array $args get_users() arguments
      *
@@ -88,7 +88,7 @@ class UserStore implements DataStore {
     /**
      * How many users match (get_users() arguments).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array $args get_users() arguments
      *
@@ -104,7 +104,7 @@ class UserStore implements DataStore {
      * LIKE on the site's capabilities meta) and its `exclude`; a directory
      * with no roles (or `all`) counts every user of the site.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array[] $sets Key => [ 'roles' => string[], 'exclude' => int[], 'max' => int (<= 0: no cap) ]
      *
@@ -175,7 +175,7 @@ class UserStore implements DataStore {
      * of `all` results) and their profile photos' attachments in one more,
      * so building the rows reads no further rows per member.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array $args WP_User_Query arguments (paging, roles, search, order)
      *
@@ -206,7 +206,7 @@ class UserStore implements DataStore {
      * yes / no / pending) of these users, read in one query (or from the
      * object cache, where transients live when there is one).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param \WP_User[] $users Users
      *
@@ -264,7 +264,7 @@ class UserStore implements DataStore {
     /**
      * Save a Gravatar check (develop's transient).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param \WP_User $user  User
      * @param string   $state yes | no | pending
@@ -279,7 +279,7 @@ class UserStore implements DataStore {
     /**
      * Load the profile photo and cover attachments of these users at once.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param \WP_User[] $users Users (meta already cached)
      *
@@ -304,7 +304,7 @@ class UserStore implements DataStore {
      * Forget the cached directory member counts (a user added, deleted or
      * given other roles).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return void
      */
@@ -315,7 +315,7 @@ class UserStore implements DataStore {
     /**
      * One user meta value as stored (get_user_meta() single).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int    $user_id User id
      * @param string $key     Meta key
@@ -331,7 +331,7 @@ class UserStore implements DataStore {
      * under `wpuf_profile_photo`, avatar / cover fields under their name
      * (0 when none).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int    $user_id  User id
      * @param string $template Field template (avatar, profile_photo, cover_photo)
@@ -346,7 +346,7 @@ class UserStore implements DataStore {
     /**
      * The cover photo attachment id the account header shows (0 when none).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int $user_id User id
      *
@@ -359,7 +359,7 @@ class UserStore implements DataStore {
     /**
      * Store one user meta value.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int    $user_id User id
      * @param string $key     Meta key
@@ -374,7 +374,7 @@ class UserStore implements DataStore {
     /**
      * Remove one user meta value.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int    $user_id User id
      * @param string $key     Meta key
@@ -388,7 +388,7 @@ class UserStore implements DataStore {
     /**
      * The profile photo attachment id (0 when none).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int $user_id User id
      *
@@ -401,7 +401,7 @@ class UserStore implements DataStore {
     /**
      * Set or clear (0) the profile photo.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int $user_id       User id
      * @param int $attachment_id Attachment id, 0 to remove
@@ -419,7 +419,7 @@ class UserStore implements DataStore {
     /**
      * Set or clear (0) the cover photo.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int $user_id       User id
      * @param int $attachment_id Attachment id, 0 to remove
@@ -437,7 +437,7 @@ class UserStore implements DataStore {
     /**
      * Every row of one user meta key (get_user_meta() not single).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int    $user_id User id
      * @param string $key     Meta key
@@ -452,7 +452,7 @@ class UserStore implements DataStore {
      * Users registered since a date and in the period before it (all users,
      * the admin Dashboard members tile).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string $start  Start of this period (GMT, Y-m-d H:i:s)
      * @param string $before Start of the period before (GMT, Y-m-d H:i:s)
@@ -469,7 +469,7 @@ class UserStore implements DataStore {
     /**
      * How many users wait for approval (`wpuf_user_status` pending).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return int
      */
@@ -490,7 +490,7 @@ class UserStore implements DataStore {
     /**
      * Make a user the author of an uploaded photo.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int $attachment_id Attachment id
      * @param int $user_id       User id
@@ -509,7 +509,7 @@ class UserStore implements DataStore {
     /**
      * Keep why a gateway sent the user back, for ten minutes.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int    $user_id User id
      * @param string $reason  What went wrong
@@ -523,7 +523,7 @@ class UserStore implements DataStore {
     /**
      * Why a gateway sent the user back ('' when nothing is kept).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int $user_id User id
      *
@@ -536,7 +536,7 @@ class UserStore implements DataStore {
     /**
      * Forget why a gateway sent the user back.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int $user_id User id
      *

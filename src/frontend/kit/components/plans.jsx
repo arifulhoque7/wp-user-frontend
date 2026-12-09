@@ -9,7 +9,7 @@
  * the classic fields to the page, so Payment_Flow::user_subscription_cancel()
  * and its hooks run as before.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { useRef, useState } from '@wordpress/element';
 import { __, _n, sprintf } from '@wordpress/i18n';

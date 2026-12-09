@@ -3,7 +3,7 @@
  * Billing address fields of the checkout
  *
  * @package WP_User_Frontend
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 
 namespace WeDevs\Wpuf\Frontend\Billing;
@@ -16,12 +16,12 @@ use WeDevs\Wpuf\Data\Country_State;
  * saves them and recalculates the tax over `wpuf/v1/account/billing-address`
  * and copies them into the payment POST (`billing_address[...]`).
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 class Billing_Address {
 
     /**
-     * @since WPUF_SINCE
+     * @since 5.0.0
      */
     public function __construct() {
         add_action( 'wp_enqueue_scripts', [ $this, 'register_plugin_scripts' ] );
@@ -31,7 +31,7 @@ class Billing_Address {
      * The billing data on the pages that load the classic scripts (every page
      * with "Load scripts", else the payment page).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return void
      */
@@ -48,7 +48,7 @@ class Billing_Address {
     /**
      * Localize the classic AJAX script handle with the billing data.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return void
      */
@@ -59,7 +59,7 @@ class Billing_Address {
     /**
      * Print the address fields (the old static entry point).
      *
-     * @deprecated WPUF_SINCE Billing_Address::form()
+     * @deprecated 5.0.0 Billing_Address::form()
      *
      * @param bool $in_checkout Inside the checkout's payment form
      *
@@ -74,7 +74,7 @@ class Billing_Address {
     /**
      * The data billing-address.js reads (`window.wpufBillingAddress`).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return array
      */
@@ -89,7 +89,7 @@ class Billing_Address {
      * Localize a script with the billing data (and the old `ajax_object` name
      * add-ons may still read).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string $handle Script handle
      *
@@ -105,7 +105,7 @@ class Billing_Address {
     /**
      * Print the address fields.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param bool $in_checkout Inside the checkout's payment form: the fields only, in a div
      *

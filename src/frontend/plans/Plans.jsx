@@ -2,7 +2,7 @@
  * `[wpuf_sub_pack]`: the classic list's notices, the user's active pack
  * with its cancel form, the listing hooks' output and the pack cards.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { __, sprintf } from '@wordpress/i18n';
 import { CancelPlanForm, EmptyState, Notice, PlanCard, ServerHtml, icons } from '@wpuf/frontend-kit';

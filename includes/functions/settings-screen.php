@@ -9,7 +9,7 @@
  * never change where or how a setting is stored.
  *
  * @package WP_User_Frontend
- * @since   WPUF_SINCE
+ * @since   5.0.0
  */
 
 if ( ! defined( 'ABSPATH' ) ) {
@@ -24,7 +24,7 @@ if ( ! function_exists( 'wpuf_settings_ia' ) ) {
      * legacy section ids. A tab may pull from more than one section. Tabs and
      * groups are presentational only; storage stays keyed by section id.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return array
      */
@@ -150,7 +150,7 @@ if ( ! function_exists( 'wpuf_settings_ia' ) ) {
          * Sections that have their own dedicated React admin UI and should NOT
          * be surfaced as a tab on the settings screen (e.g. User Directory).
          *
-         * @since WPUF_SINCE
+         * @since 5.0.0
          *
          * @param array $excluded Section ids to exclude from the settings tabs.
          */
@@ -177,7 +177,7 @@ if ( ! function_exists( 'wpuf_settings_ia' ) ) {
          * Pro and modules extend the tab map here (e.g. to register the SMS
          * tab sections or insert new tabs) without forking the React UI.
          *
-         * @since WPUF_SINCE
+         * @since 5.0.0
          *
          * @param array $ia Tab definitions.
          */
@@ -194,7 +194,7 @@ if ( ! function_exists( 'wpuf_settings_modules' ) ) {
      * register no fields), so these flags are only for presentation (e.g.
      * showing an "enable module" prompt versus the real settings).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return array
      */
@@ -212,7 +212,7 @@ if ( ! function_exists( 'wpuf_settings_modules' ) ) {
          *
          * Pro and module bootstraps set their own flag to true here.
          *
-         * @since WPUF_SINCE
+         * @since 5.0.0
          *
          * @param array $modules Module flags.
          */
@@ -226,7 +226,7 @@ if ( ! function_exists( 'wpuf_settings_modules' ) ) {
  * the first and last `$visible` characters, asterisks in between; secrets too
  * short to keep anything hidden become all asterisks.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  *
  * @param string $value   Stored secret.
  * @param int    $visible Characters kept at each end.
@@ -252,7 +252,7 @@ function wpuf_settings_mask_secret( $value, $visible = 2 ) {
  * Whether a submitted secret is just the masked copy sent to the browser,
  * in which case the stored secret must be kept.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  *
  * @param mixed  $incoming Submitted value.
  * @param string $stored   Stored secret.
@@ -269,7 +269,7 @@ function wpuf_settings_is_masked_secret( $incoming, $stored, $visible = 2 ) {
  * React AI panel can re-filter the model dropdown and swap the key field when the
  * provider changes (the legacy screen did this with jQuery).
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  *
  * @param array $data REST settings payload.
  *
@@ -325,7 +325,7 @@ add_filter( 'wpuf_settings_rest_data', 'wpuf_ai_inject_data' );
  * Persist every provider's AI key from the React panel's `extra.ai.keys` so
  * switching providers doesn't lose another provider's saved key.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  *
  * @param array $saved    Saved section values (unused).
  * @param array $incoming Raw section payload (unused).
@@ -370,7 +370,7 @@ add_action( 'wpuf_settings_saved', 'wpuf_ai_persist_keys', 10, 3 );
  * inject the roles, available profile forms and current map on read, and persist
  * the edited map back to `wpuf_profile['roles']` on save (Pro only).
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  *
  * @param array $data REST settings payload.
  *
@@ -422,7 +422,7 @@ add_filter( 'wpuf_settings_rest_data', 'wpuf_profile_roles_inject' );
 /**
  * Persist the Profile-Forms-for-Roles map edited through the React screen.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  *
  * @param array $saved    Saved section values (unused).
  * @param array $incoming Raw section payload (unused).
@@ -470,7 +470,7 @@ add_action( 'wpuf_settings_saved', 'wpuf_profile_roles_save', 10, 3 );
  * screen cannot run. The screen lists them so the admin knows (there is no
  * classic settings screen any more).
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  *
  * @return string[] Readable names, e.g. "Field label (plugin-folder)".
  */

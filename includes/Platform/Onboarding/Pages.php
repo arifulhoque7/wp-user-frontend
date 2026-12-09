@@ -3,7 +3,7 @@
  * Onboarding: page lookups
  *
  * @package WP_User_Frontend
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 
 namespace WeDevs\Wpuf\Platform\Onboarding;
@@ -14,7 +14,7 @@ use WeDevs\Wpuf\Platform\Stores\Stores;
  * Pages of the site as the setup wizard sees them: which page holds a
  * shortcode, the page choices of a step, and keeping a chosen page's shortcode.
  *
- * @since WPUF_SINCE Moved out of Admin\Onboarding, which delegates to it.
+ * @since 5.0.0 Moved out of Admin\Onboarding, which delegates to it.
  */
 class Pages {
 
@@ -24,7 +24,7 @@ class Pages {
      * Used so an unset page setting falls back to a page that exists rather
      * than offering to create another one.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string $tag
      *
@@ -45,7 +45,7 @@ class Pages {
     /**
      * Pages for a wizard dropdown, flagging the ones already holding a shortcode
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string $tag    shortcode tag to look for
      * @param string $marker  what to show in brackets on a page that has it
@@ -77,7 +77,7 @@ class Pages {
      * call, and the WPUF shortcodes are not registered on the wizard screen, so
      * the tag is matched directly instead.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string $content
      * @param string $tag
@@ -95,7 +95,7 @@ class Pages {
     /**
      * Whether a wizard page choice is an existing page (not trashed)
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int|string $page_id Posted page id.
      *
@@ -113,7 +113,7 @@ class Pages {
      * Picking an existing page from the wizard is only useful if the page
      * actually renders the form, so the shortcode is appended when missing.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int    $page_id
      * @param string $tag       shortcode tag to look for
@@ -143,7 +143,7 @@ class Pages {
     /**
      * Whether a page holding the given shortcode already exists
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string $needle
      *

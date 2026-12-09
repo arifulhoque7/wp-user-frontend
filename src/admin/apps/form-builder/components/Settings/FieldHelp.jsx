@@ -4,7 +4,7 @@
  * page post types, the subscription packs a "Mandatory Subscription" form
  * needs, and the payment setup checks (`wpuf/v1/admin/setup/subscriptions`).
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { useEffect, useState } from '@wordpress/element';
 import { useSelect } from '@wordpress/data';

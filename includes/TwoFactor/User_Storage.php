@@ -31,7 +31,7 @@ namespace WeDevs\Wpuf\TwoFactor;
  *     `AUDIT_LIMIT` entries. Each entry: `{ method_id, action, actor_id,
  *     timestamp, context }`.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 class User_Storage {
 
@@ -87,7 +87,7 @@ class User_Storage {
      * the secret is unreadable, and 2FA has to stay on (and fail closed)
      * until an administrator resets it.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int    $user_id   User ID.
      * @param string $method_id Method ID.

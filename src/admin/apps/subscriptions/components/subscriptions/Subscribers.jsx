@@ -7,7 +7,7 @@
  * Transactions list's (header, sort buttons, status badge, gateway mark,
  * skeleton), so the two payment lists read the same.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { useEffect, useState } from '@wordpress/element';
 import { __, sprintf } from '@wordpress/i18n';

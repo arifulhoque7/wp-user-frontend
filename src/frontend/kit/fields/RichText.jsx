@@ -16,7 +16,7 @@
  * The classic markup stays: `div.wpuf-fields.wpuf-rich-validation[data-type=rich]`,
  * the "Insert Photo" button above the editor when the field allows it.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { Suspense, lazy, useEffect, useRef, useState } from '@wordpress/element';
 import { __, sprintf } from '@wordpress/i18n';

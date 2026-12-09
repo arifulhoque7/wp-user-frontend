@@ -251,12 +251,12 @@ class User_Subscription {
      * Delete the subscription pack of the user (a recurring PayPal pack is
      * cancelled at PayPal too).
      *
-     * @deprecated WPUF_SINCE Use \WeDevs\Wpuf\Admin\Subscriptions\User_Profile::remove_user_pack().
+     * @deprecated 5.0.0 Use \WeDevs\Wpuf\Admin\Subscriptions\User_Profile::remove_user_pack().
      *
      * @return void
      */
     public function delete_pack() {
-        _deprecated_function( __METHOD__, 'WPUF_SINCE', '\\WeDevs\\Wpuf\\Admin\\Subscriptions\\User_Profile::remove_user_pack()' );
+        _deprecated_function( __METHOD__, '5.0.0', '\\WeDevs\\Wpuf\\Admin\\Subscriptions\\User_Profile::remove_user_pack()' );
 
         \WeDevs\Wpuf\Admin\Subscriptions\User_Profile::remove_user_pack( $this->user->id );
     }

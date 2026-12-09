@@ -6,7 +6,7 @@
  * With Pro the member changes the profile and cover photo here too, as on
  * the account page (kit PhotoControls).
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { __, sprintf } from '@wordpress/i18n';
 import { Avatar, AvatarPhoto, Button, CoverPhotoActions, Pill, ProfileHero, icons } from '@wpuf/frontend-kit';

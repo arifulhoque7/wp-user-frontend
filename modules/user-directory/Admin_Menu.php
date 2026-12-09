@@ -80,7 +80,7 @@ class Admin_Menu {
      * The page's load step: the screen registry picks the new UI (the admin
      * app route) or the classic page (enqueue_scripts()).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return void
      */
@@ -99,7 +99,7 @@ class Admin_Menu {
     /**
      * The page's render: the screen registry (classic: render_page()).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return void
      */
@@ -118,7 +118,7 @@ class Admin_Menu {
     /**
      * The admin screen registry when it knows this page.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return \WeDevs\Wpuf\Admin\Screens\Registry|null
      */

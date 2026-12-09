@@ -3,7 +3,7 @@
  * FormSuccessStage.vue): session ids, the first summary message, when a reply
  * gets Accept / Reject, the request context and API error messages.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { summaryFieldType } from './fields';
 

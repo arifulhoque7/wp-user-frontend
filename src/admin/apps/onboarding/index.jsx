@@ -5,7 +5,7 @@
  * wpuf/v1/onboarding; each step saves through wpuf/v1/onboarding/{step},
  * which runs the step handler of Platform\Onboarding\Wizard.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { createRoot, useEffect, useState } from '@wordpress/element';
 import { __ } from '@wordpress/i18n';

@@ -3,7 +3,7 @@
  * Promo Pages (free plugin only)
  *
  * @package WP_User_Frontend
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 
 namespace WeDevs\Wpuf\Free;
@@ -20,7 +20,7 @@ use WeDevs\Wpuf\Admin\Forms\Post\Templates\Pro_Form_Preview_Volunteer;
 /**
  * The free plugin's promo pages and menus: Registration Forms and Coupons promos, the Pro banner metabox, the Pro form templates and previews.
  *
- * @since WPUF_SINCE Moved out of Free_Loader (same Pro_Prompt base), which keeps the hooks and delegates.
+ * @since 5.0.0 Moved out of Free_Loader (same Pro_Prompt base), which keeps the hooks and delegates.
  */
 class Promo_Pages extends Pro_Prompt {
 
@@ -32,7 +32,7 @@ class Promo_Pages extends Pro_Prompt {
     protected $loader;
 
     /**
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param Free_Loader $loader The loader.
      */

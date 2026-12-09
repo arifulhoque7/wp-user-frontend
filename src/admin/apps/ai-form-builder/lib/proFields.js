@@ -2,7 +2,7 @@
  * Pro field detection before "Edit with Builder" on a free site, ported from
  * develop's FormSuccessStage.vue (same identifiers, labels and icons).
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 
 const PRO_FIELDS = [

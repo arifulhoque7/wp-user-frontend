@@ -3,7 +3,7 @@
  * view, edit, pay, delete with a confirm), `?pagenum=` honoured and
  * written, the "deleted" notice after a delete.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { useDispatch, useSelect } from '@wordpress/data';
 import { useEffect, useState } from '@wordpress/element';

@@ -3,7 +3,7 @@
  * (FlyHR empty state on the shared EmptyState, develop's texts; registration
  * texts from develop's Pro list).
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { __ } from '@wordpress/i18n';
 import { Button, EmptyState as SharedEmptyState } from '@wpuf/components';

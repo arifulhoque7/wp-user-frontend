@@ -4,7 +4,7 @@
  * output in the classic order, and the coupon field (Pro: packs, and posts when Pro prices them) over
  * Pro's REST routes `coupons/apply|cancel`; the coupon id posts with the form.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { useRef, useState } from '@wordpress/element';
 import { __, sprintf } from '@wordpress/i18n';

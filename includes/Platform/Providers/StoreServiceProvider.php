@@ -3,7 +3,7 @@
  * Form and field stores
  *
  * @package WP_User_Frontend
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 
 namespace WeDevs\Wpuf\Platform\Providers;
@@ -33,14 +33,14 @@ use WeDevs\Wpuf\Platform\UserDirectory\MemberService;
 /**
  * Registers the stores every form, subscription and settings writer goes through.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 class StoreServiceProvider extends ServiceProvider {
 
     /**
      * Register services (once: Stores may register them before the boot).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return void
      */

@@ -3,7 +3,7 @@
  * Setup prerequisites the admin screens point out
  *
  * @package WP_User_Frontend
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 
 namespace WeDevs\Wpuf\Platform\Setup;
@@ -19,7 +19,7 @@ use WeDevs\Wpuf\Platform\Stores\Stores;
  * payments, a plans page, a payment page and a gateway. Read only, except
  * add_page_shortcode() (the "Add shortcode" quick action).
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 class Prerequisites {
 
@@ -54,7 +54,7 @@ class Prerequisites {
     /**
      * Which shortcode each page setting needs.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return array setting => [ 'section' => id, 'tag' => tag, 'shortcode' => '[tag]' ]
      */
@@ -78,7 +78,7 @@ class Prerequisites {
      * with a page builder (their content is not in post_content, so they are
      * never reported as missing a shortcode).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return array { pages: { id: [ tags ] }, builder: [ ids ] }
      */
@@ -118,7 +118,7 @@ class Prerequisites {
     /**
      * Pages made with a page builder that keeps its content in post meta.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return int[]
      */
@@ -128,7 +128,7 @@ class Prerequisites {
          * (meta key => value, '' for any value). Such pages are never reported
          * as missing a shortcode.
          *
-         * @since WPUF_SINCE
+         * @since 5.0.0
          *
          * @param array $markers Meta key => value
          */
@@ -153,7 +153,7 @@ class Prerequisites {
     /**
      * Whether a page shows what a page setting needs.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string $setting Page setting name (PAGE_SHORTCODES)
      * @param int    $page_id Page id
@@ -185,7 +185,7 @@ class Prerequisites {
     /**
      * Append a page setting's shortcode to a page (the "Add shortcode" quick action).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string $setting Page setting name (PAGE_SHORTCODES)
      * @param int    $page_id Page id
@@ -208,7 +208,7 @@ class Prerequisites {
      * quick action (settings section and the field to show there, page id for
      * "Add shortcode" / "Edit page").
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return array[]
      */
@@ -376,7 +376,7 @@ class Prerequisites {
         /**
          * Filters the subscription setup checks shown above the packs list.
          *
-         * @since WPUF_SINCE
+         * @since 5.0.0
          *
          * @param array[] $checks Checks (id, ok, severity, title, description, section, page, setting,
          *                        actions: [ { label, url | route } ])
@@ -389,7 +389,7 @@ class Prerequisites {
      * ticked, registered on this site and set up (PayPal with its client id and
      * secret, Pro Stripe with both keys).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return array id => [ 'label' => string, 'supports_subscription' => bool ]
      */
@@ -418,7 +418,7 @@ class Prerequisites {
      * Whether visitors may create an account (WordPress "Anyone can register",
      * or the network registration setting on multisite).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return bool
      */
@@ -434,7 +434,7 @@ class Prerequisites {
      * Published post forms set to "Mandatory Subscription" whose post type no
      * published pack allows (`_post_type_name[ type ]` unset or 0).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return array[] id, title, type (label)
      */
@@ -497,7 +497,7 @@ class Prerequisites {
     /**
      * Whether a published pack charges again (recurring).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return bool
      */

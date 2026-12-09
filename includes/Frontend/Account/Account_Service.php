@@ -3,7 +3,7 @@
  * The account page's data and actions, scoped to the current user
  *
  * @package WP_User_Frontend
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 
 namespace WeDevs\Wpuf\Frontend\Account;
@@ -23,7 +23,7 @@ use stdClass;
  * the ones `account.php:62-80` applies, so the React rail and the classic
  * sidebar always list the same sections.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 class Account_Service {
 
@@ -31,14 +31,14 @@ class Account_Service {
      * Sections WPUF renders natively in React; every other slug is served as
      * server HTML through `section_html()`.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      */
     const NATIVE = [ 'dashboard', 'edit-profile', 'change-password' ];
 
     /**
      * Lucide icon per core section (the PHP switch of `account.php:87-113`).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      */
     const ICONS = [
         'dashboard'       => 'house',
@@ -54,7 +54,7 @@ class Account_Service {
     /**
      * The sections of the account page, in order, with the rules of `account.php`.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return array[] slug, label, icon, kind ('native' | 'html' | 'posts' | 'subscription'), url, active (default tab)
      */
@@ -103,7 +103,7 @@ class Account_Service {
      * The section the account opens on: the saved "active tab" when it is one
      * of the sections, else the first section.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return string Section slug
      */
@@ -131,7 +131,7 @@ class Account_Service {
      * Posts sections fall back to HTML when a third party hooks the posts
      * table, so its columns still print.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string $slug     Section slug
      * @param bool   $is_posts Whether the slug is an enabled post type
@@ -172,7 +172,7 @@ class Account_Service {
      * Profile there), without the dashboard itself and without Subscription
      * when the tab is off.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return array[] slug, label, url
      */
@@ -209,7 +209,7 @@ class Account_Service {
      * Whether a hook has callbacks other than the plugin's own section
      * renderers (Frontend_Account).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string $hook Hook name
      *
@@ -238,7 +238,7 @@ class Account_Service {
     /**
      * Post types with a section on the page (`cp_on_acc_page`).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return string[]
      */
@@ -251,7 +251,7 @@ class Account_Service {
     /**
      * The account page URL (the current page when the shortcode renders).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return string
      */
@@ -278,7 +278,7 @@ class Account_Service {
      * Whether the current user may change the profile and cover photo from the
      * account header: a Pro feature (the profile and cover photo fields).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return bool
      */
@@ -286,7 +286,7 @@ class Account_Service {
         /**
          * Filters whether the account header offers to change the profile and cover photo.
          *
-         * @since WPUF_SINCE
+         * @since 5.0.0
          *
          * @param bool $editable Pro is active
          */
@@ -296,7 +296,7 @@ class Account_Service {
     /**
      * The current user as the profile header and overview show them.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return array
      */
@@ -346,7 +346,7 @@ class Account_Service {
         /**
          * Filters the profile data the account page shows for the current user.
          *
-         * @since WPUF_SINCE
+         * @since 5.0.0
          *
          * @param array    $profile Profile data
          * @param \WP_User $user    The user
@@ -359,7 +359,7 @@ class Account_Service {
      * payments are on, the billing address when shown. Pro adds its own
      * through the filter.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return array
      */
@@ -407,7 +407,7 @@ class Account_Service {
         /**
          * Filters the stats the account overview shows for the current user.
          *
-         * @since WPUF_SINCE
+         * @since 5.0.0
          *
          * @param array $stats   Stats (id, kind, label, value, detail, section)
          * @param int   $user_id The user
@@ -418,7 +418,7 @@ class Account_Service {
     /**
      * The billing address with the country and state names instead of their codes.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param mixed $address Stored `wpuf_address_fields`
      *
@@ -449,7 +449,7 @@ class Account_Service {
      * The user's social profile links: the `wpuf_social_*` fields hold a user
      * name or a full URL (the User Directory builds the URL the same way).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int $user_id User id
      *
@@ -495,7 +495,7 @@ class Account_Service {
     /**
      * The user's current pack as one stat (`dashboard/subscription.php` facts).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return array
      */
@@ -546,7 +546,7 @@ class Account_Service {
     /**
      * Status counts of the user's posts of one type (the statuses the posts table lists).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string $type    Post type
      * @param int    $user_id User id
@@ -560,7 +560,7 @@ class Account_Service {
     /**
      * One page of the user's posts of a type (the query of `dashboard/posts.php`).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string $type     Post type (must be an enabled section)
      * @param int    $page     Page number
@@ -619,7 +619,7 @@ class Account_Service {
      * One row of the posts table (the account Posts section and the
      * `[wpuf_dashboard]` list share it).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param WP_Post $post Post
      *
@@ -689,7 +689,7 @@ class Account_Service {
      * Whether users may delete their posts from the account page (Settings >
      * Dashboard > "Users can delete post?", as the classic posts table).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return bool
      */
@@ -701,7 +701,7 @@ class Account_Service {
      * The status label `wpuf_show_post_status()` prints, after its
      * `wpuf_show_post_status` filter (as text: the app draws the pill).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string $status Post status
      *
@@ -730,7 +730,7 @@ class Account_Service {
     /**
      * Trash one of the user's posts (the `?action=del` rule of `dashboard/posts.php`).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int $post_id Post id
      *
@@ -765,7 +765,7 @@ class Account_Service {
      * with the arguments `account.php:144` passes), for the sections React
      * does not render itself and for every third-party slug.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string $slug    Section slug
      * @param int    $pagenum Page number the section's template may read
@@ -830,7 +830,7 @@ class Account_Service {
      * without a page load. Per script: src, localized data, inline before /
      * after parts and translations; per sheet: src and inline after part.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array $scripts Script queue before the section rendered
      * @param array $styles  Style queue before the section rendered
@@ -847,7 +847,7 @@ class Account_Service {
     /**
      * Resolve handles with their dependencies in load order and describe each.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param \WP_Dependencies $registry wp_scripts() or wp_styles()
      * @param array            $handles  Newly enqueued handles
@@ -917,7 +917,7 @@ class Account_Service {
     /**
      * Free Edit profile (the body of the old `Frontend_Account::update_profile()`).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array $input first_name, last_name, email, current_password, pass1, pass2 (unslashed)
      *
@@ -1012,7 +1012,7 @@ class Account_Service {
     /**
      * Change password (the body of the old `Frontend_Account::change_password()`).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array $input current_password, pass1, pass2 (unslashed)
      *
@@ -1066,7 +1066,7 @@ class Account_Service {
     /**
      * A validation error that names the field.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string $field   Field name
      * @param string $message Message

@@ -4,7 +4,7 @@
  * fields, a few posts, comments, files, and the custom message of a
  * restricted field. Free shows develop's placeholder pointing at Pro.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { useState } from '@wordpress/element';
 import { __ } from '@wordpress/i18n';

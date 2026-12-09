@@ -2,7 +2,7 @@
  * One setting of the setup page (FlyHR settings row): label and help on the
  * left, the control on the right on wide screens, stacked on narrow ones.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 
 /**

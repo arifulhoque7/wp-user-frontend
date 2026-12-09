@@ -17,7 +17,7 @@ namespace WeDevs\Wpuf\Admin;
  * The switch is a GET request on admin_init:
  * `?wpuf_ui=new|classic&wpuf_ui_screen=<key>&_wpnonce=` (action wpuf_switch_ui).
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 class Ui_Switch {
 
@@ -39,7 +39,7 @@ class Ui_Switch {
      * too) gets develop's common admin files, as develop's Admin did; the
      * classic screens and builders load their own.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return void
      */
@@ -64,7 +64,7 @@ class Ui_Switch {
      * URL that switches the whole site from any admin page and returns to
      * $back (an admin URL; the switch screen otherwise).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string $target new|classic
      * @param string $back   Admin URL to land on
@@ -91,7 +91,7 @@ class Ui_Switch {
      * no classic line of its own (develop's module pages, the screens without a
      * classic version).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string $text Footer text
      *
@@ -122,7 +122,7 @@ class Ui_Switch {
     /**
      * Switchable screens: menu slug => [ key, classic screen class ].
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return array
      */
@@ -163,7 +163,7 @@ class Ui_Switch {
         /**
          * Filters the admin screens that have a classic version (Pro adds its own).
          *
-         * @since WPUF_SINCE
+         * @since 5.0.0
          *
          * @param array $screens menu slug => [ 'key' => string, 'classic' => class name ]
          */
@@ -173,7 +173,7 @@ class Ui_Switch {
     /**
      * The screen entry of a menu slug, null when it has no classic version.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string $slug Menu slug
      *
@@ -193,7 +193,7 @@ class Ui_Switch {
     /**
      * The site's UI: new or classic.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return string
      */
@@ -205,7 +205,7 @@ class Ui_Switch {
          * services read it on `plugins_loaded`, so a filter added later (for
          * example from a theme) changes the admin screens only.
          *
-         * @since WPUF_SINCE
+         * @since 5.0.0
          *
          * @param string $ui new|classic
          */
@@ -219,7 +219,7 @@ class Ui_Switch {
     /**
      * Whether the site runs the classic UI (admin and frontend).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return bool
      */
@@ -230,7 +230,7 @@ class Ui_Switch {
     /**
      * The UI an admin screen opens in.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string $slug Menu slug
      *
@@ -250,7 +250,7 @@ class Ui_Switch {
             /**
              * Filters the UI of one admin screen (classic sites only).
              *
-             * @since WPUF_SINCE
+             * @since 5.0.0
              *
              * @param string $engine new|classic
              * @param string $key    Screen key (settings, post_forms, ...)
@@ -265,7 +265,7 @@ class Ui_Switch {
     /**
      * Whether an admin screen opens classic.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string $slug Menu slug
      *
@@ -278,7 +278,7 @@ class Ui_Switch {
     /**
      * The classic screen object of a slug, built once.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string $slug Menu slug
      *
@@ -305,7 +305,7 @@ class Ui_Switch {
      * URL that switches the site's UI from a screen ('' when the screen has
      * no classic version).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string $slug   Menu slug
      * @param string $target new|classic
@@ -334,7 +334,7 @@ class Ui_Switch {
     /**
      * Save a switch and reload the screen without the switch arguments.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return void
      */
@@ -373,7 +373,7 @@ class Ui_Switch {
         /**
          * Fires after an admin switched the site's UI.
          *
-         * @since WPUF_SINCE
+         * @since 5.0.0
          *
          * @param string $key    Screen key the switch was made from
          * @param string $target new|classic

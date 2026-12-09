@@ -3,7 +3,7 @@
  * AI form builder: provider settings service
  *
  * @package WP_User_Frontend
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 
 namespace WeDevs\Wpuf\AI\Services;
@@ -18,7 +18,7 @@ use WeDevs\Wpuf\Platform\Stores\Stores;
  * lists, settings read and save, model lists. The `wpuf_ai` section is read
  * and written through the settings store; takes plain arguments.
  *
- * @since WPUF_SINCE Moved out of AI\RestController.
+ * @since 5.0.0 Moved out of AI\RestController.
  */
 class Provider_Settings {
 
@@ -47,7 +47,7 @@ class Provider_Settings {
     protected $settings;
 
     /**
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param FormGenerator      $form_generator The provider client.
      * @param SettingsStore|null $settings       The settings store (container default).
@@ -60,7 +60,7 @@ class Provider_Settings {
     /**
      * The stored `wpuf_ai` section, [] when none.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return array
      */
@@ -68,7 +68,7 @@ class Provider_Settings {
      * The stored API key of a provider: the settings screen stores `{provider}_api_key`,
      * the AI settings REST route used to store a single `ai_api_key`; both are read.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array  $settings The `wpuf_ai` option
      * @param string $provider Provider id (openai, anthropic, google)
@@ -90,7 +90,7 @@ class Provider_Settings {
      * Provider, model and whether a key is stored: the one answer to "is AI configured?"
      * for the builder, the forms lists, the AI builder screen and the manager.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return array { @type string $provider ('' when unset) @type string $model ('' when unset)
      *                 @type bool $has_api_key @type bool $configured (provider, model and key present)
@@ -124,7 +124,7 @@ class Provider_Settings {
      * The settings screen only has the masked key, so a masked copy of the
      * stored key means "use the stored one".
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string $api_key  API key (or its masked copy)
      * @param string $provider Provider id
@@ -154,7 +154,7 @@ class Provider_Settings {
     /**
      * The providers and the current one.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return array `[ 'success' => true, 'providers' => [...], 'current_provider' => string ]`
      */
@@ -170,7 +170,7 @@ class Provider_Settings {
      * The integrations available for a form type (installed plugins), filtered
      * through `wpuf_ai_integrations`.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string $form_type post | profile | registration
      *
@@ -263,7 +263,7 @@ class Provider_Settings {
      * Save the AI settings (provider, model, key, temperature, max tokens) and
      * refresh the cached model lists when they are older than an hour.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array $input {
      *     @type string     $provider    Provider id
@@ -351,7 +351,7 @@ class Provider_Settings {
     /**
      * The settings as the screens read them (the key only as "is it set").
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return array `[ 'success' => true, 'settings' => [ provider, model, temperature, max_tokens, has_api_key ] ]`
      */
@@ -374,7 +374,7 @@ class Provider_Settings {
     /**
      * Refresh the model lists of every provider (needs the stored Google key).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return array `[ 'success' => bool, 'message' => string, 'models' => [...] ]`
      */
@@ -408,7 +408,7 @@ class Provider_Settings {
      * Fetch the model lists again from every provider with a saved key (the
      * settings screen's "Fetch latest models", any provider).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return array `[ 'success' => bool, 'message' => string, 'models' => [...] ]`
      */
@@ -442,7 +442,7 @@ class Provider_Settings {
      * A saved provider key changed (any settings screen): the cached model
      * lists belong to the old key, so fetch them again with the new one.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param mixed $old_value Previous `wpuf_ai` value
      * @param mixed $new_value New `wpuf_ai` value
@@ -466,7 +466,7 @@ class Provider_Settings {
     /**
      * The cached model lists.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return array `[ 'success' => true, 'models' => [...] ]`
      */
@@ -480,7 +480,7 @@ class Provider_Settings {
     /**
      * Fetch the model lists again when the cache is missing or older than an hour.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return void
      */

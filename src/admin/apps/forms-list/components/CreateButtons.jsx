@@ -1,7 +1,7 @@
 /**
  * "AI Form Builder" and "Add New" (title row and the no-forms state).
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { __ } from '@wordpress/i18n';
 import { Plus } from 'lucide-react';

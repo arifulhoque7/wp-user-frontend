@@ -51,7 +51,7 @@ class AI_Manager {
     /**
      * Initialize REST API
      *
-     * @since WPUF_SINCE No longer hooked: REST\Manager registers the same
+     * @since 5.0.0 No longer hooked: REST\Manager registers the same
      *                   controller (AiServiceProvider). Kept for direct callers.
      */
     public function init_rest_api() {
@@ -64,7 +64,7 @@ class AI_Manager {
      * frontend page. Nothing reads it there; no longer hooked, kept for callers.
      *
      * @since 4.2.1
-     * @since WPUF_SINCE Does nothing.
+     * @since 5.0.0 Does nothing.
      *
      * @return void
      */
@@ -75,7 +75,7 @@ class AI_Manager {
      * builder screen localizes its own copy; no longer hooked, kept for callers.
      *
      * @since 4.2.1
-     * @since WPUF_SINCE Does nothing.
+     * @since 5.0.0 Does nothing.
      *
      * @param string $hook Admin page hook.
      *

@@ -3,7 +3,7 @@
  * arrow keys, Home and End move and pick). The panel is the caller's:
  * give it `id={ tabsPanelId( idBase, value ) }` and `role="tabpanel"`.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import cn from './cn';
 

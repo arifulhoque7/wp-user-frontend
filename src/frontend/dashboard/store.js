@@ -6,7 +6,7 @@
  * data; other pages, filters and deletes go through DashboardController
  * with the signed shortcode attributes.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { createReduxStore, register } from '@wordpress/data';
 import { __ } from '@wordpress/i18n';

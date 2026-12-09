@@ -3,7 +3,7 @@
  * Platform bootstrap
  *
  * @package WP_User_Frontend
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 
 namespace WeDevs\Wpuf\Platform;
@@ -23,7 +23,7 @@ use WeDevs\Wpuf\Platform\Providers\AiServiceProvider;
  * register_hooks() once on every `Hookable` service, then fires
  * `wpuf_platform_loaded` so Pro (and add-ons) can add their providers.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 class Bootstrap {
 
@@ -58,7 +58,7 @@ class Bootstrap {
     /**
      * Constructor
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param Container $container Platform container
      */
@@ -69,7 +69,7 @@ class Bootstrap {
     /**
      * Free providers, in registration order.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return string[] Provider class names
      */
@@ -89,7 +89,7 @@ class Bootstrap {
      * Register the free providers, hook their services and announce the
      * platform. Runs once; later calls do nothing.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return void
      */
@@ -107,7 +107,7 @@ class Bootstrap {
          * The platform container is ready and the free services are hooked.
          * Pro and add-ons register their providers here (register_provider()).
          *
-         * @since WPUF_SINCE
+         * @since 5.0.0
          *
          * @param Container $container Platform container
          * @param Bootstrap $bootstrap Platform bootstrap
@@ -120,7 +120,7 @@ class Bootstrap {
      * it builds its legacy services, so they resolve from the container; boot()
      * calls it too.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return void
      */
@@ -139,7 +139,7 @@ class Bootstrap {
     /**
      * Register a provider after boot (Pro, add-ons) and hook its new services.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param ServiceProvider $provider Provider
      *
@@ -153,7 +153,7 @@ class Bootstrap {
     /**
      * Whether boot() ran.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return bool
      */

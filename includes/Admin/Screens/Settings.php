@@ -3,7 +3,7 @@
  * Settings screen
  *
  * @package WP_User_Frontend
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 
 namespace WeDevs\Wpuf\Admin\Screens;
@@ -15,7 +15,7 @@ use WeDevs\Wpuf\Platform\Stores\Stores;
  * User Frontend > Settings: the React settings app (the classic
  * WeDevs_Settings_API screen and its switch are gone).
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 class Settings extends Screen {
 
@@ -24,7 +24,7 @@ class Settings extends Screen {
     /**
      * Menu slug
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return string
      */
@@ -35,7 +35,7 @@ class Settings extends Screen {
     /**
      * The React app shows notices in its wrapper.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return bool
      */
@@ -46,7 +46,7 @@ class Settings extends Screen {
     /**
      * The React settings screen scopes its Tailwind utilities to this class.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return string
      */
@@ -57,7 +57,7 @@ class Settings extends Screen {
     /**
      * Load step: enqueue the React app.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return void
      */
@@ -88,7 +88,7 @@ class Settings extends Screen {
          * The React settings screen is loading: enqueue a bundle that adds field
          * types (`wpuf.settings.field.<type>` filter) or extends the screen.
          *
-         * @since WPUF_SINCE
+         * @since 5.0.0
          *
          * @param string $handle The settings app's script handle (depend on it).
          */
@@ -126,7 +126,7 @@ class Settings extends Screen {
     /**
      * Print the React mount.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return void
      */
@@ -147,7 +147,7 @@ class Settings extends Screen {
     /**
      * Admin app route of the React settings screen (task 5d).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return array[]
      */
@@ -174,7 +174,7 @@ class Settings extends Screen {
      * (the one-time "new screen" notice included): nothing for the redirect
      * hop to do; the app page loads it.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return void
      */
@@ -184,7 +184,7 @@ class Settings extends Screen {
      * App route of a settings page request: `/settings` with its tab and
      * sub-tab.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return string
      */

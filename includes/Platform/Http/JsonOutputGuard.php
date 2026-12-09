@@ -3,7 +3,7 @@
  * Stray output guard for JSON answers
  *
  * @package WP_User_Frontend
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 
 namespace WeDevs\Wpuf\Platform\Http;
@@ -34,7 +34,7 @@ use WeDevs\Wpuf\Platform\Contracts\Hookable;
  * Filters: `wpuf_json_output_guard` (bool, default true),
  * `wpuf_json_output_guard_rest_namespaces`, `wpuf_json_output_guard_ajax_prefixes`.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 class JsonOutputGuard implements Hookable {
 
@@ -70,7 +70,7 @@ class JsonOutputGuard implements Hookable {
     /**
      * Open the buffer for a guarded request and hook its release.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return void
      */
@@ -97,7 +97,7 @@ class JsonOutputGuard implements Hookable {
     /**
      * Whether the guard is on (filterable, off under WP-CLI).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return bool
      */
@@ -109,7 +109,7 @@ class JsonOutputGuard implements Hookable {
         /**
          * Turn the stray output guard off.
          *
-         * @since WPUF_SINCE
+         * @since 5.0.0
          *
          * @param bool $enabled Default true.
          */
@@ -119,7 +119,7 @@ class JsonOutputGuard implements Hookable {
     /**
      * Whether this request is a guarded REST or AJAX request.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return string 'rest', 'ajax' or ''.
      */
@@ -150,7 +150,7 @@ class JsonOutputGuard implements Hookable {
     /**
      * Whether a REST route belongs to a guarded namespace.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string $route Route, like `/wpuf/v1/forms`.
      *
@@ -162,7 +162,7 @@ class JsonOutputGuard implements Hookable {
         /**
          * REST namespaces whose answers are guarded against stray output.
          *
-         * @since WPUF_SINCE
+         * @since 5.0.0
          *
          * @param string[] $namespaces Default `[ 'wpuf/v1' ]`.
          */
@@ -182,7 +182,7 @@ class JsonOutputGuard implements Hookable {
     /**
      * Whether an AJAX action is guarded.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string $action Action name.
      *
@@ -196,7 +196,7 @@ class JsonOutputGuard implements Hookable {
         /**
          * AJAX action prefixes whose answers are guarded against stray output.
          *
-         * @since WPUF_SINCE
+         * @since 5.0.0
          *
          * @param string[] $prefixes Default `[ 'wpuf_', 'wpuf-' ]`.
          */
@@ -214,7 +214,7 @@ class JsonOutputGuard implements Hookable {
     /**
      * Whether the guard's buffer is open.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return bool
      */
@@ -225,7 +225,7 @@ class JsonOutputGuard implements Hookable {
     /**
      * Open the guard's buffer.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return bool Whether it opened.
      */
@@ -248,7 +248,7 @@ class JsonOutputGuard implements Hookable {
      *
      * `rest_pre_serve_request` callback; never serves the request itself.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param bool             $served  Whether the request was served already.
      * @param mixed            $result  Response.
@@ -275,7 +275,7 @@ class JsonOutputGuard implements Hookable {
      *
      * `wp_die_ajax_handler` callback.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param callable $handler Die handler.
      *
@@ -294,7 +294,7 @@ class JsonOutputGuard implements Hookable {
     /**
      * Print the buffered AJAX answer: only its JSON when stray output came first.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return void
      */
@@ -321,7 +321,7 @@ class JsonOutputGuard implements Hookable {
     /**
      * The JSON document at the end of some output.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string $output Output.
      *
@@ -364,7 +364,7 @@ class JsonOutputGuard implements Hookable {
      * would do at shutdown, so the result is what the response would have
      * carried. Returns '' when the buffer is not open any more.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return string
      */
@@ -392,7 +392,7 @@ class JsonOutputGuard implements Hookable {
     /**
      * Whether a string is one JSON document (objects and arrays only).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string $value Value.
      *
@@ -413,7 +413,7 @@ class JsonOutputGuard implements Hookable {
     /**
      * Log dropped output when WP_DEBUG is on.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string $dropped Dropped output.
      * @param string $kind    'REST' or 'AJAX'.

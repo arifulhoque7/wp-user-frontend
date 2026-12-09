@@ -2,7 +2,7 @@
  * Loading state of the forms table: the kit's TableSkeleton with the forms
  * table's columns (title, shortcode, date, status).
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { TableSkeleton as KitTableSkeleton } from '@wpuf/components';
 

@@ -3,7 +3,7 @@
  * Subscriber store
  *
  * @package WP_User_Frontend
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 
 namespace WeDevs\Wpuf\Platform\Stores;
@@ -15,14 +15,14 @@ use WeDevs\Wpuf\Platform\Contracts\DataStore;
  * recurring), with its status, gateway and transaction. Every SQL of the
  * plugin against that table lives here.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 class SubscriberStore implements DataStore {
 
     /**
      * Columns a list may sort by.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      */
     const ORDERBY = [ 'id', 'user_id', 'subscribtion_id', 'subscribtion_status', 'starts_from', 'expire' ];
 
@@ -34,7 +34,7 @@ class SubscriberStore implements DataStore {
     /**
      * The table name with its prefix.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return string
      */
@@ -47,7 +47,7 @@ class SubscriberStore implements DataStore {
     /**
      * Whether a row exists.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int $id Row id
      *
@@ -60,7 +60,7 @@ class SubscriberStore implements DataStore {
     /**
      * A row.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int $id Row id
      *
@@ -77,7 +77,7 @@ class SubscriberStore implements DataStore {
     /**
      * A row (rows have no model).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int $id Row id
      *
@@ -90,7 +90,7 @@ class SubscriberStore implements DataStore {
     /**
      * Rows matching the filters.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array $args { @type int $pack_id Pack id @type string $status Status @type int $user_id User id
      *                     @type string $orderby One of self::ORDERBY (default id) @type string $order ASC|DESC (default DESC)
@@ -120,7 +120,7 @@ class SubscriberStore implements DataStore {
     /**
      * Rows matching the filters.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array $args As query()
      *
@@ -138,7 +138,7 @@ class SubscriberStore implements DataStore {
     /**
      * Distinct user ids of the rows matching a pack and / or a status, in row order.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int|string    $pack_id Pack id ('' for any)
      * @param string        $status  Status ('' for any)
@@ -161,7 +161,7 @@ class SubscriberStore implements DataStore {
      * Each user's newest row of a pack (as query() with the user, id DESC,
      * number 1), for many users in one read.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int   $pack_id  Pack id
      * @param int[] $user_ids User ids
@@ -199,7 +199,7 @@ class SubscriberStore implements DataStore {
      * of the pack that still exist on the site (as count( subscription_pack_users() )),
      * `cancelled` the distinct users with a Cancel row (as count( user_ids( $pack, 'Cancel' ) )).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int[] $pack_ids Pack ids
      *
@@ -256,7 +256,7 @@ class SubscriberStore implements DataStore {
     /**
      * Add a row (the columns of COLUMNS, missing ones empty).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array $row Column => value
      *
@@ -277,7 +277,7 @@ class SubscriberStore implements DataStore {
     /**
      * Mark a user's rows of a pack and transaction cancelled.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int    $user_id        User id
      * @param int    $pack_id        Pack id

@@ -3,7 +3,7 @@
  * AI service provider
  *
  * @package WP_User_Frontend
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 
 namespace WeDevs\Wpuf\Platform\Providers;
@@ -32,14 +32,14 @@ use WeDevs\Wpuf\Platform\ServiceProvider;
  * (its getters keep returning them); the controller hooks its AJAX action in
  * its constructor, so it must exist once.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 class AiServiceProvider extends ServiceProvider {
 
     /**
      * Register the services.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return void
      */

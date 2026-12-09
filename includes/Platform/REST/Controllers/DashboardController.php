@@ -3,7 +3,7 @@
  * REST: the `[wpuf_dashboard]` posts list of the current user
  *
  * @package WP_User_Frontend
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 
 namespace WeDevs\Wpuf\Platform\REST\Controllers;
@@ -22,7 +22,7 @@ use WP_REST_Server;
  * rendered with for this user, so a request can not widen the query the
  * site owner wrote. Visitors get 401.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 class DashboardController extends RestController {
 
@@ -48,7 +48,7 @@ class DashboardController extends RestController {
     private $overview;
 
     /**
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param Dashboard_Service  $dashboard Dashboard service
      * @param Dashboard_Overview $overview  Overview blocks
@@ -118,7 +118,7 @@ class DashboardController extends RestController {
     /**
      * Logged-in users only.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return true|WP_Error
      */
@@ -133,7 +133,7 @@ class DashboardController extends RestController {
     /**
      * GET /dashboard/posts: one page of the list.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param WP_REST_Request $request Request
      *
@@ -166,7 +166,7 @@ class DashboardController extends RestController {
     /**
      * DELETE /dashboard/posts/{id}: trash a post of the list.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param WP_REST_Request $request Request
      *

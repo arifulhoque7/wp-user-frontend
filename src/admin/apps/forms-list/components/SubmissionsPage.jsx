@@ -5,7 +5,7 @@
  * list card with status tabs (counts), search, the table and the footer
  * pagination. Opened from the forms list's Submissions count.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { useEffect, useState } from '@wordpress/element';
 import { __, _n, sprintf } from '@wordpress/i18n';

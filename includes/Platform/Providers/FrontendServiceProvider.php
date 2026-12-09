@@ -3,7 +3,7 @@
  * The frontend layer's services, shared in the container
  *
  * @package WP_User_Frontend
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 
 namespace WeDevs\Wpuf\Platform\Providers;
@@ -37,14 +37,14 @@ use WeDevs\Wpuf\Platform\ServiceProvider;
  * builds them. HANDLERS are the classes `Ajax` (and the payment page) build
  * with no container key.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 class FrontendServiceProvider extends ServiceProvider {
 
     /**
      * Frontend container key => class.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      */
     const SERVICES = [
         'frontend_form'      => \WeDevs\Wpuf\Frontend\Frontend_Form::class,
@@ -61,7 +61,7 @@ class FrontendServiceProvider extends ServiceProvider {
     /**
      * Handler classes with no container key.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      */
     const HANDLERS = [
         \WeDevs\Wpuf\Frontend\Forms\Post_Form_Handler::class,
@@ -74,7 +74,7 @@ class FrontendServiceProvider extends ServiceProvider {
     /**
      * Register each frontend class as a shared service.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return void
      */
@@ -98,7 +98,7 @@ class FrontendServiceProvider extends ServiceProvider {
     /**
      * The class behind a frontend container key.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string $key Frontend key (`frontend_form`, `payment`, ...)
      *
@@ -108,7 +108,7 @@ class FrontendServiceProvider extends ServiceProvider {
      * The services behind the React post form, login screens and account page and their
      * REST controllers (tagged RestRoute, registered by REST\Manager).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return void
      */

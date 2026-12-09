@@ -2,7 +2,7 @@
  * The builder header's shortcode chip (`#ID`): click copies the shortcode.
  * Also on a post form's Overview and Submissions pages.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { useState } from '@wordpress/element';
 import { __ } from '@wordpress/i18n';

@@ -14,7 +14,7 @@ use BaconQrCode\Writer;
  * Server-side so the secret never leaves the site to a third-party QR
  * service. Returns an SVG string ready to embed inline.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 class QR_Renderer {
 

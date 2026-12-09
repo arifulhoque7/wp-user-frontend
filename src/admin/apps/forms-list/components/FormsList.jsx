@@ -1,7 +1,7 @@
 /**
  * FormsList component — main orchestrator for the forms list page.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { useState, useEffect, useCallback, useMemo, useRef } from '@wordpress/element';
 import { __, _n, sprintf } from '@wordpress/i18n';

@@ -3,7 +3,7 @@
  * Frontend uploads as a service: the body of the upload AJAX action, returning instead of printing
  *
  * @package WP_User_Frontend
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 
 namespace WeDevs\Wpuf\Frontend\Forms;
@@ -17,7 +17,7 @@ use WP_Error;
  * action, the guest rules, the JFIF handling and the `wpuf_upload_response_*`
  * filters stay in one place.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 class Upload_Service {
 
@@ -29,7 +29,7 @@ class Upload_Service {
     private $ajax;
 
     /**
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param Upload_Handler $ajax The legacy upload handler
      */
@@ -41,7 +41,7 @@ class Upload_Service {
      * Whether the current visitor may upload for this form (the rule of the
      * old `upload_file()`: logged in, or a guest form, or a profile form).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int $form_id Form id
      *
@@ -76,7 +76,7 @@ class Upload_Service {
      * Upload field: the field's "Allow choosing from the Media Library"
      * option is on and the user is logged in and may upload files.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array $field Field settings
      *
@@ -98,7 +98,7 @@ class Upload_Service {
      * FieldableTrait::is_attachment_associable()), only the user's own unless
      * they can edit others' posts, and nothing when the field has no picker.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array $query WP_Query arguments of the library request
      *
@@ -135,7 +135,7 @@ class Upload_Service {
     /**
      * Store an uploaded file as an attachment.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array  $file       One `$_FILES` entry (name, type, tmp_name, error, size)
      * @param int    $form_id    Form id
@@ -244,7 +244,7 @@ class Upload_Service {
      * caller has already decided the upload is allowed (upload() after its
      * form checks, Account_Photos after its own photo rules).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array $file One `$_FILES` entry (name, type, tmp_name, error, size)
      *
@@ -293,7 +293,7 @@ class Upload_Service {
     /**
      * Delete an attachment the current visitor owns.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int $attachment_id Attachment id
      *
@@ -329,7 +329,7 @@ class Upload_Service {
      * The client-supplied field name must not authorize an upload on its own:
      * it has to name a field that exists in the form and takes files.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int    $form_id    Form id
      * @param string $field_type Client-supplied field name
@@ -344,7 +344,7 @@ class Upload_Service {
         /**
          * Field input types / templates that may receive uploads.
          *
-         * @since WPUF_SINCE
+         * @since 5.0.0
          *
          * @param array  $upload_types
          * @param int    $form_id
@@ -362,7 +362,7 @@ class Upload_Service {
         /**
          * Final allow-list of field names that may receive an upload for this form.
          *
-         * @since WPUF_SINCE
+         * @since 5.0.0
          *
          * @param array  $allowed_names
          * @param int    $form_id
@@ -376,7 +376,7 @@ class Upload_Service {
     /**
      * Check a file against the size and file types its field allows
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array  $file       One `$_FILES` entry
      * @param int    $form_id    Form id
@@ -401,7 +401,7 @@ class Upload_Service {
          * Limits enforced for one upload: `max_size` in kB (0 = none) and the
          * allowed groups of wpuf_allowed_extensions() (empty = any).
          *
-         * @since WPUF_SINCE
+         * @since 5.0.0
          *
          * @param array $limits  `max_size`, `extensions`
          * @param array $field   Field settings
@@ -449,7 +449,7 @@ class Upload_Service {
     /**
      * A field by name, including ones inside Column / Repeat fields.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array  $fields Form fields or a nested field list
      * @param string $name   Field name
@@ -495,7 +495,7 @@ class Upload_Service {
     /**
      * Whether the form has a field with "Insert Photo" turned on.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int $form_id Form id
      *
@@ -507,7 +507,7 @@ class Upload_Service {
         /**
          * Whether an "Insert Photo" upload is allowed for this form.
          *
-         * @since WPUF_SINCE
+         * @since 5.0.0
          *
          * @param bool $allowed
          * @param int  $form_id
@@ -518,7 +518,7 @@ class Upload_Service {
     /**
      * Names of upload-capable fields, including ones inside Column / Repeat fields.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array $fields       Form fields or a nested field list
      * @param array $upload_types Upload-capable input types / templates
@@ -562,7 +562,7 @@ class Upload_Service {
     /**
      * Find a field with "Insert Photo" turned on, including nested ones.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array $fields Form fields or a nested field list
      *

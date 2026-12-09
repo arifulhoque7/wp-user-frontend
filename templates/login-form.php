@@ -49,7 +49,7 @@ $button_text          = isset( $button_text ) ? (string) $button_text : __( 'Log
          * `remove_action( 'wpuf_login_show_errors', ... )` and supply your
          * own renderer to swap the error UI without overriding this template.
          *
-         * @since WPUF_SINCE
+         * @since 5.0.0
          */
         do_action( 'wpuf_login_show_errors' );
 
@@ -59,7 +59,7 @@ $button_text          = isset( $button_text ) ? (string) $button_text : __( 'Log
          * Default handler: `Simple_Login::show_messages()`. See
          * `wpuf_login_show_errors` for replacement pattern.
          *
-         * @since WPUF_SINCE
+         * @since 5.0.0
          */
         do_action( 'wpuf_login_show_messages' );
     ?>

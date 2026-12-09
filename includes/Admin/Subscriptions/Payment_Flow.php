@@ -3,7 +3,7 @@
  * Subscription payment flow
  *
  * @package WP_User_Frontend
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 
 namespace WeDevs\Wpuf\Admin\Subscriptions;
@@ -19,7 +19,7 @@ use WeDevs\Wpuf\User_Subscription;
  * when a pack is paid, quota and trial resets, user cancel link, free pack
  * subscribers, the daily expiry of non-recurring packs.
  *
- * @since WPUF_SINCE Moved out of Admin\Subscription, which keeps the hooks, the
+ * @since 5.0.0 Moved out of Admin\Subscription, which keeps the hooks, the
  * static helpers and the data methods, and delegates.
  */
 class Payment_Flow {
@@ -32,7 +32,7 @@ class Payment_Flow {
     protected $admin;
 
     /**
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param Subscription $admin The facade.
      */

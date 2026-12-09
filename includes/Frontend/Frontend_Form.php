@@ -32,7 +32,7 @@ class Frontend_Form extends Frontend_Render_Form {
     /**
      * Meta key holding the SHA-256 hash of the guest verification link's random token
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @var string
      */
@@ -45,7 +45,7 @@ class Frontend_Form extends Frontend_Render_Form {
      * encrypted p_id / f_id values are not secret enough on their own to prove
      * the visitor received the e-mail.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int $post_id the guest submission
      *
@@ -209,7 +209,7 @@ class Frontend_Form extends Frontend_Render_Form {
     /**
      * The React or classic decision for this request.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return Renderer
      */
@@ -220,7 +220,7 @@ class Frontend_Form extends Frontend_Render_Form {
     /**
      * The submissions service (create, update, draft).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return Submission_Service
      */
@@ -233,7 +233,7 @@ class Frontend_Form extends Frontend_Render_Form {
      * (so CSS written for them still applies), the schema as boot data and a
      * skeleton. A schema error prints the classic notice instead.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int   $form_id Form id
      * @param int   $post_id Post id (0 for a new post)
@@ -375,7 +375,7 @@ class Frontend_Form extends Frontend_Render_Form {
      * Whether the current visitor passes the form's login and role rules (the
      * checks render_form() makes before printing the form).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array $form_settings Form settings
      *
@@ -525,7 +525,7 @@ class Frontend_Form extends Frontend_Render_Form {
 
                 update_post_meta( $post_id, self::$guest_verify_id, 'no' );
 
-                // Posts sent before WPUF_SINCE were marked unpaid although their
+                // Posts sent before 5.0.0 were marked unpaid although their
                 // form charges nothing: the account showed Pay Now and an edit
                 // put the post back to pending.
                 if ( ! $form->is_charging_enabled() && 'pending' === Stores::submissions()->payment_status( $post_id ) ) {

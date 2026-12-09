@@ -3,7 +3,7 @@
  * Onboarding wizard page
  *
  * @package WP_User_Frontend
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 
 namespace WeDevs\Wpuf\Admin;
@@ -19,7 +19,7 @@ use WeDevs\Wpuf\Platform\Onboarding\Wizard;
  * What the wizard does lives in Platform\Onboarding\Wizard; its steps save
  * through wpuf/v1/onboarding (Platform\REST\Controllers\OnboardingController).
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 class Onboarding {
 
@@ -29,7 +29,7 @@ class Onboarding {
     const PAGE_SLUG = 'wpuf-onboarding';
 
     /**
-     * @since WPUF_SINCE
+     * @since 5.0.0
      */
     public function __construct() {
         add_action( 'admin_menu', [ $this, 'register_page' ] );
@@ -45,7 +45,7 @@ class Onboarding {
     /**
      * The wizard.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return Wizard
      */
@@ -56,7 +56,7 @@ class Onboarding {
     /**
      * Register the hidden page that hosts the wizard.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return void
      */
@@ -83,7 +83,7 @@ class Onboarding {
     /**
      * Keep the hosting page out of the Dashboard submenu.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return void
      */
@@ -97,7 +97,7 @@ class Onboarding {
      * Installer::install() sets the transient only when wpuf_installed was
      * unset, so updating or reactivating on a site in use changes nothing.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return void
      */
@@ -136,7 +136,7 @@ class Onboarding {
     /**
      * "Run Onboarding Again" (Tools): wipe the last run, then open step one.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return void
      */
@@ -163,7 +163,7 @@ class Onboarding {
      * keeps every menu), and only the menu: the screens stay reachable by URL,
      * and ticking the feature again brings the menu back.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return void
      */

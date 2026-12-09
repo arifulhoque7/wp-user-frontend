@@ -13,7 +13,7 @@
  * child) with `data-dnd-item` and `data-index` (the field's index in that
  * list); rows and lists are `position: relative` for the indicator.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 
 /**

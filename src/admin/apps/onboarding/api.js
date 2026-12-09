@@ -1,7 +1,7 @@
 /**
  * wpuf/v1/onboarding requests of the setup wizard.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { request, restPath } from '@wpuf/api';
 

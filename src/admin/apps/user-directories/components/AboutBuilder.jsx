@@ -5,7 +5,7 @@
  * Ctrl/Cmd + arrow keys on the handle. Free sees the same panel as
  * a Pro preview. Saved as develop's `about_tabs_content`.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { useEffect, useState } from '@wordpress/element';
 import { __, sprintf } from '@wordpress/i18n';

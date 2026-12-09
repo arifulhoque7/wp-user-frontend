@@ -143,7 +143,7 @@ class Admin_Form {
 				'show_in_menu' => false,
 			]
         );
-        // Forms saved as templates ("My Templates" of the template picker), WPUF_SINCE.
+        // Forms saved as templates ("My Templates" of the template picker), 5.0.0.
         register_post_type(
             'wpuf_form_template', [
 				'public'       => false,
@@ -207,7 +207,7 @@ class Admin_Form {
      * method stays for code that calls it; `wpuf_post_form_tab` still fires.
      *
      * @since 2.5
-     * @since WPUF_SINCE No longer prints the Vue settings view.
+     * @since 5.0.0 No longer prints the Vue settings view.
      *
      * @return void
      */

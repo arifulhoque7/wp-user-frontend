@@ -6,14 +6,14 @@ namespace WeDevs\Wpuf\Legacy\Screens;
  * Develop's common admin script and style for the classic screens
  * (develop's Admin::enqueue_common_scripts()), from assets/legacy.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 class Assets {
 
     /**
      * Swap the new screens' shared admin files for develop's on a classic screen.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return void
      */
@@ -51,7 +51,7 @@ class Assets {
     /**
      * Develop's wpuf_admin_script data (Admin::enqueue_common_scripts()).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return array
      */
@@ -84,7 +84,7 @@ class Assets {
     /**
      * Take the new screens' shared sheets off a classic page's print list.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string[] $handles Style handles to print
      *

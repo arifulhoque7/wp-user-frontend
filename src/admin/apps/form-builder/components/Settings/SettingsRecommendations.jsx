@@ -3,7 +3,7 @@
  * each problem says what will go wrong for visitors and offers a quick action
  * (rules in utils/settingsRecommendations.js).
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { __ } from '@wordpress/i18n';
 import { createInterpolateElement } from '@wordpress/element';

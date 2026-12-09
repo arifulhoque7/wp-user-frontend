@@ -3,7 +3,7 @@
  * Notice wrapper for screens
  *
  * @package WP_User_Frontend
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 
 namespace WeDevs\Wpuf\Admin\Screens;
@@ -11,14 +11,14 @@ namespace WeDevs\Wpuf\Admin\Screens;
 /**
  * Prints the notices the registry captured for this screen.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 trait PrintsNotices {
 
     /**
      * Print captured notices (nothing when none were captured).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return void
      */

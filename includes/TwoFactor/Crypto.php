@@ -9,7 +9,7 @@ namespace WeDevs\Wpuf\TwoFactor;
  * stored ciphertexts become unreadable and affected users must re-enroll
  * (an admin can reset their 2FA from the user profile).
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 class Crypto {
 

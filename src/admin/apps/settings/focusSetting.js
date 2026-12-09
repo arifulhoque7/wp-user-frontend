@@ -6,7 +6,7 @@
  * (FieldRenderer); it may render after the tab's data loads, so it is looked
  * for a few times before giving up.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 // Inline, not Tailwind classes: `outline-dotted` sets an inherited CSS variable,
 // so a focused select inside the row would draw a dotted outline too.

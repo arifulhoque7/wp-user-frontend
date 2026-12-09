@@ -1,7 +1,7 @@
 /**
  * The three cards under the topics: review, report a bug, contact support.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { Button } from '@wpuf/components';
 import { Bug, Headset, ThumbsUp } from 'lucide-react';

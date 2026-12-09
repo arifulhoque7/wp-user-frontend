@@ -3,7 +3,7 @@
  * Fields other plugins print through classic PHP form hooks
  *
  * @package WP_User_Frontend
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 
 namespace WeDevs\Wpuf\Platform\Classic;
@@ -19,14 +19,14 @@ use WP_Post;
  * inputs back; with_post_data() exposes them in `$_POST` while the store
  * saves, so `save_post` and the screen's save hooks see them as before.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 class Hook_Fields {
 
     /**
      * Fire classic form hooks and return what they printed.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param WP_Post  $edited Post the classic screen edited (global `$post` while the hooks run)
      * @param callable $fire   Fires the hooks
@@ -57,7 +57,7 @@ class Hook_Fields {
      * Clean the values the app sends back for those fields (scalars and
      * lists, HTML limited as in post content).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param mixed $values Values
      *
@@ -87,7 +87,7 @@ class Hook_Fields {
      * Run a save with the fields' values in `$_POST`, as the classic form
      * posted them, and put `$_POST` back afterwards.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array    $values Values (clean())
      * @param callable $save   The save

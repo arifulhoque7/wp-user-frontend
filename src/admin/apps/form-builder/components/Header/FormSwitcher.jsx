@@ -2,7 +2,7 @@
  * The builder header's form switcher, also on a post form's Overview and
  * Submissions pages (no builder store needed).
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { useState, useMemo } from '@wordpress/element';
 import { __ } from '@wordpress/i18n';

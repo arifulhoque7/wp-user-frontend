@@ -6,7 +6,7 @@
  * `> ul.wpuf-column-fields`, each inner field rendered through the same
  * dispatch as the top level.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { cx } from '../components/primitives';
 

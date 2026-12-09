@@ -3,7 +3,7 @@
  * Form store
  *
  * @package WP_User_Frontend
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 
 namespace WeDevs\Wpuf\Platform\Stores;
@@ -18,7 +18,7 @@ use WP_Error;
  * meta, and their fields through FieldStore). The legacy entry points forward
  * here and keep their signatures, return values, hooks and stored bytes.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 class FormStore implements DataStore {
 
@@ -27,14 +27,14 @@ class FormStore implements DataStore {
     /**
      * Post type of the forms saved as templates ("My Templates").
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      */
     const TEMPLATE_TYPE = 'wpuf_form_template';
 
     /**
      * Meta key of a saved template: the form post type it creates.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      */
     const TEMPLATE_FORM_TYPE_KEY = '_wpuf_template_form_type';
 
@@ -48,7 +48,7 @@ class FormStore implements DataStore {
     /**
      * Constructor
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param FieldStore $fields Field store
      */
@@ -59,7 +59,7 @@ class FormStore implements DataStore {
     /**
      * Post types the form builder may save into (filter kept from the AJAX save).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return string[]
      */
@@ -77,7 +77,7 @@ class FormStore implements DataStore {
     /**
      * Meta keys form settings may be stored under (filter kept from the AJAX save).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return string[]
      */
@@ -95,7 +95,7 @@ class FormStore implements DataStore {
     /**
      * Whether a post is a form the builder may write.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int $form_id Post id
      *
@@ -108,7 +108,7 @@ class FormStore implements DataStore {
     /**
      * A form with its fields, settings, notifications and integrations.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int $form_id Form id
      *
@@ -131,7 +131,7 @@ class FormStore implements DataStore {
     /**
      * Whether the id is a builder form (DataStore).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int $id Id
      *
@@ -144,7 +144,7 @@ class FormStore implements DataStore {
     /**
      * A form as a model (DataStore).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int $id Form id
      *
@@ -159,7 +159,7 @@ class FormStore implements DataStore {
     /**
      * Forms as models (DataStore). `post_type` narrows to one form type.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array $args Query args
      *
@@ -176,7 +176,7 @@ class FormStore implements DataStore {
     /**
      * Titles of the matching forms, without reading their fields.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array $args Query args (as query())
      *
@@ -199,7 +199,7 @@ class FormStore implements DataStore {
     /**
      * Number of forms matching the args (DataStore).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array $args Query args
      *
@@ -214,7 +214,7 @@ class FormStore implements DataStore {
      * (Pro-only notification settings dropped without Pro), notifications and,
      * when sent, integrations (null keeps the stored ones, task 1.10).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int   $form_id Form id
      * @param array $payload {
@@ -253,7 +253,7 @@ class FormStore implements DataStore {
         /**
          * Before a form is saved through the form store.
          *
-         * @since WPUF_SINCE
+         * @since 5.0.0
          *
          * @param int   $form_id Form id
          * @param array $payload Save payload
@@ -288,7 +288,7 @@ class FormStore implements DataStore {
         /**
          * After the form builder saved a form (Form_Settings_Cleanup listens).
          *
-         * @since WPUF_SINCE
+         * @since 5.0.0
          *
          * @param int $form_id Form id
          */
@@ -297,7 +297,7 @@ class FormStore implements DataStore {
         /**
          * After a form is saved through the form store.
          *
-         * @since WPUF_SINCE
+         * @since 5.0.0
          *
          * @param int   $form_id      Form id
          * @param array $saved_fields Saved fields
@@ -311,7 +311,7 @@ class FormStore implements DataStore {
     /**
      * Create a form (sample forms, templates, onboarding, installer, API).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array $args {
      *     @type string     $post_title     Title
@@ -402,7 +402,7 @@ class FormStore implements DataStore {
      * Duplicate a form as a draft titled "Title (#new id)", with its fields,
      * settings, notifications, integrations and version.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int $form_id Source form id
      *
@@ -435,7 +435,7 @@ class FormStore implements DataStore {
      * copy of its fields, settings, notifications and integrations, stored as
      * a private `wpuf_form_template` post that remembers the form type.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int    $form_id Source form id
      * @param string $title   Template title (empty: the form title)
@@ -462,7 +462,7 @@ class FormStore implements DataStore {
     /**
      * Saved templates of one form type, newest first.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string $form_type `wpuf_forms` or `wpuf_profile`
      *
@@ -495,7 +495,7 @@ class FormStore implements DataStore {
     /**
      * The form type a saved template creates, or '' when the id is not a saved template.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int $template_id Template id
      *
@@ -512,7 +512,7 @@ class FormStore implements DataStore {
     /**
      * Create a published form from a saved template (the picker's "My Templates").
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int $template_id Template id
      *
@@ -531,7 +531,7 @@ class FormStore implements DataStore {
     /**
      * Delete a saved template with its field posts.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int $template_id Template id
      *
@@ -589,7 +589,7 @@ class FormStore implements DataStore {
      * Move a form to the trash, clearing stale trash meta first (as the forms
      * list did).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int $form_id Form id
      *
@@ -608,7 +608,7 @@ class FormStore implements DataStore {
      * shows visitors "publish your form" instead of the form. WordPress's
      * status hooks fire as on any post update.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int $form_id Form id
      *
@@ -621,7 +621,7 @@ class FormStore implements DataStore {
     /**
      * Restore a trashed form to its status before the trash (as the forms list did).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int $form_id Form id
      *
@@ -640,7 +640,7 @@ class FormStore implements DataStore {
      * Delete a form for good; its field posts go only once the form is gone, so
      * a form that only reached the trash keeps its fields (task 1.12).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int $form_id Form id
      *
@@ -667,7 +667,7 @@ class FormStore implements DataStore {
     /**
      * Update the post fields of a form (title, content, status, ...).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int   $form_id Form id
      * @param array $fields  wp_update_post() fields without the ID
@@ -683,7 +683,7 @@ class FormStore implements DataStore {
     /**
      * Stored settings of a form (`wpuf_form_settings`), [] when none.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int $form_id Form id
      *
@@ -698,7 +698,7 @@ class FormStore implements DataStore {
     /**
      * Store the settings of a form as given.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int   $form_id  Form id
      * @param array $settings Settings
@@ -712,7 +712,7 @@ class FormStore implements DataStore {
     /**
      * One meta value of a form.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int    $form_id Form id
      * @param string $key     Meta key
@@ -726,7 +726,7 @@ class FormStore implements DataStore {
     /**
      * Store meta values of a form, key => value.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int   $form_id Form id
      * @param array $meta    Meta, key => value
@@ -743,7 +743,7 @@ class FormStore implements DataStore {
      * Delete every form of a type for good, any status, trash included,
      * with their field posts (Tools > Delete Forms).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string $post_type wpuf_forms or wpuf_profile
      *
@@ -769,7 +769,7 @@ class FormStore implements DataStore {
      * Legacy delete (wpuf_delete_form(), Form_Manager::delete()): delete or
      * trash the post and remove its field rows directly, as those functions did.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int  $form_id Form id
      * @param bool $force   Delete instead of trash
@@ -795,7 +795,7 @@ class FormStore implements DataStore {
      * A new form nobody saved stays an auto draft and WordPress deletes it
      * after a week (wp_delete_auto_drafts()): its field posts go with it.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int     $post_id Deleted post id
      * @param WP_Post $post    Deleted post
@@ -824,7 +824,7 @@ class FormStore implements DataStore {
      * content, and the `wpuf-form` Elementor widget in `_elementor_data`.
      * Trash, revisions and auto drafts are left out.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int[] $form_ids Form ids
      *
@@ -973,7 +973,7 @@ class FormStore implements DataStore {
     /**
      * A page of forms with the total, in one query (the forms lists).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array $args {
      *     @type string $post_type wpuf_forms|wpuf_profile
@@ -1018,7 +1018,7 @@ class FormStore implements DataStore {
     /**
      * Every form of a type by title (the header's form switcher).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string $post_type wpuf_forms|wpuf_profile
      *
@@ -1040,7 +1040,7 @@ class FormStore implements DataStore {
      * Forms per type that are not trashed (publish, draft, pending,
      * private, future), in one grouped query.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string[] $types Form post types
      *
@@ -1057,7 +1057,7 @@ class FormStore implements DataStore {
     /**
      * The forms edited last (not trashed).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string[] $types Form post types
      * @param int      $limit How many
@@ -1081,7 +1081,7 @@ class FormStore implements DataStore {
      * Ids of the forms of a type and status (get_posts() order: newest
      * first, unless an order is given).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string          $post_type wpuf_forms or wpuf_profile
      * @param string|string[] $status    Post status(es), `any` for all but trash

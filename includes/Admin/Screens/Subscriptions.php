@@ -3,7 +3,7 @@
  * Subscriptions screen
  *
  * @package WP_User_Frontend
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 
 namespace WeDevs\Wpuf\Admin\Screens;
@@ -12,14 +12,14 @@ namespace WeDevs\Wpuf\Admin\Screens;
  * User Frontend > Subscriptions (React). Notices stay removed there
  * (Admin_Subscription::remove_notices()).
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 class Subscriptions extends Screen {
 
     /**
      * Menu slug
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return string
      */
@@ -30,7 +30,7 @@ class Subscriptions extends Screen {
     /**
      * The React subscriptions screen scopes its Tailwind utilities to this class.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return string
      */
@@ -41,7 +41,7 @@ class Subscriptions extends Screen {
     /**
      * Load step: the `wpuf_load_subscription_page` hook (assets, notices, footer).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return void
      */
@@ -56,7 +56,7 @@ class Subscriptions extends Screen {
     /**
      * Admin app route of the subscriptions screen (task 5d).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return array[]
      */
@@ -82,7 +82,7 @@ class Subscriptions extends Screen {
      * App route of a subscriptions page request: `/subscriptions` with its
      * view (list status and page, edit or new).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return string
      */

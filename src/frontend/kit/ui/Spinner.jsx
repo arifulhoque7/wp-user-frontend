@@ -2,7 +2,7 @@
  * Spinner: the loading ring, alone (SPINNER, used by the busy Button) or
  * with an accessible label.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { __ } from '@wordpress/i18n';
 import cn from './cn';

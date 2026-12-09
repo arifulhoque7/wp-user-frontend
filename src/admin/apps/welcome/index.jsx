@@ -3,7 +3,7 @@
  * (Admin\Screens\Welcome) on the shared components, with FlyHR's motion; and
  * the one-time welcome over the first admin app page an admin opens.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { createRoot, useState } from '@wordpress/element';
 import { __ } from '@wordpress/i18n';

@@ -4,7 +4,7 @@ Plugin Name: WP User Frontend
 Plugin URI: https://wordpress.org/plugins/wp-user-frontend/
 Description: Create, edit, delete, manages your post, pages or custom post types from frontend. Create registration forms, frontend profile and more...
 Author: weDevs
-Version: 4.3.15
+Version: 5.0.0
 Author URI: https://wedevs.com/?utm_source=WPUF_Author_URI
 Requires at least: 6.6
 Requires PHP: 8.0
@@ -34,7 +34,7 @@ define( 'WPUF_MIN_WP', '6.6' );
  * false, so the site never reaches code (or Composer's platform check) that
  * would fatal there.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  *
  * @return bool
  */
@@ -99,7 +99,7 @@ if ( $wpuf_autoload_loaded ) {
     require_once $autoload;
 }
 
-define( 'WPUF_VERSION', '4.3.15' );
+define( 'WPUF_VERSION', '5.0.0' );
 // Platform API version (container, REST manager, React admin runtime); Pro checks it (D10).
 define( 'WPUF_PLATFORM_VERSION', '1.0' );
 define( 'WPUF_FILE', __FILE__ );
@@ -176,7 +176,7 @@ final class WP_User_Frontend {
      * Platform service container (task 2.1), next to the legacy `$container`
      * array whose keys stay as they are.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @var WeDevs\Wpuf\Platform\Container|null
      */
@@ -185,7 +185,7 @@ final class WP_User_Frontend {
     /**
      * Platform bootstrap.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @var WeDevs\Wpuf\Platform\Bootstrap|null
      */
@@ -274,7 +274,7 @@ final class WP_User_Frontend {
      * Ensures existing installs that didn't go through activation
      * still get the cleanup cron registered.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return void
      */
@@ -385,7 +385,7 @@ final class WP_User_Frontend {
     /**
      * The platform service container.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return WeDevs\Wpuf\Platform\Container
      */
@@ -401,7 +401,7 @@ final class WP_User_Frontend {
      * The platform bootstrap (Pro registers its providers through it on
      * `wpuf_platform_loaded`).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return WeDevs\Wpuf\Platform\Bootstrap
      */
@@ -417,7 +417,7 @@ final class WP_User_Frontend {
      * Build a legacy service from the platform container and keep it under its
      * legacy key (`wpuf()->key`): one instance for both.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string $key Service key (see Platform\Providers\PluginServiceProvider::SERVICES)
      *
@@ -438,7 +438,7 @@ final class WP_User_Frontend {
      * for add-ons (Pro builds its user approval, notifications, content filter and
      * registration templates on it). Once per request; nothing to do in wp-admin.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return void
      */
@@ -454,7 +454,7 @@ final class WP_User_Frontend {
          * Fires once before a React form route submits, so code that hooks the
          * submission from the admin layer can build itself, as on admin-ajax.
          *
-         * @since WPUF_SINCE
+         * @since 5.0.0
          */
         do_action( 'wpuf_frontend_submission_hooks' );
     }
@@ -479,7 +479,7 @@ final class WP_User_Frontend {
     /**
      * Build the frontend: develop's frontend when the site runs the classic UI (ADR 0010), else the new one.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return void
      */
@@ -696,7 +696,7 @@ final class WP_User_Frontend {
      * Answer isset( wpuf()->x ): true for a legacy service or a shared platform service.
      * (Without this, isset() on a magic property is always false.)
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string $prop Service key
      *

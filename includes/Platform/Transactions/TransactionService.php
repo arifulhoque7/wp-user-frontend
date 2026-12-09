@@ -3,7 +3,7 @@
  * Transactions service
  *
  * @package WP_User_Frontend
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 
 namespace WeDevs\Wpuf\Platform\Transactions;
@@ -25,7 +25,7 @@ use WP_Error;
  * page (`wpuf_gateway_bank_order_complete`, `wpuf_{$gateway}_bank_order_reject`,
  * `wpuf_payment_received` through Payment::insert_payment()).
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 class TransactionService {
 
@@ -67,7 +67,7 @@ class TransactionService {
     private $store;
 
     /**
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param TransactionStore|null $store The rows (the container passes it).
      */
@@ -78,7 +78,7 @@ class TransactionService {
     /**
      * Rows of one page, with the totals.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array $args status, search, gateway, from, to, orderby, order, page, per_page
      *
@@ -290,7 +290,7 @@ class TransactionService {
      * The plugin's mark for a gateway label (PayPal, bank, else a card). Also
      * used by the pack Subscribers list.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string $gateway Gateway label
      *
@@ -321,7 +321,7 @@ class TransactionService {
      * The registered gateway id of a stored payment type ("Paypal", "Bank/Manual",
      * "Stripe"), matched without case.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string $gateway Stored payment type
      *
@@ -352,7 +352,7 @@ class TransactionService {
      * Stripe dashboard (test or live by the stored key). Other gateways add
      * theirs with `wpuf_transaction_gateway_url`.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string $gateway        Stored payment type
      * @param string $transaction_id Gateway transaction id
@@ -376,7 +376,7 @@ class TransactionService {
         /**
          * The gateway page of a payment, shown as a link on its transaction ID.
          *
-         * @since WPUF_SINCE
+         * @since 5.0.0
          *
          * @param string $url            URL, or '' for none
          * @param string $gateway_id     Registered gateway id ('' when unknown)
@@ -470,7 +470,7 @@ class TransactionService {
     /**
      * Totals of the cards and the status tabs.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return array all, completed, pending, income, tax
      */
@@ -486,7 +486,7 @@ class TransactionService {
     /**
      * Gateway filter options: every gateway with a row, plus bank orders.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return string[]
      */
@@ -503,7 +503,7 @@ class TransactionService {
     /**
      * Run an action on rows.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string  $action accept, reject or delete
      * @param array[] $rows   kind, id
@@ -638,7 +638,7 @@ class TransactionService {
     /**
      * Rows per page saved for the user (the classic page's screen option).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return int
      */
@@ -651,7 +651,7 @@ class TransactionService {
     /**
      * Save rows per page for the user.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int $per_page Rows per page
      *
@@ -669,7 +669,7 @@ class TransactionService {
     /**
      * A page of payment webhook events (Transactions > Webhook events).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array $args `direction`, `status`, `gateway`, `reference`, `page`, `per_page`
      *

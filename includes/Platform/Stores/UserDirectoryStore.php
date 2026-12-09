@@ -3,7 +3,7 @@
  * User directory store
  *
  * @package WP_User_Frontend
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 
 namespace WeDevs\Wpuf\Platform\Stores;
@@ -17,7 +17,7 @@ use WP_Error;
  * posts, settings as JSON in `post_content`, the shape the free and Pro
  * shortcodes read).
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 class UserDirectoryStore implements DataStore {
 
@@ -36,7 +36,7 @@ class UserDirectoryStore implements DataStore {
     /**
      * Whether the id is a directory.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int $id Post id
      *
@@ -49,7 +49,7 @@ class UserDirectoryStore implements DataStore {
     /**
      * The directory post.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int $id Post id
      *
@@ -62,7 +62,7 @@ class UserDirectoryStore implements DataStore {
     /**
      * The directory model.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int $id Post id
      *
@@ -77,7 +77,7 @@ class UserDirectoryStore implements DataStore {
     /**
      * Directory ids, newest first.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array $args `status` (publish|draft|trash, default not trashed), `search` (title), `page`, `per_page`
      *
@@ -90,7 +90,7 @@ class UserDirectoryStore implements DataStore {
     /**
      * Number of directories matching the args (paging ignored).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array $args Same as query()
      *
@@ -103,7 +103,7 @@ class UserDirectoryStore implements DataStore {
     /**
      * Models of a page of directories, posts primed in one query.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array $args Same as query()
      *
@@ -120,7 +120,7 @@ class UserDirectoryStore implements DataStore {
     /**
      * Directories per status, plus `all` (not trashed) and `total` (every status).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return int[]
      */
@@ -147,7 +147,7 @@ class UserDirectoryStore implements DataStore {
     /**
      * Create a directory.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string $title    Title
      * @param array  $settings Settings
@@ -169,7 +169,7 @@ class UserDirectoryStore implements DataStore {
     /**
      * Update a directory's title and settings.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int    $id       Directory id
      * @param string $title    Title
@@ -191,7 +191,7 @@ class UserDirectoryStore implements DataStore {
     /**
      * Copy a directory (Pro's duplicate: title "Name (#id)", published).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int $id Directory id
      *
@@ -218,7 +218,7 @@ class UserDirectoryStore implements DataStore {
     /**
      * Move to the trash.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int $id Directory id
      *
@@ -231,7 +231,7 @@ class UserDirectoryStore implements DataStore {
     /**
      * Restore from the trash as published (Pro's restore).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int $id Directory id
      *
@@ -255,7 +255,7 @@ class UserDirectoryStore implements DataStore {
     /**
      * Delete for good.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int $id Directory id
      *
@@ -294,7 +294,7 @@ class UserDirectoryStore implements DataStore {
      * `[wpuf_user_listing_id N]` (or `="N"`), and the id-less
      * `[wpuf_user_listing]` for the directory it shows ($first_id, free).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int[] $ids      Directory ids
      * @param int   $first_id Directory the id-less shortcode shows (0: none)
@@ -362,7 +362,7 @@ class UserDirectoryStore implements DataStore {
     /**
      * Whether any directory exists (any status but trash).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return bool
      */

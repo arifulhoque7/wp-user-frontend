@@ -3,7 +3,7 @@
  * User directory service
  *
  * @package WP_User_Frontend
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 
 namespace WeDevs\Wpuf\Platform\UserDirectory;
@@ -26,7 +26,7 @@ use WP_Error;
  * `max_item_per_page`, `excluded_users` / `exclude_users`), and keys this
  * screen does not edit stay as stored.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 class DirectoryService {
 
@@ -69,7 +69,7 @@ class DirectoryService {
     private $options = null;
 
     /**
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param UserDirectoryStore $directories Directory store
      * @param UserStore          $users       User store
@@ -82,7 +82,7 @@ class DirectoryService {
     /**
      * Whether the User Directory runs on this site (free module on, or Pro's).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return bool
      */
@@ -94,7 +94,7 @@ class DirectoryService {
     /**
      * Whether Pro's User Directory is active (every option unlocked).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return bool
      */
@@ -105,7 +105,7 @@ class DirectoryService {
     /**
      * Whether free's one directory exists already.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return bool
      */
@@ -123,7 +123,7 @@ class DirectoryService {
      * Everything the setup screen chooses from. Each option list is
      * `[ { value, label, pro, image? } ]`; `pro` = locked on free.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return array
      */
@@ -401,7 +401,7 @@ class DirectoryService {
          * its layouts and the About tab data: `about` => post_types, meta_keys,
          * icons_url, packs).
          *
-         * @since WPUF_SINCE
+         * @since 5.0.0
          *
          * @param array $options Options
          */
@@ -413,7 +413,7 @@ class DirectoryService {
     /**
      * Settings of a new directory (develop's defaults; Pro's through the filter).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return array
      */
@@ -444,7 +444,7 @@ class DirectoryService {
         /**
          * Filters the settings of a new directory (Pro: its schema defaults).
          *
-         * @since WPUF_SINCE
+         * @since 5.0.0
          *
          * @param array $defaults Settings
          */
@@ -456,7 +456,7 @@ class DirectoryService {
      * one-click fix: pretty permalinks (profile links), an account page (Edit
      * Profile, photo changes). Filterable for add-ons.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return array[] { key, tone, title, message, action: { label, url } }
      */
@@ -492,7 +492,7 @@ class DirectoryService {
         /**
          * Filters the directory prerequisites shown on the User Directories screens.
          *
-         * @since WPUF_SINCE
+         * @since 5.0.0
          *
          * @param array[] $checks { key, tone, title, message, action: { label, url } }
          */
@@ -503,7 +503,7 @@ class DirectoryService {
      * How many users a role / exclusion choice lists (the setup page's live
      * "no members yet" warning).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array $settings `roles`, `excluded_users` / `exclude_users`, `max_item`
      *
@@ -526,7 +526,7 @@ class DirectoryService {
     /**
      * A page of directories for the list: id, title, status, members, shortcode.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array $args `status`, `search`, `page`, `per_page`
      *
@@ -572,7 +572,7 @@ class DirectoryService {
      * The posts and pages showing each directory that the user may see (a
      * published post, or one they can edit), with view and edit links.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int[] $ids Directory ids
      *
@@ -624,7 +624,7 @@ class DirectoryService {
     /**
      * One directory for the setup screen: title + settings (defaults filled).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int $id Directory id
      *
@@ -650,7 +650,7 @@ class DirectoryService {
     /**
      * Create (id 0) or update a directory.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int    $id    Directory id, 0 for a new one
      * @param string $title Title
@@ -710,7 +710,7 @@ class DirectoryService {
      * 128 (develop's free wizard saved 192 by default while it offered only
      * 128). The stored value is kept, so it shows again once Pro is active.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array $settings Directory settings
      *
@@ -742,7 +742,7 @@ class DirectoryService {
      * value free may not choose keeps the stored one (a site back on free
      * keeps what Pro saved).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array $input  Settings from the screen
      * @param array $stored Stored settings
@@ -884,7 +884,7 @@ class DirectoryService {
          * A-Z index, faceted filter, copy link and member tag settings). Only
          * keys in the returned list are saved; the rest keep their stored value.
          *
-         * @since WPUF_SINCE
+         * @since 5.0.0
          *
          * @param array $out     Sanitized settings
          * @param array $input   Settings from the screen (raw)
@@ -897,7 +897,7 @@ class DirectoryService {
     /**
      * Roles a directory lists ([] = every role).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array $settings Settings
      *
@@ -919,7 +919,7 @@ class DirectoryService {
      * Excluded user ids (Pro's `excluded_users` objects, else free's CSV),
      * read from the settings alone (no user lookups).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array $settings Settings
      *
@@ -998,7 +998,7 @@ class DirectoryService {
      * on a meta field or image/file item. An item saved before with the same
      * empty value is left alone, so an old directory still loads and saves.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array $items  Items from the screen.
      * @param array $stored Items as stored.

@@ -3,7 +3,7 @@
  * file per primitive, Tailwind classes from variant maps); these names stay
  * importable from here for the apps and Pro (`@wpuf/frontend-kit`).
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import cn from '../ui/cn';
 

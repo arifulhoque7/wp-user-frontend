@@ -3,7 +3,7 @@
  * Builder boot for the React admin app
  *
  * @package WP_User_Frontend
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 
 namespace WeDevs\Wpuf\Builder;
@@ -24,7 +24,7 @@ use WP_Error;
  * localizes. While it runs, the current screen is the builder screen, so
  * `is_admin()` and `get_current_screen()` answer as they do on that page.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 class BuilderBoot {
 
@@ -55,7 +55,7 @@ class BuilderBoot {
     /**
      * Whether a builder boot is running.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return bool
      */
@@ -66,7 +66,7 @@ class BuilderBoot {
     /**
      * Build the builder data for a form.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int $form_id Form ID
      *
@@ -252,7 +252,7 @@ class BuilderBoot {
     /**
      * The builder page's hook suffix, as WordPress names it under the WPUF menu.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string $page Page slug
      *

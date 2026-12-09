@@ -18,7 +18,7 @@ use WeDevs\Wpuf\Admin\Subscriptions\User_Profile;
  * (`Subscriptions\User_Profile`). Every public method and hook callable
  * stays on this class.
  *
- * @since WPUF_SINCE Split by concern; the hooks and public methods are unchanged.
+ * @since 5.0.0 Split by concern; the hooks and public methods are unchanged.
  */
 class Admin_Subscription {
 
@@ -57,7 +57,7 @@ class Admin_Subscription {
     /**
      * @see \WeDevs\Wpuf\Admin\Subscriptions\Pack_Fields::get_sections()
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      */
     public function get_sections() {
         return $this->pack_fields()->get_sections();
@@ -66,7 +66,7 @@ class Admin_Subscription {
     /**
      * @see \WeDevs\Wpuf\Admin\Subscriptions\Pack_Fields::get_sub_sections()
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      */
     public function get_sub_sections() {
         return $this->pack_fields()->get_sub_sections();
@@ -75,7 +75,7 @@ class Admin_Subscription {
     /**
      * @see \WeDevs\Wpuf\Admin\Subscriptions\Pack_Fields::get_fields()
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      */
     public function get_fields() {
         return $this->pack_fields()->get_fields();
@@ -84,7 +84,7 @@ class Admin_Subscription {
     /**
      * @see \WeDevs\Wpuf\Admin\Subscriptions\Pack_Fields::get_dependent_fields()
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      */
     public function get_dependent_fields() {
         return $this->pack_fields()->get_dependent_fields();
@@ -93,7 +93,7 @@ class Admin_Subscription {
     /**
      * @see \WeDevs\Wpuf\Admin\Subscriptions\Pack_Fields::get_post_types()
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      */
     public function get_post_types( $post_types = null ) {
         return $this->pack_fields()->get_post_types( $post_types );
@@ -102,7 +102,7 @@ class Admin_Subscription {
     /**
      * @see \WeDevs\Wpuf\Admin\Subscriptions\Pack_Fields::third_party_cpt_options()
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      */
     public function third_party_cpt_options( $additional_options ) {
         return $this->pack_fields()->third_party_cpt_options( $additional_options );
@@ -111,7 +111,7 @@ class Admin_Subscription {
     /**
      * @see \WeDevs\Wpuf\Admin\Subscriptions\Pack_Screen::enqueue_admin_scripts()
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      */
     public function enqueue_admin_scripts() {
         return $this->pack_screen()->enqueue_admin_scripts();
@@ -120,7 +120,7 @@ class Admin_Subscription {
     /**
      * @see \WeDevs\Wpuf\Admin\Subscriptions\Pack_Screen::remove_notices()
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      */
     public function remove_notices() {
         return $this->pack_screen()->remove_notices();
@@ -129,7 +129,7 @@ class Admin_Subscription {
     /**
      * @see \WeDevs\Wpuf\Admin\Subscriptions\Pack_Screen::set_default_sort_order_for_existing_subscriptions()
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      */
     public function set_default_sort_order_for_existing_subscriptions() {
         return $this->pack_screen()->set_default_sort_order_for_existing_subscriptions();
@@ -138,7 +138,7 @@ class Admin_Subscription {
     /**
      * @see \WeDevs\Wpuf\Admin\Subscriptions\User_Profile::profile_subscription_details()
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      */
     public function profile_subscription_details( $profileuser ) {
         return $this->user_profile()->profile_subscription_details( $profileuser );
@@ -147,7 +147,7 @@ class Admin_Subscription {
     /**
      * @see \WeDevs\Wpuf\Admin\Subscriptions\User_Profile::profile_subscription_update()
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      */
     public function profile_subscription_update( $user_id ) {
         return $this->user_profile()->profile_subscription_update( $user_id );
@@ -156,7 +156,7 @@ class Admin_Subscription {
     /**
      * @see \WeDevs\Wpuf\Admin\Subscriptions\User_Profile::packdropdown_without_recurring()
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      */
     public function packdropdown_without_recurring( $packs, $selected = '' ) {
         return $this->user_profile()->packdropdown_without_recurring( $packs, $selected );
@@ -165,7 +165,7 @@ class Admin_Subscription {
     /**
      * Remove the pack of a user.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int $user_id User
      * @param int $pack_id Pack the user had
@@ -179,7 +179,7 @@ class Admin_Subscription {
     /**
      * The pack fields group (built on first use).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return Pack_Fields
      */
@@ -194,7 +194,7 @@ class Admin_Subscription {
     /**
      * The pack screen group (built on first use).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return Pack_Screen
      */
@@ -209,7 +209,7 @@ class Admin_Subscription {
     /**
      * The user profile group (built on first use).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return User_Profile
      */

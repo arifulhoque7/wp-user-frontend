@@ -8,7 +8,7 @@
  * A slice is written on the first change and starts from the form's
  * initial values, so the first render needs no dispatch.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { createReduxStore, register } from '@wordpress/data';
 

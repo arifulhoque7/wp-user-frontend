@@ -3,7 +3,7 @@
  * Onboarding REST controller
  *
  * @package WP_User_Frontend
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 
 namespace WeDevs\Wpuf\Platform\REST\Controllers;
@@ -21,7 +21,7 @@ use WP_REST_Server;
  * step visit (where the admin left off) and installing one companion plugin
  * (the plugins step's progress list).
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 class OnboardingController extends RestController {
 
@@ -49,7 +49,7 @@ class OnboardingController extends RestController {
     /**
      * Register the routes.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return void
      */
@@ -129,7 +129,7 @@ class OnboardingController extends RestController {
     /**
      * Who may run the wizard: as its page.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return true|WP_Error
      */
@@ -149,7 +149,7 @@ class OnboardingController extends RestController {
      * Who may install a companion plugin: a wizard user who may also install
      * and activate plugins.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return true|WP_Error
      */
@@ -170,7 +170,7 @@ class OnboardingController extends RestController {
     /**
      * Install and activate one recommended plugin.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param WP_REST_Request $request Request
      *
@@ -195,7 +195,7 @@ class OnboardingController extends RestController {
     /**
      * The wizard's state.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param WP_REST_Request $request Request
      *
@@ -210,7 +210,7 @@ class OnboardingController extends RestController {
     /**
      * Save a step, then the next step's key and the new state.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param WP_REST_Request $request Request
      *
@@ -232,7 +232,7 @@ class OnboardingController extends RestController {
     /**
      * Remember the step the admin opened.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param WP_REST_Request $request Request
      *

@@ -3,7 +3,7 @@
  * The plugin's core services in the platform container
  *
  * @package WP_User_Frontend
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 
 namespace WeDevs\Wpuf\Platform\Providers;
@@ -21,7 +21,7 @@ use WeDevs\Wpuf\Platform\ServiceProvider;
  * did (WP_User_Frontend::instantiate() and the later `init` / loader steps).
  * Only the registration moved here.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 class PluginServiceProvider extends ServiceProvider {
 
@@ -55,7 +55,7 @@ class PluginServiceProvider extends ServiceProvider {
     /**
      * Register each service class as a shared service.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return void
      */
@@ -78,7 +78,7 @@ class PluginServiceProvider extends ServiceProvider {
     /**
      * The class behind a legacy container key.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string $key Service key (`assets`, `admin`, ...)
      *

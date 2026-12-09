@@ -5,7 +5,7 @@
  *
  * @param {Object} optionField Setting definition.
  * @param {Object} field       The field.
- * @since WPUF_SINCE
+ * @since 5.0.0
  *
  * @return {*} The value, or undefined to store nothing.
  */

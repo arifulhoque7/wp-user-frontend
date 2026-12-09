@@ -3,7 +3,7 @@
  * `window.wpuf.frontend` by the runtime bundle; the apps resolve this
  * module to that global (webpack.wpuf-externals.js FRONTEND_MAP).
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import * as api from './api';
 import * as icons from './icons';

@@ -3,7 +3,7 @@
  * root the `[wpuf_user_listing]` shortcode rendered
  * (Frontend_User_Directory::render()), with the first screen in the boot data.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { dispatch } from '@wordpress/data';
 import { createRoot } from '@wordpress/element';

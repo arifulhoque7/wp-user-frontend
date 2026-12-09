@@ -7,7 +7,7 @@
  * properties; hidden under `prefers-reduced-motion`. Shorter flights than
  * FlyHR's so the burst ends before the builder moves to the success stage.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { useMemo } from '@wordpress/element';
 

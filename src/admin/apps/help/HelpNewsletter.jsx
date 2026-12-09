@@ -2,7 +2,7 @@
  * Newsletter card: the same weMail embed form as the classic page (posted
  * straight to weMail), opened in a new tab so the admin stays on Help.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { useRef, useState } from '@wordpress/element';
 import { __ } from '@wordpress/i18n';

@@ -3,7 +3,7 @@
  * Transactions data store
  *
  * @package WP_User_Frontend
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 
 namespace WeDevs\Wpuf\Platform\Stores;
@@ -16,7 +16,7 @@ use WeDevs\Wpuf\Platform\Contracts\DataStore;
  * of the screen lives here; Platform\Transactions\TransactionService formats
  * the rows and runs the actions.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 class TransactionStore implements DataStore {
 
@@ -58,14 +58,14 @@ class TransactionStore implements DataStore {
     /**
      * Columns of the transaction table a single-value read may ask for.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      */
     const COLUMNS = [ 'id', 'user_id', 'status', 'subtotal', 'discount', 'coupon_id', 'tax', 'cost', 'post_id', 'pack_id', 'payer_first_name', 'payer_last_name', 'payer_email', 'payment_type', 'payer_address', 'transaction_id', 'created' ];
 
     /**
      * Whether a payment row exists.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int $id Row ID
      *
@@ -78,7 +78,7 @@ class TransactionStore implements DataStore {
     /**
      * A payment row.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int $id Row ID
      *
@@ -95,7 +95,7 @@ class TransactionStore implements DataStore {
     /**
      * A payment row (rows have no model).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int $id Row ID
      *
@@ -108,7 +108,7 @@ class TransactionStore implements DataStore {
     /**
      * Payment rows by ID, keyed by ID.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int[] $ids Row IDs
      *
@@ -137,7 +137,7 @@ class TransactionStore implements DataStore {
     /**
      * One page of the list: `kind` + `id` of each row, in list order.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array $args status, search, gateway, from, to, orderby, order, page, per_page
      *
@@ -163,7 +163,7 @@ class TransactionStore implements DataStore {
     /**
      * Rows matching the filters (every page).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array $args As query()
      *
@@ -184,7 +184,7 @@ class TransactionStore implements DataStore {
     /**
      * Totals of the screen's cards and tabs.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return array all, completed, pending (ints), income, tax (raw sums)
      */
@@ -215,7 +215,7 @@ class TransactionStore implements DataStore {
     /**
      * Gateways that have payment rows.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return string[]
      */
@@ -228,7 +228,7 @@ class TransactionStore implements DataStore {
     /**
      * Delete a payment row.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int $id Row ID
      *
@@ -243,7 +243,7 @@ class TransactionStore implements DataStore {
     /**
      * The newest payment row of a user for a pack (null when none).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int $user_id User id
      * @param int $pack_id Pack id
@@ -262,7 +262,7 @@ class TransactionStore implements DataStore {
      * The transaction id of a user's payment for a pack (the first row the
      * table gives, as the cancel handler read it), null when there is no row.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int $user_id User id
      * @param int $pack_id Pack id
@@ -280,7 +280,7 @@ class TransactionStore implements DataStore {
     /**
      * The gateway of a user's newest completed payment ('' when none).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int $user_id User id
      *
@@ -295,7 +295,7 @@ class TransactionStore implements DataStore {
     /**
      * Empty the transactions table (Tools > Transactions).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return void
      */
@@ -455,7 +455,7 @@ class TransactionStore implements DataStore {
     /**
      * One column of the user's latest pack transaction (pack_id != 0), any status.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int    $user_id User id
      * @param string $column  A column of self::COLUMNS
@@ -476,7 +476,7 @@ class TransactionStore implements DataStore {
     /**
      * Every transaction row of a user, newest first (privacy export, invoices).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int      $user_id User id
      * @param string[] $columns Columns to select (self::COLUMNS), empty = all
@@ -507,7 +507,7 @@ class TransactionStore implements DataStore {
     /**
      * How many transaction rows a user has.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int $user_id User id
      *
@@ -522,7 +522,7 @@ class TransactionStore implements DataStore {
     /**
      * The row carrying a gateway transaction id (invoices).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string $transaction_id Gateway transaction id
      *
@@ -543,7 +543,7 @@ class TransactionStore implements DataStore {
     /**
      * The pending order's payment info (`_data` of a wpuf_order post).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int $order_id Order post id
      *
@@ -558,7 +558,7 @@ class TransactionStore implements DataStore {
     /**
      * Count one more use of a coupon (the coupon post's `_coupon_used`).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int $coupon_id Coupon post id
      *
@@ -574,7 +574,7 @@ class TransactionStore implements DataStore {
     /**
      * Every row of the transaction table, sorted and paged (the legacy completed-transactions helper).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string $orderby One of id, status, created
      * @param string $order   ASC|DESC
@@ -596,7 +596,7 @@ class TransactionStore implements DataStore {
     /**
      * How many rows the transaction table has.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return int
      */
@@ -609,7 +609,7 @@ class TransactionStore implements DataStore {
     /**
      * When the user's latest completed transaction was created (the account page).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int $user_id User id
      *
@@ -626,7 +626,7 @@ class TransactionStore implements DataStore {
      * admin Dashboard revenue tile): what the buyer paid, as the
      * Transactions screen totals them.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string $start  Start of this period (site time, Y-m-d H:i:s)
      * @param string $before Start of the period before (site time, Y-m-d H:i:s)
@@ -650,7 +650,7 @@ class TransactionStore implements DataStore {
     /**
      * Delete a pending bank order post for good (accepted or rejected).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int $order_id Order post id
      *
@@ -665,7 +665,7 @@ class TransactionStore implements DataStore {
      * keep window. Never fails the webhook: a missing table (schema sync not
      * run yet) or a failed insert is ignored.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array $row `gateway`, `event`, `status`, `reference`, `message`, `direction` (in|out)
      *
@@ -706,7 +706,7 @@ class TransactionStore implements DataStore {
      * A page of webhook events, newest first, with the count per status (of
      * the chosen gateway) and the gateways that sent any.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array $args `direction` (in, the default | out), `status` (all|processed|ignored|failed),
      *                    `gateway`, `reference` (a payment, subscription or event id, or part of one),

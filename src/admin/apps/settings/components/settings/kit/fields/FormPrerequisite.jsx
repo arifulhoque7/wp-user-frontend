@@ -4,7 +4,7 @@
  * say what visitors get and offer Publish / Restore in place (the forms
  * list's REST actions).
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { useEffect, useState } from '@wordpress/element';
 import { __ } from '@wordpress/i18n';

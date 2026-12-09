@@ -35,7 +35,7 @@ class Admin_Form_Builder {
      * The builder created for the current request (the builder screen, or the
      * builder boot of the React admin app).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @var Admin_Form_Builder|null
      */
@@ -114,7 +114,7 @@ class Admin_Form_Builder {
      * develop's order. Pro, modules and add-ons enqueue their builder assets on
      * these hooks.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return void
      */
@@ -127,7 +127,7 @@ class Admin_Form_Builder {
      * without a builder: the React admin app page loads them once and opens
      * any form's builder without a page load.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return void
      */
@@ -172,7 +172,7 @@ class Admin_Form_Builder {
      * footer steps, as the builder screen loads them. Each form's data comes
      * over REST when its builder opens (Builder\BuilderBoot).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return array Window globals before the first builder opens.
      */
@@ -204,7 +204,7 @@ class Admin_Form_Builder {
      * The builder's hidden form inputs: form ID, form type, settings key and
      * the save nonce; the app builds the form with them.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return array
      */
@@ -221,7 +221,7 @@ class Admin_Form_Builder {
     /**
      * Unique fields: only one of each can be added to a form.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return array
      */
@@ -257,7 +257,7 @@ class Admin_Form_Builder {
      * and `wpuf_mixins`. Printed by the builder screen, and returned over REST
      * by the React admin app's builder boot (Builder\BuilderBoot).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return array { wpuf_form_builder, wpuf_single_objects, wpuf_mixins }
      */
@@ -330,7 +330,7 @@ class Admin_Form_Builder {
                 'preview_url'      => get_wpuf_preview_page(),
                 // Settings > Frontend Posting > Custom Fields in post: the hint under "Show Data in Post".
                 'cf_show_front'    => 'on' === wpuf_get_option( 'cf_show_front', 'wpuf_frontend_posting', 'off' ),
-                // Prerequisites the builder points out (WPUF_SINCE): the Turnstile
+                // Prerequisites the builder points out (5.0.0): the Turnstile
                 // switch, WordPress registration, the Account page post types.
                 'turnstile_enabled'     => wpuf_is_checkbox_or_toggle_on( wpuf_get_option( 'enable_turnstile', 'wpuf_general', 'off' ) ),
                 'registration_open'     => is_multisite() ? in_array( get_site_option( 'registration' ), [ 'user', 'all' ], true ) : (bool) get_option( 'users_can_register' ),
@@ -410,7 +410,7 @@ class Admin_Form_Builder {
      * The retired template hooks still fire once per builder page; their Vue
      * output is discarded (Builder\HookDeprecations, 4.4g).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return void
      */
@@ -519,7 +519,7 @@ class Admin_Form_Builder {
      * Run `wp_kses_post` on the setting texts the builder renders as HTML
      * (`note`, `long_help`) anywhere in the settings items tree.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array $items Builder settings items.
      *
@@ -589,7 +589,7 @@ class Admin_Form_Builder {
     /**
      * Get list of forms for the form switcher dropdown.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return array
      */
@@ -618,7 +618,7 @@ class Admin_Form_Builder {
     /**
      * Get subscription packs for visibility settings.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return array
      */

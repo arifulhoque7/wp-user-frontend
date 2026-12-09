@@ -5,7 +5,7 @@
  * Editor / Settings / Submissions read as one screen. Nothing to save here,
  * so no Save button (Preview is the same height, the bar keeps its height).
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { useEffect } from '@wordpress/element';
 import { __ } from '@wordpress/i18n';

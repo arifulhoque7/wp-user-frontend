@@ -3,7 +3,7 @@
  * colours with every third piece the User Frontend icon as a round chip,
  * falling across the screen for four seconds. Skipped under reduced motion.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { useEffect, useRef, useState } from '@wordpress/element';
 

@@ -158,7 +158,7 @@ class Payment {
      * The classic checkout markup (a pay page built with Elementor, an
      * unbuilt app): the form posts to send_to_gateway().
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array $resolved Checkout_Service::resolve() with status `open`
      *
@@ -355,7 +355,7 @@ class Payment {
      * The checkout in the frontend apps' look: the kit tokens and font of the
      * runtime sheet (the classic markup, ids and hooks stay as they are).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return void
      */

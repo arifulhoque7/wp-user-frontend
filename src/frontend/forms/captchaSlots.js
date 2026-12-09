@@ -3,7 +3,7 @@
  * submit that passed the captcha but failed later used up its challenge, so
  * the form takes fresh markup for them from the schema route.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 
 export const SERVER_CAPTCHAS = [ 'really_simple_captcha' ];

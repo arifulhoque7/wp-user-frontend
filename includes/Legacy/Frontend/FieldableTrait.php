@@ -68,7 +68,7 @@ trait FieldableTrait {
      * Populate available wp post types
      *
      * @since 2.5
-     * @since WPUF_SINCE Added `$with_terms` so callers that only need taxonomy names skip loading every term
+     * @since 5.0.0 Added `$with_terms` so callers that only need taxonomy names skip loading every term
      *
      * @param bool $with_terms Load the terms of each taxonomy (the form builder needs them).
      *
@@ -1118,7 +1118,7 @@ trait FieldableTrait {
      * @since 4.0.6 moved from Render_Form.php to FieldableTrait.php
      *
      * @param array $taxonomy
-     * @param int   $post_id  Product the terms were saved to. Since WPUF_SINCE.
+     * @param int   $post_id  Product the terms were saved to. Since 5.0.0.
      *
      * @return array
      */

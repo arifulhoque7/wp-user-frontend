@@ -67,7 +67,7 @@ trait FieldableTrait {
      * Populate available wp post types
      *
      * @since 2.5
-     * @since WPUF_SINCE Added `$with_terms` so callers that only need taxonomy names skip loading every term
+     * @since 5.0.0 Added `$with_terms` so callers that only need taxonomy names skip loading every term
      *
      * @param bool $with_terms Load the terms of each taxonomy (the form builder needs them).
      *
@@ -183,7 +183,7 @@ trait FieldableTrait {
      * value: the field's input is disabled, so the form posts nothing for it
      * and an empty title, content or term list would overwrite the post.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array $postarr Post arguments for wp_insert_post() (with `ID`)
      *
@@ -547,7 +547,7 @@ trait FieldableTrait {
      * Stop the submission with a captcha error: the class's own send_error()
      * when it has one, otherwise the request handler's (Post_Form_Handler has none).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string $message Error message
      *
@@ -773,7 +773,7 @@ trait FieldableTrait {
      * The attachments of a post that were picked from the Media Library (not
      * uploaded through the form): removing one detaches it, never deletes it.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int $post_id Post id
      *
@@ -1241,7 +1241,7 @@ trait FieldableTrait {
      * @since 4.0.6 moved from Render_Form.php to FieldableTrait.php
      *
      * @param array $taxonomy
-     * @param int   $post_id  Product the terms were saved to. Since WPUF_SINCE.
+     * @param int   $post_id  Product the terms were saved to. Since 5.0.0.
      *
      * @return array
      */

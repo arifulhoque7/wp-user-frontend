@@ -188,7 +188,7 @@ class Subscription {
      * checkout and payment use this one: a draft, private or trashed pack, or
      * any other post id, is not for sale.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int $sub_id Pack id.
      *
@@ -331,7 +331,7 @@ class Subscription {
     /**
      * @see \WeDevs\Wpuf\Admin\Subscriptions\Pack_Post_Type::register_post_type()
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      */
     public function register_post_type() {
         return $this->pack_post_type()->register_post_type();
@@ -340,7 +340,7 @@ class Subscription {
     /**
      * @see \WeDevs\Wpuf\Admin\Subscriptions\Pack_Post_Type::subscription_script()
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      */
     public function subscription_script() {
         return $this->pack_post_type()->subscription_script();
@@ -349,7 +349,7 @@ class Subscription {
     /**
      * @see \WeDevs\Wpuf\Admin\Subscriptions\Pack_Post_Type::get_all_post_type()
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      */
     public function get_all_post_type() {
         return $this->pack_post_type()->get_all_post_type();
@@ -358,7 +358,7 @@ class Subscription {
     /**
      * @see \WeDevs\Wpuf\Admin\Subscriptions\Pack_Post_Type::register_form()
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      */
     public function register_form() {
         return $this->pack_post_type()->register_form();
@@ -367,7 +367,7 @@ class Subscription {
     /**
      * @see \WeDevs\Wpuf\Admin\Subscriptions\Pack_Post_Type::after_registration()
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      */
     public function after_registration( $user_id ) {
         return $this->pack_post_type()->after_registration( $user_id );
@@ -376,7 +376,7 @@ class Subscription {
     /**
      * @see \WeDevs\Wpuf\Admin\Subscriptions\Pack_Post_Type::redirect_classic_screens()
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      */
     public function redirect_classic_pack_screens() {
         return $this->pack_post_type()->redirect_classic_screens();
@@ -385,7 +385,7 @@ class Subscription {
     /**
      * @see \WeDevs\Wpuf\Admin\Subscriptions\Pack_Post_Type::subs_redirect_pram()
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      */
     public function subs_redirect_pram( $response, $user_id ) {
         return $this->pack_post_type()->subs_redirect_pram( $response, $user_id );
@@ -394,7 +394,7 @@ class Subscription {
     /**
      * @see \WeDevs\Wpuf\Admin\Subscriptions\Payment_Flow::set_pending()
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      */
     public function set_pending( $postdata, $form_id, $form_settings, $form_vars ) {
         return $this->payment_flow()->set_pending( $postdata, $form_id, $form_settings, $form_vars );
@@ -403,7 +403,7 @@ class Subscription {
     /**
      * @see \WeDevs\Wpuf\Admin\Subscriptions\Payment_Flow::monitor_new_post()
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      */
     public function monitor_new_post( $post_id, $form_id, $form_settings ) {
         return $this->payment_flow()->monitor_new_post( $post_id, $form_id, $form_settings );
@@ -412,7 +412,7 @@ class Subscription {
     /**
      * @see \WeDevs\Wpuf\Admin\Subscriptions\Payment_Flow::monitor_new_draft_post()
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      */
     public function monitor_new_draft_post( $post_id, $form_id, $form_settings ) {
         return $this->payment_flow()->monitor_new_draft_post( $post_id, $form_id, $form_settings );
@@ -421,7 +421,7 @@ class Subscription {
     /**
      * @see \WeDevs\Wpuf\Admin\Subscriptions\Payment_Flow::post_redirect()
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      */
     public function post_redirect( $response, $post_id, $form_id, $form_settings ) {
         return $this->payment_flow()->post_redirect( $response, $post_id, $form_id, $form_settings );
@@ -430,7 +430,7 @@ class Subscription {
     /**
      * @see \WeDevs\Wpuf\Admin\Subscriptions\Payment_Flow::payment_received()
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      */
     public function payment_received( $info, $recurring ) {
         return $this->payment_flow()->payment_received( $info, $recurring );
@@ -439,7 +439,7 @@ class Subscription {
     /**
      * @see \WeDevs\Wpuf\Admin\Subscriptions\Payment_Flow::new_subscription()
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      */
     public function new_subscription( $user_id, $pack_id, $profile_id, $recurring, $status = null ) {
         return $this->payment_flow()->new_subscription( $user_id, $pack_id, $profile_id, $recurring, $status );
@@ -448,7 +448,7 @@ class Subscription {
     /**
      * @see \WeDevs\Wpuf\Admin\Subscriptions\Payment_Flow::handle_post_publish()
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      */
     public function handle_post_publish( $order_id ) {
         return $this->payment_flow()->handle_post_publish( $order_id );
@@ -457,7 +457,7 @@ class Subscription {
     /**
      * @see \WeDevs\Wpuf\Admin\Subscriptions\Payment_Flow::set_post_status()
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      */
     public function set_post_status( $post_id ) {
         return $this->payment_flow()->set_post_status( $post_id );
@@ -466,7 +466,7 @@ class Subscription {
     /**
      * @see \WeDevs\Wpuf\Admin\Subscriptions\Payment_Flow::get_payment_status()
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      */
     public function get_payment_status( $post_id ) {
         return $this->payment_flow()->get_payment_status( $post_id );
@@ -475,7 +475,7 @@ class Subscription {
     /**
      * @see \WeDevs\Wpuf\Admin\Subscriptions\Payment_Flow::user_subscription_cancel()
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      */
     public function user_subscription_cancel() {
         return $this->payment_flow()->user_subscription_cancel();
@@ -484,7 +484,7 @@ class Subscription {
     /**
      * @see \WeDevs\Wpuf\Admin\Subscriptions\Payment_Flow::handle_non_recur_subs()
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      */
     public function handle_non_recur_subs() {
         return $this->payment_flow()->handle_non_recur_subs();
@@ -493,7 +493,7 @@ class Subscription {
     /**
      * @see \WeDevs\Wpuf\Admin\Subscriptions\Payment_Flow::cancel_non_recurring_subscription()
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      */
     public function cancel_non_recurring_subscription() {
         return $this->payment_flow()->cancel_non_recurring_subscription();
@@ -502,7 +502,7 @@ class Subscription {
     /**
      * @see \WeDevs\Wpuf\Admin\Subscriptions\Payment_Flow::reset_user_subscription_data()
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      */
     public function reset_user_subscription_data( $post_id, $form_id, $form_settings, $form_vars ) {
         return $this->payment_flow()->reset_user_subscription_data( $post_id, $form_id, $form_settings, $form_vars );
@@ -511,7 +511,7 @@ class Subscription {
     /**
      * @see \WeDevs\Wpuf\Admin\Subscriptions\Payment_Flow::reset_trial()
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      */
     public function reset_trial( $sub_meta ) {
         return $this->payment_flow()->reset_trial( $sub_meta );
@@ -520,7 +520,7 @@ class Subscription {
     /**
      * @see \WeDevs\Wpuf\Admin\Subscriptions\Payment_Flow::insert_free_pack_subscribers()
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      */
     public function insert_free_pack_subscribers( $pack_id, $userdata ) {
         return $this->payment_flow()->insert_free_pack_subscribers( $pack_id, $userdata );
@@ -529,7 +529,7 @@ class Subscription {
     /**
      * @see \WeDevs\Wpuf\Admin\Subscriptions\Pack_Display::subscription_packs()
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      */
     public function subscription_packs( $atts = null ) {
         return $this->pack_display()->subscription_packs( $atts );
@@ -538,7 +538,7 @@ class Subscription {
     /**
      * @see \WeDevs\Wpuf\Admin\Subscriptions\Pack_Display::pack_details()
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      */
     public function pack_details( $pack, $details_meta, $current_pack_id = '', $coupon_status = false, $block_config = [] ) {
         return $this->pack_display()->pack_details( $pack, $details_meta, $current_pack_id, $coupon_status, $block_config );
@@ -547,7 +547,7 @@ class Subscription {
     /**
      * @see \WeDevs\Wpuf\Admin\Subscriptions\Pack_Display::pack_view_data()
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      */
     public function pack_view_data( $pack, $details_meta, $current_pack_id = '', $coupon_status = false, $block_config = [] ) {
         return $this->pack_display()->pack_view_data( $pack, $details_meta, $current_pack_id, $coupon_status, $block_config );
@@ -556,7 +556,7 @@ class Subscription {
     /**
      * @see \WeDevs\Wpuf\Admin\Subscriptions\Pack_Display::packdropdown()
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      */
     public function packdropdown( $packs, $selected = '' ) {
         return $this->pack_display()->packdropdown( $packs, $selected );
@@ -565,7 +565,7 @@ class Subscription {
     /**
      * @see \WeDevs\Wpuf\Admin\Subscriptions\Pack_Display::add_post_info()
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      */
     public function add_post_info( $form_id, $form_settings ) {
         return $this->pack_display()->add_post_info( $form_id, $form_settings );
@@ -574,7 +574,7 @@ class Subscription {
     /**
      * @see \WeDevs\Wpuf\Admin\Subscriptions\Pack_Display::subscription_info()
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      */
     public function subscription_info() {
         return $this->pack_display()->subscription_info();
@@ -583,7 +583,7 @@ class Subscription {
     /**
      * @see \WeDevs\Wpuf\Admin\Subscriptions\Pack_Display::get_details_meta_value()
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      */
     public function get_details_meta_value() {
         return $this->pack_display()->get_details_meta_value();
@@ -592,7 +592,7 @@ class Subscription {
     /**
      * @see \WeDevs\Wpuf\Admin\Subscriptions\Pack_Display::force_pack_notice()
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      */
     public function force_pack_notice( $text, $id, $form_settings ) {
         return $this->pack_display()->force_pack_notice( $text, $id, $form_settings );
@@ -601,7 +601,7 @@ class Subscription {
     /**
      * @see \WeDevs\Wpuf\Admin\Subscriptions\Pack_Display::force_pack_permission()
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      */
     public function force_pack_permission( $perm, $id, $form_settings ) {
         return $this->pack_display()->force_pack_permission( $perm, $id, $form_settings );
@@ -610,7 +610,7 @@ class Subscription {
     /**
      * The pack post type group (built on first use).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return Pack_Post_Type
      */
@@ -625,7 +625,7 @@ class Subscription {
     /**
      * The payment flow group (built on first use).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return Payment_Flow
      */
@@ -640,7 +640,7 @@ class Subscription {
     /**
      * The pack display group (built on first use).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return Pack_Display
      */

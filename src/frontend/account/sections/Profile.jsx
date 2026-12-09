@@ -4,7 +4,7 @@
  * `PUT /account/password`: the same rules and messages as the classic AJAX
  * actions, inline per-field errors from the server's `data.field`.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { useDispatch } from '@wordpress/data';
 import { useEffect, useState } from '@wordpress/element';

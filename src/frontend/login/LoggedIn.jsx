@@ -5,7 +5,7 @@
  *
  * Data: Renderer::logged_in_card() (`user`, `account_url`, `logout_url`).
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { __, sprintf } from '@wordpress/i18n';
 import { Avatar, Button, icons } from '@wpuf/frontend-kit';

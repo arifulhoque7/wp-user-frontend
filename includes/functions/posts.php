@@ -8,7 +8,7 @@ use WeDevs\Wpuf\Platform\Stores\Stores;
  * function keeps its name.
  *
  * @package WP_User_Frontend
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 
 /**
@@ -49,10 +49,10 @@ function wpuf_show_post_status( $status ) {
  *
  * @return array attachment list
  *
- * @deprecated WPUF_SINCE Not used by WP User Frontend any more; kept as public API.
+ * @deprecated 5.0.0 Not used by WP User Frontend any more; kept as public API.
  */
 function wpfu_get_attachments( $post_id ) {
-    _deprecated_function( __FUNCTION__, 'WPUF_SINCE' );
+    _deprecated_function( __FUNCTION__, '5.0.0' );
 
     $att_list = [];
 
@@ -892,7 +892,7 @@ function wpuf_get_attachment_id_from_url( $attachment_url = '' ) {
  * suggest of the classic text taxonomy input): the last comma-separated part
  * of the input, 2 characters at least.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  *
  * @param string $taxonomy Taxonomy
  * @param string $search   What was typed (all of the input)
@@ -938,7 +938,7 @@ function wpuf_tag_suggestions( $taxonomy, $search, array $term_ids = [] ) {
  * The URL the classic tag suggest (jQuery `suggest()`) reads: the REST route
  * `wpuf/v1/terms/suggest`, which answers plain text, one name per line.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  *
  * @param string $taxonomy Taxonomy
  * @param int[]  $term_ids Only these terms, empty for all
@@ -959,7 +959,7 @@ function wpuf_tag_suggest_url( $taxonomy, array $term_ids = [] ) {
  * Non logged in users tag autocomplete
  *
  * @since 2.1.9
- * @deprecated WPUF_SINCE The suggest reads the REST route `wpuf/v1/terms/suggest` (wpuf_tag_suggestions()).
+ * @deprecated 5.0.0 The suggest reads the REST route `wpuf/v1/terms/suggest` (wpuf_tag_suggestions()).
  *
  * @global object $wpdb
  */
@@ -1225,7 +1225,7 @@ function wpuf_form_posts_count( $form_id ) {
  * pending posts do not), so a flag left over from an earlier Save Draft does
  * not count.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  *
  * @param int $post_id Post id
  *
@@ -1337,10 +1337,10 @@ function wpuf_is_post_editable( $post ) {
  * @return array                single image size returned if parameter size is passed
  *                              full array of all the sizes will return otherwise
  *
- * @deprecated WPUF_SINCE Not used by WP User Frontend any more; kept as public API.
+ * @deprecated 5.0.0 Not used by WP User Frontend any more; kept as public API.
  */
 function wpuf_get_image_sizes_array( $size = '' ) {
-    _deprecated_function( __FUNCTION__, 'WPUF_SINCE' );
+    _deprecated_function( __FUNCTION__, '5.0.0' );
 
     $additional_image_sizes   = wp_get_additional_image_sizes();
     $intermediate_image_sizes = get_intermediate_image_sizes();
@@ -1624,7 +1624,7 @@ function wpuf_user_can_edit_post( $post_id, $check_settings = true ) {
  * Handles `{dashboard_link}`, `{taxonomy_<slug>}`, `{author_meta_<key>}` and the
  * placeholders added through the `wpuf_notification_placeholders` filter.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  *
  * @param string $content Notification to, subject or body.
  * @param int    $user_id Post author ID.
@@ -1687,7 +1687,7 @@ function wpuf_replace_notification_placeholders( $content, $user_id, $post_id ) 
      * Return an array of `'{placeholder}' => 'value'` pairs. Values are put
      * into the e-mail as they are, so escape them (esc_html, esc_url).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array  $placeholders Placeholder => value pairs.
      * @param int    $post_id      Post ID.
@@ -1711,7 +1711,7 @@ function wpuf_replace_notification_placeholders( $content, $user_id, $post_id ) 
  * prefixed WordPress keys (`wp_capabilities`, `wp_user-settings`...) and a few
  * other WordPress and WPUF keys that store login or location data.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  *
  * @param string $key User meta key.
  *
@@ -1731,7 +1731,7 @@ function wpuf_author_meta_placeholder_allowed( $key ) {
     /**
      * Filter whether a user meta key may be used in the `{author_meta_<key>}` notification placeholder
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param bool   $allowed Whether the key may be printed.
      * @param string $key     User meta key.

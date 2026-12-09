@@ -37,7 +37,7 @@ namespace WeDevs\Wpuf\TwoFactor;
  * form can run the second step. Application passwords for API requests
  * still work for the account they belong to.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 class Login_Controller {
 
@@ -113,7 +113,7 @@ class Login_Controller {
      * Remember which user an application password authenticated, so only
      * that account skips the second step for this request.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param \WP_User $user User the application password belongs to.
      */
@@ -126,7 +126,7 @@ class Login_Controller {
     /**
      * Whether this user would be asked for a second factor at sign-in
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int $user_id User ID.
      *
@@ -161,7 +161,7 @@ class Login_Controller {
      * form's REST route. Errors go to `wpuf_login_errors`; a wrong code keeps
      * the challenge pending (pending_step()).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return string|null Where to go once signed in; null on failure
      */
@@ -355,7 +355,7 @@ class Login_Controller {
      * request, which then signs the user in; release it on `wp_login` if that
      * ever matters.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return void
      */
@@ -378,7 +378,7 @@ class Login_Controller {
      * They still run when a later `authenticate` filter replaced our 2FA
      * error with a real failure.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string         $username Username or email address.
      * @param \WP_Error|null $error    Why the sign-in stopped.
@@ -412,7 +412,7 @@ class Login_Controller {
      * Same pending / denied user status that WPUF Pro checks at the password
      * step, with the messages from its settings.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int $user_id User ID.
      *
@@ -657,7 +657,7 @@ class Login_Controller {
     /**
      * The second step this request left pending, for the React login form
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return array Empty when none; `step` "method" (token, choices) or "code" (token, destination)
      */
@@ -754,7 +754,7 @@ class Login_Controller {
     /**
      * Error shown when an account with 2FA signs in outside the WPUF login form
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return string
      */

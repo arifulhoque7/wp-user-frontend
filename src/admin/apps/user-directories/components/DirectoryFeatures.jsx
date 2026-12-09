@@ -5,7 +5,7 @@
  * and help as the classic editor (AdvancedControl.js). The forms and their
  * facet fields come with the screen's options (`profile_forms`).
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { __, sprintf } from '@wordpress/i18n';
 import { Button, Checkbox, MultiSelect, NumberInput, Select, TextInput } from '@wpuf/components';

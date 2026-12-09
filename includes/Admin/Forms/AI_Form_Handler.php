@@ -54,7 +54,7 @@ class AI_Form_Handler {
      * Handle AI form template action
      *
      * @since 4.2.1
-     * @since WPUF_SINCE Prints the React screen (Admin\Screens\AiFormBuilder).
+     * @since 5.0.0 Prints the React screen (Admin\Screens\AiFormBuilder).
      *
      * @return void
      */
@@ -100,7 +100,7 @@ class AI_Form_Handler {
      * On a site on the classic UI (ADR 0010) develop's Vue AI form builder page
      * prints instead (Legacy\Admin\AI_Form_Handler, same checks, exits).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string $method Handler method of develop's copy
      *
@@ -121,7 +121,7 @@ class AI_Form_Handler {
      * and capability, notices removed, `wpuf_load_ai_form_builder_page` (Admin
      * enqueues the app there), admin header, the screen, admin footer.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string $nonce_action Nonce action of the URL
      * @param string $screen_id    Current screen id
@@ -174,7 +174,7 @@ class AI_Form_Handler {
     /**
      * Redirect to the admin app's AI form builder route when the app runs it.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string $form_type post|profile
      *
@@ -213,7 +213,7 @@ class AI_Form_Handler {
     /**
      * The AI form builder screen from the platform container.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return AiFormBuilder
      */

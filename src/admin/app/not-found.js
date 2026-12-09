@@ -1,7 +1,7 @@
 /**
  * The admin app's not-found card (a state card).
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { __ } from '@wordpress/i18n';
 import renderStateCard from './state-card';

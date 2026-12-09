@@ -3,7 +3,7 @@
  * Platform REST controller base
  *
  * @package WP_User_Frontend
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 
 namespace WeDevs\Wpuf\Platform\REST;
@@ -20,7 +20,7 @@ use WP_REST_Response;
  * errors. The frozen controllers (FormListController, SubscriptionController, SettingsController)
  * extend it too and keep their own paths, arguments, permissions and responses.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 abstract class RestController extends WP_REST_Controller implements RestRoute {
 
@@ -42,7 +42,7 @@ abstract class RestController extends WP_REST_Controller implements RestRoute {
      * A permission callback for a WPUF capability: logged out 401, missing
      * capability 403.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string $cap One of the Caps constants
      *
@@ -65,7 +65,7 @@ abstract class RestController extends WP_REST_Controller implements RestRoute {
     /**
      * Register one route of this controller's namespace.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string   $path       Route (with its leading slash)
      * @param string   $methods    Methods (WP_REST_Server constants)
@@ -95,7 +95,7 @@ abstract class RestController extends WP_REST_Controller implements RestRoute {
      * `page`, `per_page` (1-100), `orderby` (from the given columns), `order`
      * (asc / desc) and the search string.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string[] $orderby         Sortable columns
      * @param string   $default_orderby Column sorted on by default
@@ -156,7 +156,7 @@ abstract class RestController extends WP_REST_Controller implements RestRoute {
     /**
      * A response with `X-WP-Total` / `X-WP-TotalPages` headers.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array $items    Items of the current page
      * @param int   $total    Total items
@@ -178,7 +178,7 @@ abstract class RestController extends WP_REST_Controller implements RestRoute {
     /**
      * A `wpuf_{resource}_{reason}` error.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string $reason  Short reason, e.g. 'not_found'
      * @param string $message Translated message
@@ -193,7 +193,7 @@ abstract class RestController extends WP_REST_Controller implements RestRoute {
     /**
      * Cast to int.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param mixed $value Value
      *
@@ -206,7 +206,7 @@ abstract class RestController extends WP_REST_Controller implements RestRoute {
     /**
      * Cast to bool; 'yes', 'on', 'true', '1' are true.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param mixed $value Value
      *
@@ -223,7 +223,7 @@ abstract class RestController extends WP_REST_Controller implements RestRoute {
     /**
      * Cast to string (arrays and objects become '').
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param mixed $value Value
      *
@@ -236,7 +236,7 @@ abstract class RestController extends WP_REST_Controller implements RestRoute {
     /**
      * Cast to array ('' and null become [], a scalar becomes [ scalar ]).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param mixed $value Value
      *
@@ -257,7 +257,7 @@ abstract class RestController extends WP_REST_Controller implements RestRoute {
      * with the `wpuf_rate_limit_client_address` filter); keying on the
      * account too keeps one visitor's typos from locking the others out.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param \WeDevs\Wpuf\Platform\Contracts\Rate_Limiter $limiter Limiter
      * @param string                                          $key     What is limited, e.g. 'login_form'

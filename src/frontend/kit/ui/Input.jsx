@@ -3,7 +3,7 @@
  * billing fields), for the account, checkout and login screens. The post
  * and registration forms keep their own field markup and sheet (forms.css).
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { forwardRef } from '@wordpress/element';
 import cn from './cn';

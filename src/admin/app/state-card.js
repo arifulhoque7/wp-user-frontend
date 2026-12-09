@@ -3,7 +3,7 @@
  * in the kit EmptyState's look. Such a route loads no screen sheet (nor React),
  * so the card is plain DOM and brings its few rules itself, once.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 
 const CSS = `

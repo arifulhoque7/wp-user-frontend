@@ -3,7 +3,7 @@
  * Post forms screen (list and builder)
  *
  * @package WP_User_Frontend
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 
 namespace WeDevs\Wpuf\Admin\Screens;
@@ -18,7 +18,7 @@ use WeDevs\Wpuf\Platform\Stores\Stores;
  * User Frontend > Post Forms: the React forms list, or the form builder for
  * `action=edit|add-new`.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 class PostFormsList extends Screen {
 
@@ -44,7 +44,7 @@ class PostFormsList extends Screen {
     /**
      * Menu slug
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return string
      */
@@ -55,7 +55,7 @@ class PostFormsList extends Screen {
     /**
      * The list shows notices; the builder removes them (Admin_Form_Builder).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return bool
      */
@@ -66,7 +66,7 @@ class PostFormsList extends Screen {
     /**
      * Load step: the `wpuf_load_post_forms` hook (builder init and list actions listen).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return void
      */
@@ -140,7 +140,7 @@ class PostFormsList extends Screen {
      * Admin app routes: the post forms list, the builder and the AI form
      * builder (task 5d).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return array[]
      */
@@ -235,7 +235,7 @@ class PostFormsList extends Screen {
      * actions ran in the load step and redirected with their notice) or a
      * form's builder.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return string
      */
@@ -254,7 +254,7 @@ class PostFormsList extends Screen {
     /**
      * On the app page: the load hook (as on the list page) and the list's assets.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return void
      */
@@ -286,7 +286,7 @@ class PostFormsList extends Screen {
      * App load groups: the list, and the builder (its own stylesheets; any
      * form's data comes over REST when its builder opens).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return callable[]
      */
@@ -353,7 +353,7 @@ class PostFormsList extends Screen {
     /**
      * Window globals of the list route.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return array
      */

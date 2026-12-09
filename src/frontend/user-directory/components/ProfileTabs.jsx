@@ -3,7 +3,7 @@
  * and labels): a keyboard tablist (arrows, Home, End), one panel at a time,
  * each tab's page loaded the first time it opens.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { useEffect, useRef, useState } from '@wordpress/element';
 import { ServerHtml, SkeletonLines, loadAssets } from '@wpuf/frontend-kit';

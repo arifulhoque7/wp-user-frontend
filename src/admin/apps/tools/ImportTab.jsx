@@ -3,7 +3,7 @@
  * (`POST wpuf/v1/admin/tools/import`, the classic upload's checks). The file
  * is not added to the Media Library.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { useRef, useState } from '@wordpress/element';
 import { __ } from '@wordpress/i18n';

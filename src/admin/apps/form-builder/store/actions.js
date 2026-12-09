@@ -105,7 +105,7 @@ export function cloneRepeatField( repeatFieldId, index, newId ) {
 /**
  * Move a field from one canvas list to another (or inside one).
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  *
  * @param {Object} from `{ container, index }` (container ids: utils/dndTree.js)
  * @param {Object} to   `{ container, index }`, insertion index before the field leaves

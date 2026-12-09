@@ -20,7 +20,7 @@ namespace WeDevs\Wpuf\TwoFactor;
  * before output. We don't escape inside `<style>`/`<script>` because
  * `wp_kses_post()` strips them entirely — keep card markup HTML-only.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 class Default_Card_Renderer {
 

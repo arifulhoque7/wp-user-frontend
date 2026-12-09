@@ -3,7 +3,7 @@
  * The single React admin app page
  *
  * @package WP_User_Frontend
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 
 namespace WeDevs\Wpuf\Admin\App;
@@ -22,7 +22,7 @@ use WeDevs\Wpuf\Admin\Screens\Registry;
  * (Screens\Registry::load()). A screen that is not in the app yet keeps its
  * page; the app opens it with a normal page load.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 class AppPage {
 
@@ -64,7 +64,7 @@ class AppPage {
     /**
      * Hooks of the app page (called from Menu::admin_menu when the app is on).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string $hook_suffix Hook suffix of the app page
      *
@@ -78,7 +78,7 @@ class AppPage {
     /**
      * Routes of the app: every screen's routes, in app or page mode.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return array[]
      */
@@ -108,7 +108,7 @@ class AppPage {
         /**
          * Filters the routes of the admin app.
          *
-         * @since WPUF_SINCE
+         * @since 5.0.0
          *
          * @param array[] $routes Routes.
          */
@@ -138,7 +138,7 @@ class AppPage {
      * Load step of the app page: load every screen that runs in the app, the
      * way its own page loads it, then the shell.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return void
      */
@@ -271,7 +271,7 @@ class AppPage {
      * a link when one of its screens' routes opens (a `disabled` link would
      * still be fetched).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string $tag    Link tag
      * @param string $handle Handle
@@ -302,7 +302,7 @@ class AppPage {
      * Move the inline CSS of held stylesheets into their placeholders (WordPress
      * prints inline styles outside the link tag filter).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return void
      */
@@ -390,7 +390,7 @@ class AppPage {
      * Screen slug of the route the app page opened with (an old page redirect),
      * or '' (e.g. a hash route the server cannot see).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return string
      */
@@ -401,7 +401,7 @@ class AppPage {
     /**
      * Render the app mount.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return void
      */
@@ -423,7 +423,7 @@ class AppPage {
     /**
      * Start capturing admin notices.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return void
      */
@@ -434,7 +434,7 @@ class AppPage {
     /**
      * Stop capturing admin notices.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return void
      */
@@ -448,7 +448,7 @@ class AppPage {
      * keep WordPress's look. Runs on the app page only, right before
      * `admin_notices`.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return void
      */
@@ -486,7 +486,7 @@ class AppPage {
     /**
      * Whether a hook callback is defined in the free or the Pro plugin.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param mixed $callback Hook callback.
      *
@@ -532,7 +532,7 @@ class AppPage {
     /**
      * Body classes of the app page.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string $classes Admin body classes
      *
@@ -547,7 +547,7 @@ class AppPage {
      * (a classic screen may cover only some routes, e.g. the forms list but
      * not the builder yet).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param \WeDevs\Wpuf\Admin\Ui_Switch $switch Switch
      * @param string                          $slug   Menu slug
@@ -570,7 +570,7 @@ class AppPage {
      * a click is a hash change, not a page load. Registration is untouched
      * (slugs, capabilities, hook suffixes); only the printed link changes.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return void
      */

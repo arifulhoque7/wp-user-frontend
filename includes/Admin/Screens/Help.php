@@ -3,7 +3,7 @@
  * Help screen
  *
  * @package WP_User_Frontend
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 
 namespace WeDevs\Wpuf\Admin\Screens;
@@ -15,14 +15,14 @@ use WeDevs\Wpuf\Admin\Help_Content;
  * src/admin/apps/help); the content comes from Admin\Help_Content. The old
  * `page=wpuf-support` URL redirects there.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 class Help extends Screen {
 
     /**
      * Menu slug
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return string
      */
@@ -33,7 +33,7 @@ class Help extends Screen {
     /**
      * Admin app route.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return array[]
      */
@@ -57,7 +57,7 @@ class Help extends Screen {
     /**
      * The old page opens the route.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return string
      */
@@ -68,7 +68,7 @@ class Help extends Screen {
     /**
      * On the app page: the Help app and the admin pages sheet.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return void
      */
@@ -80,7 +80,7 @@ class Help extends Screen {
     /**
      * Window globals of the route (Admin\Help_Content).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return array
      */

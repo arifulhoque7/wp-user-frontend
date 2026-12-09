@@ -3,7 +3,7 @@
  * table (kit PostsTable: featured image, title, status, date, view),
  * ten a page.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { __ } from '@wordpress/i18n';
 import { PostsTable, icons } from '@wpuf/frontend-kit';

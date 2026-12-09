@@ -33,7 +33,7 @@ class API {
     /**
      * The core REST controllers (wpuf()->api->subscription, ->form_list, ->settings).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return object[]
      */

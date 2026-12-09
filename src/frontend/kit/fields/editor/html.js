@@ -17,7 +17,7 @@
  * - roundTrips(): whether the editor gives back the content it was given
  *   (normalised DOM trees). When it does not, the field opens in TinyMCE.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 
 const MARKER = /<!--\s*(more|nextpage)([^>]*?)-->/gi;

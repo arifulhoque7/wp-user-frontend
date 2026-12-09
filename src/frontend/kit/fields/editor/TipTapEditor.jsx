@@ -11,7 +11,7 @@
  * editor checks that it gives back what it was given; when it does not,
  * `onFallback()` lets the field open in TinyMCE instead.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { useEffect, useRef, useState } from '@wordpress/element';
 import { __, sprintf } from '@wordpress/i18n';

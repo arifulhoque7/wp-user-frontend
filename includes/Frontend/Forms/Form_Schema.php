@@ -3,7 +3,7 @@
  * The JSON schema of a post form for the React renderer
  *
  * @package WP_User_Frontend
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 
 namespace WeDevs\Wpuf\Frontend\Forms;
@@ -23,7 +23,7 @@ use WP_Error;
  * and the markup the printing hooks produce (`slots`), captured in the order
  * and with the arguments the classic renderer fires them.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 class Form_Schema implements Form_Schema_Provider {
 
@@ -47,7 +47,7 @@ class Form_Schema implements Form_Schema_Provider {
      * Settings the renderer needs. Notification bodies, recipients and the
      * rest of the builder's admin-only data stay server-side.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      */
     const SETTINGS = [
         'post_type',
@@ -117,7 +117,7 @@ class Form_Schema implements Form_Schema_Provider {
      * Templates whose classic render is kept as server markup (their output
      * carries state or scripts the field needs: captcha words, inline JS).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      */
     const SERVER_RENDERED = [ 'shortcode', 'action_hook', 'really_simple_captcha', 'math_captcha', 'google_map', 'signature_field' ];
 
@@ -133,7 +133,7 @@ class Form_Schema implements Form_Schema_Provider {
     /**
      * User fields (Pro profile forms): template => the WP_User property they edit.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      */
     const USER_PROPS = [
         'user_login'   => 'user_login',
@@ -151,7 +151,7 @@ class Form_Schema implements Form_Schema_Provider {
      * control for (or, like `spellchecker`, the browser covers). A toolbar
      * with any other button (a plugin's TinyMCE button) keeps TinyMCE.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      */
     const TIPTAP_BUTTONS = [
         '|',
@@ -188,7 +188,7 @@ class Form_Schema implements Form_Schema_Provider {
     /**
      * Field templates that need a library on the page.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      */
     const NEEDS = [
         'image_upload'        => 'uploads',
@@ -211,7 +211,7 @@ class Form_Schema implements Form_Schema_Provider {
     /**
      * The schema of a form, for a new post or for editing one.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int   $form_id Form id
      * @param int   $post_id Post being edited (0 for a new post)
@@ -316,7 +316,7 @@ class Form_Schema implements Form_Schema_Provider {
         /**
          * Filters the schema the React post form renders from.
          *
-         * @since WPUF_SINCE
+         * @since 5.0.0
          *
          * @param array $schema  Schema
          * @param int   $form_id Form id
@@ -332,7 +332,7 @@ class Form_Schema implements Form_Schema_Provider {
      * slots `profile_edit()` fires, the login link, the subscription pack
      * parameters a registration started from a pack carries.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int    $form_id Form id
      * @param string $mode    'registration' | 'profile'
@@ -478,7 +478,7 @@ class Form_Schema implements Form_Schema_Provider {
     /**
      * The markup the printing hooks of `Profile_Form::profile_edit()` produce.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param Form   $form     Form
      * @param int    $form_id  Form id
@@ -534,7 +534,7 @@ class Form_Schema implements Form_Schema_Provider {
     /**
      * Which form edits a post, after the edit checks of `edit_post_shortcode`.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int $post_id Post id
      *
@@ -566,7 +566,7 @@ class Form_Schema implements Form_Schema_Provider {
      * Whether this request is the form builder's Preview of this form by an
      * admin (`?wpuf_preview=1&form_id=N`, the same check as Form_Preview).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int $form_id Form id
      *
@@ -583,7 +583,7 @@ class Form_Schema implements Form_Schema_Provider {
      * A form without fields has nothing to submit: instead of a lone submit
      * button, a notice (with a builder button for those who may edit forms).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array  $state   Gate state
      * @param array  $fields  Described fields
@@ -620,7 +620,7 @@ class Form_Schema implements Form_Schema_Provider {
      * The gate of a new submission (the login and role checks of `render_form`,
      * then `is_submission_open`), as `open` + the message to show instead.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param Form $form    Form
      * @param int  $form_id Form id
@@ -697,7 +697,7 @@ class Form_Schema implements Form_Schema_Provider {
     /**
      * The Log in (back to this page) and Register buttons of a login gate.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param bool $register Offer Register too (when the site takes sign-ups)
      *
@@ -731,7 +731,7 @@ class Form_Schema implements Form_Schema_Provider {
      * entry limit reached (wpuf_show_form_limit_message()). The messages come
      * through the `before_form` slot; the button stays locked in React too.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int   $form_id  Form id
      * @param array $settings Form settings
@@ -765,7 +765,7 @@ class Form_Schema implements Form_Schema_Provider {
      * Pro's Profile_Form::login_url() builds it: wp-login.php unless "Login /
      * registration override" is on and a login page is set.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return string
      */
@@ -784,7 +784,7 @@ class Form_Schema implements Form_Schema_Provider {
     /**
      * The gate of an edit (locks and the dashboard settings of `edit_post_shortcode`).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int $post_id Post id
      *
@@ -853,7 +853,7 @@ class Form_Schema implements Form_Schema_Provider {
     /**
      * The facts of the post being edited that the submit needs back.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int $post_id Post id
      *
@@ -876,7 +876,7 @@ class Form_Schema implements Form_Schema_Provider {
     /**
      * The settings subset the renderer gets.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array $settings All settings
      * @param int   $form_id  Form id
@@ -895,7 +895,7 @@ class Form_Schema implements Form_Schema_Provider {
         /**
          * Filters the form settings the React renderer receives.
          *
-         * @since WPUF_SINCE
+         * @since 5.0.0
          *
          * @param array $subset   Settings sent to the client
          * @param array $settings All stored settings
@@ -907,7 +907,7 @@ class Form_Schema implements Form_Schema_Provider {
     /**
      * Guest posting facts (`guest_fields()` of the classic renderer).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array $settings Settings
      *
@@ -929,7 +929,7 @@ class Form_Schema implements Form_Schema_Provider {
     /**
      * The "Featured" checkbox facts (`render_featured_field()`).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array $settings Settings
      * @param int   $post_id  Post id
@@ -953,7 +953,7 @@ class Form_Schema implements Form_Schema_Provider {
      * The names of every field saved on the form, inner column and repeat
      * fields included (Pro Frontend::add_conditional_field_names()).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return string[]
      */
@@ -981,7 +981,7 @@ class Form_Schema implements Form_Schema_Provider {
     /**
      * The sample text older builders put in new fields: template => [ setting => texts ].
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return array
      */
@@ -998,7 +998,7 @@ class Form_Schema implements Form_Schema_Provider {
      * before it, for a notice that would otherwise leave the visitor at a
      * dead end. '' when no account page is set.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string $label Link text
      *
@@ -1015,7 +1015,7 @@ class Form_Schema implements Form_Schema_Provider {
      * The fields as the renderer sees them: visibility applied, unknown
      * templates dropped, values filled in edit mode, column fields recursed.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array $fields  Fields
      * @param int   $post_id Post id (0 for a new post)
@@ -1183,7 +1183,7 @@ class Form_Schema implements Form_Schema_Provider {
      * through wp_dropdown_categories / the checklist), the field's own
      * exclusions applied.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array $field Field settings
      *
@@ -1225,7 +1225,7 @@ class Form_Schema implements Form_Schema_Provider {
     /**
      * The field's Exclude / Include / Child of setting as get_terms() arguments.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array $field Field settings
      * @param array $args  get_terms() arguments to add to
@@ -1253,7 +1253,7 @@ class Form_Schema implements Form_Schema_Provider {
      * under it (Form_Field_Post_Taxonomy::most_used_terms()): only terms the
      * field offers, by post count, `term_list_limit` of them (default 10, at most 50).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array $field Field settings
      *
@@ -1288,7 +1288,7 @@ class Form_Schema implements Form_Schema_Provider {
     /**
      * The stored attachments of an upload field, for the previews in edit mode.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param mixed $value Attachment id(s)
      *
@@ -1330,7 +1330,7 @@ class Form_Schema implements Form_Schema_Provider {
     /**
      * The stored value of a field for the post being edited.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param object $field_object Field object
      * @param array  $field        Field settings
@@ -1383,7 +1383,7 @@ class Form_Schema implements Form_Schema_Provider {
      * Form_Field_MultiDropdown::render()). Sent as one string, no option of a
      * multi-pick showed as picked on edit.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string $template Field template
      * @param mixed  $value    Stored value
@@ -1411,7 +1411,7 @@ class Form_Schema implements Form_Schema_Provider {
      * serialized / plain array or a comma list. Reading only the first row
      * showed one file and the next save dropped the others.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array $rows Meta rows (get_*_meta( ..., false ))
      *
@@ -1432,7 +1432,7 @@ class Form_Schema implements Form_Schema_Provider {
      * The stored value of a user field (profile mode): the WP_User property for
      * the core fields, the user meta for the rest.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param object $field_object Field object
      * @param array  $field        Field settings
@@ -1484,7 +1484,7 @@ class Form_Schema implements Form_Schema_Provider {
      * The countries a country, address or phone field offers (the field's own
      * show / hide lists applied, as the classic field does with JS).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array $field Field settings
      *
@@ -1527,7 +1527,7 @@ class Form_Schema implements Form_Schema_Provider {
      * inline script, after which the page-level wptexturize() skips the form,
      * so only post forms get this.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array $field Field
      *
@@ -1581,7 +1581,7 @@ class Form_Schema implements Form_Schema_Provider {
     /**
      * The field templates the React form shows as their classic markup.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return string[]
      */
@@ -1591,7 +1591,7 @@ class Form_Schema implements Form_Schema_Provider {
          * server markup (fields whose render carries state or scripts the app
          * does not rebuild). Their inputs post with the form.
          *
-         * @since WPUF_SINCE
+         * @since 5.0.0
          *
          * @param string[] $templates Templates
          */
@@ -1607,7 +1607,7 @@ class Form_Schema implements Form_Schema_Provider {
      * the React editor matches and filters written for the classic one
      * still apply.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array $field   Field settings
      * @param int   $form_id Form id
@@ -1700,7 +1700,7 @@ class Form_Schema implements Form_Schema_Provider {
      * checks that the content round-trips through TipTap unchanged and opens
      * TinyMCE when it does not.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array $field Described field (with `editor` and `value`)
      *
@@ -1724,7 +1724,7 @@ class Form_Schema implements Form_Schema_Provider {
         /**
          * Filters the editor of a rich field in the React frontend form.
          *
-         * @since WPUF_SINCE
+         * @since 5.0.0
          *
          * @param string $engine `tiptap` or `tinymce`
          * @param array  $field  Described field
@@ -1737,7 +1737,7 @@ class Form_Schema implements Form_Schema_Provider {
     /**
      * Which libraries the fields need, with the keys the client must have.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array $fields Described fields
      *
@@ -1806,7 +1806,7 @@ class Form_Schema implements Form_Schema_Provider {
      * that field components show: the password strength warnings. Same strings,
      * same text domain, so the translations stay.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return array
      */
@@ -1822,7 +1822,7 @@ class Form_Schema implements Form_Schema_Provider {
      * The markup the printing hooks produce, in the order the classic
      * renderer fires them and with the same arguments.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param Form  $form     Form
      * @param int   $form_id  Form id

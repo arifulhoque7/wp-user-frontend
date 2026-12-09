@@ -3,7 +3,7 @@
  * User profile subscription
  *
  * @package WP_User_Frontend
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 
 namespace WeDevs\Wpuf\Admin\Subscriptions;
@@ -16,7 +16,7 @@ use WeDevs\Wpuf\Platform\Stores\Stores;
  * A user's subscription pack on the profile screen: the details section, its
  * save, the pack dropdown and the pack removal (`remove_user_pack()`, REST `admin/users/{id}/pack`).
  *
- * @since WPUF_SINCE Moved out of Admin_Subscription, which keeps the hooks and delegates.
+ * @since 5.0.0 Moved out of Admin_Subscription, which keeps the hooks and delegates.
  */
 class User_Profile {
 
@@ -28,7 +28,7 @@ class User_Profile {
     protected $admin;
 
     /**
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param Admin_Subscription $admin The facade.
      */
@@ -479,7 +479,7 @@ class User_Profile {
      * `wpuf/v1/admin/users/{id}/pack`): the user pack, the PayPal recurring
      * profile, the subscriber row. The caller checks the capability.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int $user_id User
      * @param int $pack_id Pack the user had (0: unknown, the subscriber row stays)
@@ -505,7 +505,7 @@ class User_Profile {
     /**
      * One meta value of a pack through the subscription store ('' when unknown).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int    $pack_id Pack id
      * @param string $key     Meta key

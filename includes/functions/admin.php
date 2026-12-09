@@ -6,7 +6,7 @@
  * function keeps its name.
  *
  * @package WP_User_Frontend
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 
 use WeDevs\Wpuf\Free\Pro_Prompt;
@@ -204,7 +204,7 @@ function wpuf_is_pro_active() {
  * (until it is updated): the builder does not show Pro's settings then, so the
  * stored ones it did not post are kept instead of lost.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  *
  * @param int    $form_id      Form id
  * @param string $settings_key Settings meta key

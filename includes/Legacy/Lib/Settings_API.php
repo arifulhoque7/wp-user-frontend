@@ -6,7 +6,7 @@ namespace WeDevs\Wpuf\Legacy\Lib;
  * Classic settings screen API: a frozen copy of develop's Lib/WeDevs_Settings_API.php
  * (4.3.x) for the classic Settings screen (ADR 0010). Removed with the classic screens.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 class Settings_API {
 
@@ -372,7 +372,7 @@ class Settings_API {
      * BEM namespace so the two selector types can evolve independently.
      * Used for things like 2FA methods, social login providers, etc.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array $args settings field args
      *
@@ -395,7 +395,7 @@ class Settings_API {
      * and per-card data attribute come from $config so each caller emits
      * its own CSS namespace and JS hook target.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array $args   settings field args
      * @param array $config renderer configuration: block, data_attribute

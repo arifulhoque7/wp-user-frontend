@@ -3,7 +3,7 @@
  * The overview blocks of the `[wpuf_dashboard]` page
  *
  * @package WP_User_Frontend
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 
 namespace WeDevs\Wpuf\Frontend\Dashboard;
@@ -20,14 +20,14 @@ use WP_Query;
  * its own setting under Settings > Frontend Posting > Dashboard and is left
  * out (null / empty) when off. Everything is about the current user.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 class Dashboard_Overview {
 
     /**
      * Statuses with a card, in order, with their card tone.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      */
     const STATUSES = [
         'publish' => 'green',
@@ -39,7 +39,7 @@ class Dashboard_Overview {
     /**
      * The block settings and their defaults (all on).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      */
     const BLOCKS = [
         'status_cards'    => 'dashboard_status_cards',
@@ -73,7 +73,7 @@ class Dashboard_Overview {
     private $account;
 
     /**
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param Dashboard_Service        $service Dashboard service
      * @param Account_Service          $account Account service
@@ -88,7 +88,7 @@ class Dashboard_Overview {
     /**
      * Which blocks the owner switched on.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return bool[] block => on
      */
@@ -110,7 +110,7 @@ class Dashboard_Overview {
     /**
      * Every block's data for the shortcode's attributes.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array $atts Attributes (Dashboard_Service::attributes())
      *
@@ -142,7 +142,7 @@ class Dashboard_Overview {
         /**
          * Filters the overview blocks of the React `[wpuf_dashboard]` page.
          *
-         * @since WPUF_SINCE
+         * @since 5.0.0
          *
          * @param array $data Blocks data
          * @param array $atts Shortcode attributes
@@ -156,7 +156,7 @@ class Dashboard_Overview {
      * facts: member since, the bio (Settings > Dashboard > Show user bio),
      * the public posts link and the active plan.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array|null $plan Plan card data
      *
@@ -180,7 +180,7 @@ class Dashboard_Overview {
      * The status cards: how many of the list's posts are in each status the
      * list shows (the shortcode's own query, so `form_id` and the rest apply).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array $atts Attributes
      *
@@ -209,7 +209,7 @@ class Dashboard_Overview {
     /**
      * Quick actions: submit a new post, edit the profile, the account page.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return array[] [ key, label, url, primary ]
      */
@@ -260,7 +260,7 @@ class Dashboard_Overview {
      * drafts), and, only when posting needs a plan, no or an expired plan,
      * a plan payment waiting for the owner, a plan with no posts left.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array      $atts Attributes
      * @param array|null $plan Plan card data
@@ -421,7 +421,7 @@ class Dashboard_Overview {
      * "what is left" lists the list's post types (0 left included) and
      * featured items, not every post type the plan names.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array $atts Attributes
      *
@@ -475,7 +475,7 @@ class Dashboard_Overview {
     /**
      * The last approved comments on the member's posts of the list's types.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array $atts Attributes
      *
@@ -517,7 +517,7 @@ class Dashboard_Overview {
     /**
      * The member's last payments, and where all of them are listed.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return array
      */

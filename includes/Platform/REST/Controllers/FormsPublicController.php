@@ -3,7 +3,7 @@
  * REST: the post form on the front end (schema, submit, draft, helpers)
  *
  * @package WP_User_Frontend
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 
 namespace WeDevs\Wpuf\Platform\REST\Controllers;
@@ -25,7 +25,7 @@ use WP_REST_Server;
  * same service (and therefore the same validation, hooks and redirects) as
  * the admin-ajax action.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 class FormsPublicController extends RestController {
 
@@ -65,7 +65,7 @@ class FormsPublicController extends RestController {
     private $renderer;
 
     /**
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param Form_Schema         $schema      Schema builder
      * @param Submission_Service  $submissions Submissions
@@ -173,7 +173,7 @@ class FormsPublicController extends RestController {
      * names). A post form follows `can_read`; a published profile form
      * (Pro registration / profile) is open to the visitor filling it.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param WP_REST_Request $request Request
      *
@@ -192,7 +192,7 @@ class FormsPublicController extends RestController {
     /**
      * Reading the form: logged in, or a form that accepts guests.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param WP_REST_Request $request Request
      *
@@ -216,7 +216,7 @@ class FormsPublicController extends RestController {
      * Saving a draft: logged in, and (as `can_submit`) a draft or trashed form takes no
      * entries; its editors may still test it.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param WP_REST_Request $request Request
      *
@@ -242,7 +242,7 @@ class FormsPublicController extends RestController {
      * Submitting: `can_read` (guests are rate limited in the handler). The form nonce
      * is checked by the service, the captcha by the legacy validator.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param WP_REST_Request $request Request
      *
@@ -268,7 +268,7 @@ class FormsPublicController extends RestController {
     /**
      * Editing and drafts: a logged-in user.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param WP_REST_Request $request Request
      *
@@ -290,7 +290,7 @@ class FormsPublicController extends RestController {
      * Embeds: the server fetches the URL (wp_oembed_get()), so only users who
      * may write posts, as core's own oEmbed proxy (`edit_posts`).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param WP_REST_Request $request Request
      *
@@ -313,7 +313,7 @@ class FormsPublicController extends RestController {
     /**
      * Whether a form accepts guests.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int $form_id Form id
      *
@@ -328,7 +328,7 @@ class FormsPublicController extends RestController {
     /**
      * GET /forms/{id}/schema
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param WP_REST_Request $request Request
      *
@@ -349,7 +349,7 @@ class FormsPublicController extends RestController {
     /**
      * POST /forms/{id}/submissions
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param WP_REST_Request $request Request
      *
@@ -370,7 +370,7 @@ class FormsPublicController extends RestController {
     /**
      * PUT /forms/{id}/submissions/{post_id}
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param WP_REST_Request $request Request
      *
@@ -386,7 +386,7 @@ class FormsPublicController extends RestController {
     /**
      * POST /forms/{id}/drafts
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param WP_REST_Request $request Request
      *
@@ -403,7 +403,7 @@ class FormsPublicController extends RestController {
      * `search` the terms whose name matches (the suggestions of the text /
      * ajax taxonomy input, as `wpuf_ajax_tag_search` gives them; 20 at most).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param WP_REST_Request $request Request
      *
@@ -459,7 +459,7 @@ class FormsPublicController extends RestController {
     /**
      * A viewable taxonomy, or one the user may assign terms of.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param WP_REST_Request $request Request
      *
@@ -480,7 +480,7 @@ class FormsPublicController extends RestController {
      * (jQuery `suggest()`, which sends `q`); answers plain text, one name per
      * line, as `wpuf_ajax_tag_search` did (serve_text()).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param WP_REST_Request $request Request
      *
@@ -495,7 +495,7 @@ class FormsPublicController extends RestController {
     /**
      * Serve the `terms/suggest` answer as plain text instead of JSON.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param bool              $served  Whether the request was served already
      * @param \WP_HTTP_Response $result  Result
@@ -522,7 +522,7 @@ class FormsPublicController extends RestController {
      * stored form, never from the request, so the taxonomy and its exclusions
      * are the ones the form defines.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param WP_REST_Request $request Request
      *
@@ -563,7 +563,7 @@ class FormsPublicController extends RestController {
     /**
      * The select markup taxnomy_select() prints, for wp_kses().
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return array
      */
@@ -591,7 +591,7 @@ class FormsPublicController extends RestController {
     /**
      * POST /forms/{id}/embed: the oEmbed markup of a URL (the editor's "insert embed").
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param WP_REST_Request $request Request
      *
@@ -617,7 +617,7 @@ class FormsPublicController extends RestController {
     /**
      * GET /forms/{id}/states?country=: the states of a country (the address field).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param WP_REST_Request $request Request
      *
@@ -641,7 +641,7 @@ class FormsPublicController extends RestController {
     /**
      * The body parameters as submit input (route parameters removed).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param WP_REST_Request $request Request
      *
@@ -663,7 +663,7 @@ class FormsPublicController extends RestController {
     /**
      * A service result as a response.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array|WP_Error $result Result
      *

@@ -3,7 +3,7 @@
  * REST: clear the frontend edit lock of a post
  *
  * @package WP_User_Frontend
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 
 namespace WeDevs\Wpuf\Platform\REST\Controllers;
@@ -19,7 +19,7 @@ use WP_REST_Server;
  * screen (assets/js/wpuf-admin.js), which posted `wpuf_clear_schedule_lock`
  * to admin-ajax before. For who may edit others' posts and this post.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 class PostLockController extends RestController {
 
@@ -48,7 +48,7 @@ class PostLockController extends RestController {
     /**
      * Who may clear the lock.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param WP_REST_Request $request Request
      *
@@ -80,7 +80,7 @@ class PostLockController extends RestController {
     /**
      * DELETE /admin/posts/{id}/lock
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param WP_REST_Request $request Request
      *

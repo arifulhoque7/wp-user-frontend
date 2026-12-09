@@ -8,7 +8,7 @@
  * acts on. Unlike FlyHR no generic second line is added: WPUF's messages are
  * develop's full sentences.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { createElement } from '@wordpress/element';
 import { toast } from '@wedevs/plugin-ui';
@@ -64,7 +64,7 @@ const cardFor = ( type ) => ( message, data = {} ) => {
  * Patch the shared toast once (idempotent: free and Pro bundles may both
  * import this).
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  *
  * @return {void}
  */

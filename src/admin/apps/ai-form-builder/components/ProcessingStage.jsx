@@ -4,7 +4,7 @@
  * a popping party emoji with a confetti burst from it) and `onComplete` after
  * 2.5 s (develop's FormProcessingStage.vue timing).
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { __ } from '@wordpress/i18n';
 import { useEffect, useState } from '@wordpress/element';

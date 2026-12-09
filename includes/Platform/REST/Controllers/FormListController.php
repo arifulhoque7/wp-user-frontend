@@ -148,7 +148,7 @@ class FormListController extends RestController {
      * The posts submitted through one post form (the `_wpuf_form_id` meta),
      * newest first, for the forms list's Submissions table.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param WP_REST_Request $request Request.
      *
@@ -223,7 +223,7 @@ class FormListController extends RestController {
          * 'action' => [ 'label', 'route' (a wpuf/v1 POST route), 'data' ] shown
          * as a link next to the badge; the rows load again after it ]).
          *
-         * @since WPUF_SINCE
+         * @since 5.0.0
          *
          * @param array $extra_columns Columns.
          * @param int   $form_id       Form ID.
@@ -274,7 +274,7 @@ class FormListController extends RestController {
             /**
              * One row of a post form's Submissions page.
              *
-             * @since WPUF_SINCE
+             * @since 5.0.0
              *
              * @param array    $item    Row data (see `wpuf_form_submissions_columns` for `extra`).
              * @param \WP_Post $post    Submitted post.
@@ -304,7 +304,7 @@ class FormListController extends RestController {
     /**
      * The form header data of a post form's pages (Overview, Submissions).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int $form_id Form ID.
      *
@@ -344,7 +344,7 @@ class FormListController extends RestController {
      * days against the period before, the all-time count per status and the
      * latest five submissions.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param WP_REST_Request $request Request.
      *
@@ -456,7 +456,7 @@ class FormListController extends RestController {
         /**
          * Post types the forms list endpoint may list.
          *
-         * @since WPUF_SINCE
+         * @since 5.0.0
          *
          * @param string[] $post_types Form post types.
          */
@@ -511,7 +511,7 @@ class FormListController extends RestController {
                     'settings_user_role'  => ! empty( $settings['role'] ) ? $settings['role'] : '',
                     'post_count'          => $post_count,
                     'pending_count'       => $pending_count,
-                    // Read-only extras for the list's columns and badges (WPUF_SINCE).
+                    // Read-only extras for the list's columns and badges (5.0.0).
                     'post_type_label'     => $this->post_type_label( $settings ),
                     'payment'             => $this->payment_summary( $settings ),
                     'settings_roles'      => isset( $refs[ $post_id ] ) ? $refs[ $post_id ] : [],

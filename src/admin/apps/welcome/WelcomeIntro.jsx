@@ -8,7 +8,7 @@
  * It sits over whatever route opened, whose stylesheet is not this one, so
  * it is styled inline (its keyframes come with it).
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { useEffect, useRef, useState } from '@wordpress/element';
 import { __, sprintf } from '@wordpress/i18n';

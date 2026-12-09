@@ -1,7 +1,7 @@
 /**
  * Badge (the kit's Pill): a small rounded label in a tone.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import cn from './cn';
 

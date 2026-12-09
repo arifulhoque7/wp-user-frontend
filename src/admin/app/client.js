@@ -3,7 +3,7 @@
  * these helpers so it works both inside the app (one page, hash routes) and
  * on its own page (app off, older Pro, third parties enqueueing the bundle).
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 
 let context = null;

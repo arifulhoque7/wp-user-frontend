@@ -3,7 +3,7 @@
  * Helpers of the single React admin app (one admin page, hash routes)
  *
  * @package WP_User_Frontend
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 
 /**
@@ -12,7 +12,7 @@
  * Always true: the classic per-page admin screens were removed. The function
  * stays because Pro and outside code check it (`function_exists`).
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  *
  * @return bool
  */
@@ -23,7 +23,7 @@ function wpuf_admin_app_enabled() {
 /**
  * URL of a route of the admin app, e.g. `wpuf_admin_app_url( '/post-forms/12/edit' )`.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  *
  * @param string $route Route path.
  * @param array  $args  Route query arguments.
@@ -40,7 +40,7 @@ function wpuf_admin_app_url( $route = '/', $args = [] ) {
 /**
  * Whether the current admin request is the admin app page.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  *
  * @return bool
  */
@@ -55,7 +55,7 @@ function wpuf_is_admin_app() {
  * or the admin app page opened on that screen's route (old page redirects
  * carry the screen's query arguments, e.g. list action notices).
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  *
  * @param string $slug Screen page slug, e.g. `wpuf-post-forms`.
  *

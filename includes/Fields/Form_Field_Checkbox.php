@@ -104,7 +104,7 @@ class Form_Field_Checkbox extends Field_Contract {
     /**
      * Columns setting shared by the checkbox and radio fields
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return array
      */
@@ -131,7 +131,7 @@ class Form_Field_Checkbox extends Field_Contract {
      *
      * Fields without a columns value keep the plain wrapper class.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array $field_settings
      *

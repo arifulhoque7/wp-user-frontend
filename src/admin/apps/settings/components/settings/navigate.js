@@ -4,7 +4,7 @@
  * section, on that section, and leaves the search. Edits made so far stay
  * in the store (Save still saves them).
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 export const OPEN_SECTION_EVENT = 'wpuf-settings-open-section';
 

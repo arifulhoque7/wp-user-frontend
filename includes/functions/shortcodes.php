@@ -6,7 +6,7 @@
  * function keeps its name.
  *
  * @package WP_User_Frontend
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 
 /**
@@ -92,10 +92,10 @@ function wpuf_shortcode_map( $location, $post_id = null, $args = [], $meta_key =
  * @param int    $user_id
  * @param array  $args
  *
- * @deprecated WPUF_SINCE Not used by WP User Frontend any more; kept as public API.
+ * @deprecated 5.0.0 Not used by WP User Frontend any more; kept as public API.
  */
 function wpuf_shortcode_map_user( $meta_key, $user_id = null, $args = [] ) {
-    _deprecated_function( __FUNCTION__, 'WPUF_SINCE' );
+    _deprecated_function( __FUNCTION__, '5.0.0' );
 
     $location = get_user_meta( $user_id, $meta_key, true );
     wpuf_shortcode_map( $location, null, $args, $meta_key );
@@ -234,7 +234,7 @@ function wpuf_has_shortcode( $shortcode = '', $post_id = false ) {
  * saved, then removes NUL and other control bytes, so the text that is
  * checked matches the text that ends up stored.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  *
  * @param string $value raw (unslashed) submitted value
  *
@@ -451,7 +451,7 @@ if ( ! defined( 'WPUF_STRIP_SHORTCODE_PASSES' ) ) {
  * a builder element. Without this the frontend assets never get enqueued on
  * such pages and every script driven WPUF form stops working.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  *
  * @param string $shortcode shortcode tag, without brackets
  * @param int    $post_id   post to inspect
@@ -508,7 +508,7 @@ function wpuf_builder_layout_has_shortcode( $shortcode, $post_id ) {
  * The browser shows the same text; WordPress never decodes the entities before
  * it parses shortcodes.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  *
  * @param string $text
  *
@@ -529,7 +529,7 @@ function wpuf_escape_shortcode_brackets( $text ) {
  * do_shortcode() still runs shortcodes found there. HTML comments are left as
  * they are: block markup keeps its JSON and do_shortcode() never runs inside them.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  *
  * @param string $content
  *
@@ -575,7 +575,7 @@ function wpuf_strip_shortcodes_fully( $content ) {
  * off): instead of their raw text, nothing for visitors and a one-line hint
  * for administrators. Restricted content stays hidden.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  *
  * @return void
  */

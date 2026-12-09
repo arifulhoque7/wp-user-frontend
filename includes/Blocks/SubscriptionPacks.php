@@ -7,14 +7,14 @@ namespace WeDevs\Wpuf\Blocks;
 /**
  * Subscription Packs Gutenberg block
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 class SubscriptionPacks {
 
     /**
      * Initialize the block
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return void
      */
@@ -27,7 +27,7 @@ class SubscriptionPacks {
      *
      * The "wpuf" block category is registered by the PostForm block.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return void
      */
@@ -76,7 +76,7 @@ class SubscriptionPacks {
     /**
      * Get data to pass to the block editor via wp_localize_script
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return array
      */
@@ -120,7 +120,7 @@ class SubscriptionPacks {
     /**
      * Server-side render callback for the block
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array $attributes Block attributes
      *
@@ -197,7 +197,7 @@ class SubscriptionPacks {
         /**
          * Filter the block configuration before rendering
          *
-         * @since WPUF_SINCE
+         * @since 5.0.0
          *
          * @param array $block_config Block configuration array
          * @param array $attributes   Raw block attributes

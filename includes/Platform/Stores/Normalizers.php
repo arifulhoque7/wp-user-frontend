@@ -3,7 +3,7 @@
  * Store normalizers
  *
  * @package WP_User_Frontend
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 
 namespace WeDevs\Wpuf\Platform\Stores;
@@ -12,7 +12,7 @@ namespace WeDevs\Wpuf\Platform\Stores;
  * Shape rules the stores apply before writing, kept in one place (they were
  * copied between Admin_Form_Builder::save_form() and Form_Settings_Cleanup).
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 class Normalizers {
 
@@ -30,7 +30,7 @@ class Normalizers {
      * Form settings as they may be stored: without Pro, the Pro-only
      * notification settings are dropped (top level and inside `notification`).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param mixed     $settings   Form settings
      * @param bool|null $pro_active Pro state (null: detect)
@@ -67,7 +67,7 @@ class Normalizers {
      * Whether a list meta write (notifications, integrations) would only turn a
      * stored empty value ('' or no meta) into `[]`, which develop never wrote.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param mixed $value  Value to store
      * @param mixed $stored Stored value
@@ -88,7 +88,7 @@ class Normalizers {
      * "pending" status mail. The React builder writes it only when the toggle
      * changes, so a missing value is filled from the toggle on save.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array $settings Registration form settings
      *
@@ -114,7 +114,7 @@ class Normalizers {
      * showed the other bar. A missing value is filled with develop's
      * `progressive` while multi-step is on (owner decision 2026-10-05).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array $settings Form settings
      *
@@ -146,7 +146,7 @@ class Normalizers {
      * above them. Missing keys get develop's first option; the builder shows the
      * same (owner decision 2026-10-08); stored values stay as they are.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array $settings Form settings
      *
@@ -181,7 +181,7 @@ class Normalizers {
      * 2026-10-08, QA story 15); stored values stay. The builder also fills the
      * MailPoet 3 list (its first list) before the save.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array $settings Form settings
      *
@@ -219,7 +219,7 @@ class Normalizers {
      * the post. Missing keys get the shown values (owner decision 2026-10-08);
      * stored values stay as they are.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array $settings Form settings
      *
@@ -257,7 +257,7 @@ class Normalizers {
      * screens send JSON with `\n`. A string whose text equals the stored one
      * keeps the stored bytes, so an untouched save changes nothing (G3).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param mixed $value  Value from a React save (string or nested array)
      * @param mixed $stored The stored value at the same place, if any
@@ -291,7 +291,7 @@ class Normalizers {
      * breaks. Edited bodies come from the editor in both screens; only the
      * untouched default differs without this.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param mixed $default Field default
      *

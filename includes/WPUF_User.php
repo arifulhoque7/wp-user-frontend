@@ -84,7 +84,7 @@ class WPUF_User {
     /**
      * Lock or unlock the user's frontend posting, with the reason shown to them.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string $locked 'yes' / 'no'
      * @param string $reason Reason text
@@ -99,7 +99,7 @@ class WPUF_User {
     /**
      * Lock or unlock the user's frontend editing, with the reason shown to them.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string $locked 'yes' / 'no'
      * @param string $reason Reason text
@@ -180,7 +180,7 @@ class WPUF_User {
      * Keys stored before hashing, and keys older than seven days, are refused;
      * the user can ask for a new link from the login form.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string $key Key from the activation link.
      *

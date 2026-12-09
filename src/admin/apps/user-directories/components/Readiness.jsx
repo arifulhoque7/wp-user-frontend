@@ -5,7 +5,7 @@
  * directories to work fully (DirectoryService::prerequisites(): pretty
  * permalinks, an account page), each as a notice with its one-click fix.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { useState } from '@wordpress/element';
 import { __, _n, sprintf } from '@wordpress/i18n';

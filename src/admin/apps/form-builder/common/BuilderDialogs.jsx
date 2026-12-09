@@ -5,7 +5,7 @@
  * and the hidden taxonomy fields notice. Each `open*()` returns a promise
  * that settles when the dialog closes.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { __, sprintf } from '@wordpress/i18n';
 import { ConfirmDialog, dialogs } from '@wpuf/components';

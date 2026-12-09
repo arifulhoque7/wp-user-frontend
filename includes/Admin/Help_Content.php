@@ -3,7 +3,7 @@
  * Help page content
  *
  * @package WP_User_Frontend
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 
 namespace WeDevs\Wpuf\Admin;
@@ -14,14 +14,14 @@ namespace WeDevs\Wpuf\Admin;
  * Used by the admin app's `#/help`
  * route (Admin\Screens\Help), so both show the same text.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 class Help_Content {
 
     /**
      * Related docs articles per topic key.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return array[]
      */
@@ -204,7 +204,7 @@ class Help_Content {
     /**
      * The topics, in nav order.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return array[]
      */
@@ -304,7 +304,7 @@ class Help_Content {
     /**
      * A topic's body, printed from its partial (views/help/<id>.php).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string $id Topic id
      *
@@ -321,7 +321,7 @@ class Help_Content {
     /**
      * A topic's body as HTML (kses'd).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string $id Topic id
      *
@@ -337,7 +337,7 @@ class Help_Content {
     /**
      * A related article's link, with the Help page's utm tags.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array $article title, link
      *
@@ -358,7 +358,7 @@ class Help_Content {
     /**
      * The help cards under the topics.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return array[]
      */
@@ -391,7 +391,7 @@ class Help_Content {
     /**
      * All documentation link.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return string
      */
@@ -402,7 +402,7 @@ class Help_Content {
     /**
      * The weMail newsletter form (posted straight to weMail, as before).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return array
      */

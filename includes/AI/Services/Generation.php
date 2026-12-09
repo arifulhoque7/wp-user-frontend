@@ -3,7 +3,7 @@
  * AI form builder: generation service
  *
  * @package WP_User_Frontend
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 
 namespace WeDevs\Wpuf\AI\Services;
@@ -20,7 +20,7 @@ use WP_Error;
  * attempt log. Takes plain arguments; AI\RestController reads the request
  * and answers with the result.
  *
- * @since WPUF_SINCE Moved out of AI\RestController.
+ * @since 5.0.0 Moved out of AI\RestController.
  */
 class Generation {
 
@@ -49,7 +49,7 @@ class Generation {
     protected $settings;
 
     /**
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param FormGenerator      $form_generator The provider client.
      * @param SettingsStore|null $settings       The settings store (container default).
@@ -62,7 +62,7 @@ class Generation {
     /**
      * Generate a form from a prompt.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array $args {
      *     @type string $prompt               The prompt (required)
@@ -171,7 +171,7 @@ class Generation {
     /**
      * Log a generation attempt (last LOG_SIZE entries, option LOG_OPTION).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string $prompt The prompt
      * @param array  $result Generation result

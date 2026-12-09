@@ -9,14 +9,14 @@ use WeDevs\Wpuf\Modules\User_Directory\User_Directory;
  * the free User Directory module's own Admin_Menu as it was. Pro swaps in
  * its own classic screen (Pro's page) through `wpuf_admin_ui_screens`.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 class User_Directories {
 
     /**
      * Develop's load step (Admin_Menu::enqueue_scripts() on `load-{hook}`).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return void
      */
@@ -32,7 +32,7 @@ class User_Directories {
     /**
      * Develop's page (Admin_Menu::render_page()).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return void
      */

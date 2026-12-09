@@ -3,7 +3,7 @@
  * Form builder hook bridge
  *
  * @package WP_User_Frontend
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 
 namespace WeDevs\Wpuf\Builder;
@@ -31,7 +31,7 @@ namespace WeDevs\Wpuf\Builder;
  * form-element allowlist and returned per slot for the builder to render; inputs
  * named `wpuf_settings[...]` inside a slot are saved by `merge_posted_settings()`.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 class HookBridge {
 
@@ -66,7 +66,7 @@ class HookBridge {
     /**
      * Constructor
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string $form_type     'post' or 'profile'
      * @param array  $form_settings Stored form settings
@@ -79,7 +79,7 @@ class HookBridge {
     /**
      * Fire every bridged hook in develop's order and collect the output per slot.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array $settings_items Settings sections the builder shows (`settings_items`)
      *
@@ -423,7 +423,7 @@ class HookBridge {
     /**
      * Allowed markup for captured output: post content plus form controls.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return array
      */
@@ -502,7 +502,7 @@ class HookBridge {
      * sent: for each slot-owned key, the posted value wins and a key the slot did
      * not post (an unticked checkbox) is removed, as develop's form post did.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array $settings     Settings from the React builder
      * @param array $form_data    Parsed `form_data` (the builder form, slots included)

@@ -3,7 +3,7 @@
  * Mounts the React frontend apps for the WPUF shortcodes
  *
  * @package WP_User_Frontend
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 
 namespace WeDevs\Wpuf\Frontend;
@@ -22,14 +22,14 @@ use WeDevs\Wpuf\Platform\Contracts\App_Renderer;
  *   own way (with_source());
  * - the admin, and an app whose bundle is not built.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 class Renderer implements App_Renderer {
 
     /**
      * App per part: part => [ app script name, templates a theme can override ].
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      */
     const PARTS = [
         'post_form'      => [ 'forms', [] ],
@@ -77,7 +77,7 @@ class Renderer implements App_Renderer {
     /**
      * Whether an app bundle exists on disk (the PHP part ships before the apps).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string $app App name ('forms', 'account')
      *
@@ -92,7 +92,7 @@ class Renderer implements App_Renderer {
      * The bundle name of an app (the account bundle is `account-page`, so its
      * sheet does not collide with the classic account.css).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string $app App name
      *
@@ -107,7 +107,7 @@ class Renderer implements App_Renderer {
      * (the block render callback, an Elementor widget), which keeps their own
      * classic render.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string   $source  'block' or 'elementor'
      * @param callable $render  Produces the markup
@@ -128,7 +128,7 @@ class Renderer implements App_Renderer {
     /**
      * The source of the current shortcode call.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return string
      */
@@ -139,7 +139,7 @@ class Renderer implements App_Renderer {
     /**
      * Whether a theme overrides any template of a part (`wpuf_load_template` order).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string $part Part
      *
@@ -166,7 +166,7 @@ class Renderer implements App_Renderer {
     /**
      * Whether this call renders the React app of a part (else the classic template).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string $part Part (a PARTS key)
      *
@@ -185,7 +185,7 @@ class Renderer implements App_Renderer {
      * and the app's scripts enqueued. The wrapper keeps the classic wrapper
      * classes so CSS written for them still applies.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string $part     Part
      * @param array  $data     Boot data (JSON for the app)
@@ -216,7 +216,7 @@ class Renderer implements App_Renderer {
      * Build a part's React markup: the classic asset listeners on the hooks
      * the schema captures must not enqueue the classic bundle meanwhile.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string   $part  Part
      * @param callable $build Produces the markup
@@ -237,7 +237,7 @@ class Renderer implements App_Renderer {
     /**
      * Whether a React part is being built right now.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return bool
      */
@@ -249,7 +249,7 @@ class Renderer implements App_Renderer {
      * A notice in place of a part that cannot show (a closed form, a form or
      * directory that is not published), in the frontend notice look.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string $message Message (HTML allowed in post content)
      *
@@ -265,7 +265,7 @@ class Renderer implements App_Renderer {
      * Why a form or a user directory does not show, by its status: visitors
      * get a short line, users who can edit it get what to do.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int    $post_id Form or directory id
      * @param string $kind    form|directory
@@ -297,7 +297,7 @@ class Renderer implements App_Renderer {
      * app's `loggedin` view (avatar, greeting, account and log out buttons;
      * the classic `logged-in.php` shows the same facts).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param \WP_User $user The current user
      *
@@ -335,7 +335,7 @@ class Renderer implements App_Renderer {
      * icon, a title, the message and, for those who may edit forms, a button
      * to the builder. Same markup as the kit's StateCard.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array $state Schema state: title, message, action (label, url)
      *
@@ -362,7 +362,7 @@ class Renderer implements App_Renderer {
      * applies), the schema as boot data and a skeleton of the first rows. A
      * closed gate prints the classic notice instead of the app.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array  $schema The form schema (Form_Schema::build())
      * @param string $part   Part
@@ -446,7 +446,7 @@ class Renderer implements App_Renderer {
      * Whether a part was rendered as React in this request (the classic
      * assets stay off the page then).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string $part Part, or '' for any
      *
@@ -459,7 +459,7 @@ class Renderer implements App_Renderer {
     /**
      * Enqueue the runtime and one app (section 10 loading rule: only from here).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string $app App name
      *
@@ -510,7 +510,7 @@ class Renderer implements App_Renderer {
          * Fires when a frontend React app is enqueued: add-ons enqueue the
          * bundles that register their field components with the kit.
          *
-         * @since WPUF_SINCE
+         * @since 5.0.0
          *
          * @param string $app 'forms' | 'account'
          */

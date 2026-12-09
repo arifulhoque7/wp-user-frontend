@@ -3,7 +3,7 @@
  * Platform container: unknown service
  *
  * @package WP_User_Frontend
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 
 namespace WeDevs\Wpuf\Platform;
@@ -11,7 +11,7 @@ namespace WeDevs\Wpuf\Platform;
 /**
  * Thrown by Container::get() for an id that is not registered.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 class NotFoundException extends \RuntimeException {
 }

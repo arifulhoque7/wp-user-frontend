@@ -2,7 +2,7 @@
  * DESCRIPTION: One subscription's data and actions, shared by the card and the list row
  * DESCRIPTION: Edit, quick edit, publish / draft, trash, restore, delete, subscribers count
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { __, _n, sprintf } from '@wordpress/i18n';
 import { addQueryArgs } from '@wordpress/url';

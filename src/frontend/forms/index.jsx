@@ -3,7 +3,7 @@
  * root the shortcode rendered (several forms per page allowed), with the
  * schema the server put in the root's boot script.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { createRoot } from '@wordpress/element';
 import { mountAll } from '@wpuf/frontend-kit';

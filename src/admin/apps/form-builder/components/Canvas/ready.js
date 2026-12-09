@@ -3,7 +3,7 @@
  * that was just added (click, drop, duplicate) and enters with the app's
  * page-change fade; the rows of the first render do not.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 let ready = false;
 

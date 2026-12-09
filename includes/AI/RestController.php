@@ -34,7 +34,7 @@ use WP_REST_Server;
  * the AI settings and refreshing the model lists need `Caps::MANAGE_SITE`.
  *
  * @since 4.2.1
- * @since WPUF_SINCE On the platform REST base; services injected.
+ * @since 5.0.0 On the platform REST base; services injected.
  */
 class RestController extends PlatformRestController {
 
@@ -104,7 +104,7 @@ class RestController extends PlatformRestController {
      * Constructor.
      *
      * @since 4.2.1
-     * @since WPUF_SINCE Takes the services (container); builds defaults otherwise.
+     * @since 5.0.0 Takes the services (container); builds defaults otherwise.
      *
      * @param Generation|null        $generation    Generation service
      * @param Provider_Settings|null $settings      Provider settings service
@@ -353,7 +353,7 @@ class RestController extends PlatformRestController {
      * Who may use the AI form builder: logged out 401, otherwise
      * check_permission() or 403.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return true|WP_Error
      */
@@ -375,7 +375,7 @@ class RestController extends PlatformRestController {
      * a WPUF form: 404 otherwise. Editors may use the AI builder for new forms
      * but no longer rewrite an existing form they cannot edit.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param WP_REST_Request $request Request
      *
@@ -608,7 +608,7 @@ class RestController extends PlatformRestController {
     /**
      * POST refresh-models: the model lists of every provider with a saved key.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param WP_REST_Request $request Request
      *
@@ -716,7 +716,7 @@ class RestController extends PlatformRestController {
      * key, so a user of the AI builder cannot run up the bill (wpuf-pro#2006).
      * Filter `wpuf_rate_limit` (key `ai_provider_call`) changes the count.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return WP_Error|null 429 error when over the limit
      */
@@ -737,7 +737,7 @@ class RestController extends PlatformRestController {
     /**
      * The provider client when no service was given: the shared one, or a new one.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return FormGenerator
      */

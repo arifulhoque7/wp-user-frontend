@@ -9,7 +9,7 @@
  * meant for the next card). The cards are a radio group: click, or arrow
  * keys to move the choice.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { useRef } from '@wordpress/element';
 import { __, sprintf } from '@wordpress/i18n';

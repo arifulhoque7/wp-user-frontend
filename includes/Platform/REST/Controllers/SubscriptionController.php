@@ -391,7 +391,7 @@ class SubscriptionController extends RestController {
      * Published coupons (Pro) per pack: `_package` lists pack ids, or `all`.
      * Read only, for the pack cards; empty without the coupon post type.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return array { packs: { pack id: [ { id, code } ] }, all: int }
      */
@@ -584,7 +584,7 @@ class SubscriptionController extends RestController {
      * name, no negative price, and for a recurring plan a price above 0 and a
      * billing cycle of at least 1 (a 0 cycle reached PayPal as a 0 interval).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string $name         Sanitized plan name.
      * @param array  $subscription Posted plan.
@@ -682,7 +682,7 @@ class SubscriptionController extends RestController {
     /**
      * The classic pack form's fields from other plugins, for a pack (0: new).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param WP_REST_Request $request Request
      *
@@ -761,7 +761,7 @@ class SubscriptionController extends RestController {
     /**
      * Whether an id belongs to a subscription pack.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int $id Post id.
      *
@@ -775,7 +775,7 @@ class SubscriptionController extends RestController {
      * Keep only term ids from a submitted list, leaving each id's type as sent
      * so stored values keep the shape the screen has always written.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param mixed $ids Submitted ids.
      *

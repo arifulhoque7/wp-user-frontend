@@ -3,7 +3,7 @@
  * Core platform services
  *
  * @package WP_User_Frontend
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 
 namespace WeDevs\Wpuf\Platform\Providers;
@@ -25,14 +25,14 @@ use WeDevs\Wpuf\Platform\VersionGuard;
 /**
  * Registers the free plugin's core platform services.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 class CoreServiceProvider extends ServiceProvider {
 
     /**
      * Register services
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return void
      */

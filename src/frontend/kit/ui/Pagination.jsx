@@ -5,7 +5,7 @@
  * kit.css keeps `.wpuf-pagination` (the row) for the server's pagination
  * markup (wpuf_pagination()).
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { __, sprintf } from '@wordpress/i18n';
 import cn from './cn';

@@ -6,7 +6,7 @@
  * inputs of the form's DOM that the payload does not already carry, with
  * PHP's bracket names turned into nested objects / lists.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 
 /** `a[b][]` => [ 'a', 'b', '' ] */

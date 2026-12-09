@@ -3,7 +3,7 @@
  * Tools REST controller
  *
  * @package WP_User_Frontend
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 
 namespace WeDevs\Wpuf\Platform\REST\Controllers;
@@ -22,7 +22,7 @@ use WP_REST_Server;
  * delete, transactions, logout menu) need `manage_options`; export, import
  * and the shortcode list need the WPUF admin role.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 class ToolsController extends RestController {
 
@@ -50,7 +50,7 @@ class ToolsController extends RestController {
     /**
      * Constructor.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param ToolsService|null $tools The tools
      */
@@ -61,7 +61,7 @@ class ToolsController extends RestController {
     /**
      * Register the routes.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return void
      */
@@ -184,7 +184,7 @@ class ToolsController extends RestController {
     /**
      * Who may run the site-wide tools: as the classic page's handlers.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return true|WP_Error
      */
@@ -203,7 +203,7 @@ class ToolsController extends RestController {
     /**
      * Install the plugin pages.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return \WP_REST_Response
      */
@@ -216,7 +216,7 @@ class ToolsController extends RestController {
     /**
      * Delete the plugin settings.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return \WP_REST_Response
      */
@@ -229,7 +229,7 @@ class ToolsController extends RestController {
     /**
      * Empty the transactions table.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return \WP_REST_Response
      */
@@ -242,7 +242,7 @@ class ToolsController extends RestController {
     /**
      * Delete every post of a type.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param WP_REST_Request $request Request
      *
@@ -270,7 +270,7 @@ class ToolsController extends RestController {
     /**
      * Save Tools > Uninstall Settings.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param WP_REST_Request $request Request
      *
@@ -294,7 +294,7 @@ class ToolsController extends RestController {
     /**
      * Add a logout link to a menu.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param WP_REST_Request $request Request
      *
@@ -318,7 +318,7 @@ class ToolsController extends RestController {
     /**
      * Published forms of a type.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param WP_REST_Request $request Request
      *
@@ -331,7 +331,7 @@ class ToolsController extends RestController {
     /**
      * The export file's content.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param WP_REST_Request $request Request
      *
@@ -354,7 +354,7 @@ class ToolsController extends RestController {
     /**
      * Import forms from the uploaded `file`.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param WP_REST_Request $request Request
      *
@@ -374,7 +374,7 @@ class ToolsController extends RestController {
     /**
      * The onboarding box as it is now (the app's globals are from page load).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return \WP_REST_Response
      */
@@ -385,7 +385,7 @@ class ToolsController extends RestController {
     /**
      * The shortcode reference.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return \WP_REST_Response
      */
@@ -396,7 +396,7 @@ class ToolsController extends RestController {
     /**
      * A page of outgoing webhook and SMS deliveries.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param WP_REST_Request $request Request
      *

@@ -3,7 +3,7 @@
  * FormSuccessStage.vue). Nothing is editable here; text comes from the AI
  * response and is rendered as text.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { __ } from '@wordpress/i18n';
 

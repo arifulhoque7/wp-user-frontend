@@ -3,7 +3,7 @@
  * email, website, role, posts, joined, About meta fields) and a View
  * Profile action per row; scrolls sideways on narrow screens.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { __ } from '@wordpress/i18n';
 

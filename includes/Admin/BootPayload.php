@@ -3,7 +3,7 @@
  * Admin boot payload
  *
  * @package WP_User_Frontend
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 
 namespace WeDevs\Wpuf\Admin;
@@ -14,7 +14,7 @@ namespace WeDevs\Wpuf\Admin;
  * screen. The legacy globals (`wpuf_forms_list`, `wpuf_form_builder`,
  * `wpufSubscriptions`, `wpuf_settings`, …) stay printed with their keys.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 class BootPayload {
 
@@ -28,7 +28,7 @@ class BootPayload {
     /**
      * The payload for a screen.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string $screen Screen key (`post_forms`, `form_builder`, `subscriptions`, `settings`; Pro: `registration_forms`)
      *
@@ -58,7 +58,7 @@ class BootPayload {
         /**
          * The boot payload of every WPUF React admin screen.
          *
-         * @since WPUF_SINCE
+         * @since 5.0.0
          *
          * @param array  $data   Payload.
          * @param string $screen Screen key.
@@ -69,7 +69,7 @@ class BootPayload {
          * The boot payload of one WPUF React admin screen
          * (`wpuf_admin_boot_post_forms`, `_form_builder`, `_subscriptions`, `_settings`).
          *
-         * @since WPUF_SINCE
+         * @since 5.0.0
          *
          * @param array $data Payload.
          */
@@ -80,7 +80,7 @@ class BootPayload {
      * Switch-to-classic URLs of the screens that have a classic version
      * (none while the site forces one UI).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return array menu slug => URL
      */
@@ -102,7 +102,7 @@ class BootPayload {
     /**
      * Print the payload before a screen's app script (once per screen).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string $screen Screen key
      * @param string $handle App script handle
@@ -127,7 +127,7 @@ class BootPayload {
      * as on the screens' own pages). The shell sets `window.wpufAdmin` to the
      * active route's screen data on every route change.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string $handle Script printed before every screen bundle (the runtime)
      * @param array  $app    Routes, initial route, globals, styles, page URL

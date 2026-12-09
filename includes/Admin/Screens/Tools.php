@@ -3,7 +3,7 @@
  * Tools screen
  *
  * @package WP_User_Frontend
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 
 namespace WeDevs\Wpuf\Admin\Screens;
@@ -17,14 +17,14 @@ use WeDevs\Wpuf\Platform\Tools\ToolsService;
  * URL redirects there after `wpuf_load_tools`, so develop's GET / POST handlers
  * (Admin_Tools) still run on it.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 class Tools extends Screen {
 
     /**
      * Menu slug
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return string
      */
@@ -35,7 +35,7 @@ class Tools extends Screen {
     /**
      * The admin app route.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return array[]
      */
@@ -59,7 +59,7 @@ class Tools extends Screen {
     /**
      * The route the old URL opens: its tab and the classic handlers' message.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return string
      */
@@ -81,7 +81,7 @@ class Tools extends Screen {
      * handlers (Admin_Tools: reset / delete links, logout menu form) and
      * other listeners still run before the app opens.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return void
      */
@@ -98,7 +98,7 @@ class Tools extends Screen {
      * screens' load hooks fire in the app, as Post Forms and Subscriptions
      * do), then the route's assets.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return void
      */
@@ -114,7 +114,7 @@ class Tools extends Screen {
      * What the route needs up front (forms and shortcodes load from REST on
      * their tab).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return array
      */

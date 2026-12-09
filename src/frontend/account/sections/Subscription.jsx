@@ -2,7 +2,7 @@
  * The account page's Subscription section: the kit's SubscriptionCard with
  * the data of GET /account/subscription (Subscription_Schema::info()).
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { useEffect, useState } from '@wordpress/element';
 import { __ } from '@wordpress/i18n';

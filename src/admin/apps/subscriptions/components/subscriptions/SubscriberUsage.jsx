@@ -3,7 +3,7 @@
  * DESCRIPTION: pack and what is left (posts per type, featured items), on the user's current
  * DESCRIPTION: row only; "Details" opens every limit in the forms table look.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { useState } from '@wordpress/element';
 import { __, sprintf } from '@wordpress/i18n';

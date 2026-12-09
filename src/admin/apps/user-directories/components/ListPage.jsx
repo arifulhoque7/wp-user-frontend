@@ -6,7 +6,7 @@
  * duplicate run in place with a toast (trash can be undone from it). Rows can
  * be selected for the forms lists' bulk bar (trash; on Trash, restore / delete).
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { useDispatch, useSelect } from '@wordpress/data';
 import { useCallback, useEffect, useState } from '@wordpress/element';

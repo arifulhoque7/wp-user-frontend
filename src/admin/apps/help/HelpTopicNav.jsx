@@ -1,7 +1,7 @@
 /**
  * The topics list beside the content card.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { __ } from '@wordpress/i18n';
 import { FileText, House, LayoutDashboard, Lock, LockOpen, ShoppingCart, SquarePen, UserPlus } from 'lucide-react';

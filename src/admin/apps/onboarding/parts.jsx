@@ -1,7 +1,7 @@
 /**
  * Building blocks of the setup wizard's steps, on the shared components.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { __ } from '@wordpress/i18n';
 import { Button, Toggle } from '@wpuf/components';

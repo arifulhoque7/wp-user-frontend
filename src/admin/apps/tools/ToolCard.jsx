@@ -1,7 +1,7 @@
 /**
  * One tool: icon tile, title, text, actions.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 
 /**

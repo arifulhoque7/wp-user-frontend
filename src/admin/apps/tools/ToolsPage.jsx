@@ -3,7 +3,7 @@
  * Shortcodes tabs. The open tab is in the route query (`#/tools?tab=<id>`);
  * a `msg` there (from the classic handlers on the old URL) shows once.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { useEffect, useState } from '@wordpress/element';
 import { __ } from '@wordpress/i18n';

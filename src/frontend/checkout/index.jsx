@@ -7,7 +7,7 @@
  * The root renders synchronously (flushSync), so gateway scripts that look
  * for the pay form on DOM ready / window load find it, as on the classic page.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { createRoot, flushSync } from '@wordpress/element';
 import { mountAll } from '@wpuf/frontend-kit';

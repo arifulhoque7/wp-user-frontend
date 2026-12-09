@@ -5,7 +5,7 @@
  * cards with small markup previews, recent forms and a getting started
  * checklist computed from the site.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { createRoot, useCallback, useEffect, useState } from '@wordpress/element';
 import { __, _n, sprintf } from '@wordpress/i18n';

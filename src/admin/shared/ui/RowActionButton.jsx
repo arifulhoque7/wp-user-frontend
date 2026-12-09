@@ -3,7 +3,7 @@
  * rules, pricing options): one square bordered button as tall as the row's
  * inputs (36px), a + or - icon, a red hover on remove and a green one on add.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { cn } from '@wedevs/plugin-ui';
 import { Minus, Plus } from 'lucide-react';

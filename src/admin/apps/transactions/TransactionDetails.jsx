@@ -2,7 +2,7 @@
  * Every field of one payment: amount and status up top, then payment,
  * buyer, item and gateway sections with icons, and the payment's actions.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { __, sprintf } from '@wordpress/i18n';
 import { Button, Modal } from '@wpuf/components';

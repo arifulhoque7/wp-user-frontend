@@ -5,7 +5,7 @@
  * uninstall removes). Same
  * actions as the classic page, on `wpuf/v1/admin/tools/*`.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { useDispatch, useSelect } from '@wordpress/data';
 import { useEffect, useState } from '@wordpress/element';

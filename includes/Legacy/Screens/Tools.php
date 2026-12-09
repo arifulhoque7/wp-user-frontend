@@ -8,7 +8,7 @@ use WeDevs\Wpuf\Legacy\Admin\Admin_Tools;
  * Classic Tools screen: develop's User Frontend > Tools page (tabs Tools,
  * Import, Export, Shortcodes), copied as it was (ADR 0010).
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 class Tools {
 
@@ -20,7 +20,7 @@ class Tools {
     /**
      * Develop's load step (Menu::enqueue_tools_script()).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return void
      */
@@ -38,7 +38,7 @@ class Tools {
     }
 
     /**
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return void
      */
@@ -68,7 +68,7 @@ class Tools {
     }
 
     /**
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return void
      */

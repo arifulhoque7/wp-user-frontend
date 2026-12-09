@@ -3,7 +3,7 @@
  * `pro_feature_msg` comes wrapped in develop's `<p class="wpuf-...">` markup,
  * which the shared dialog would print as text.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  *
  * @param {string} message Configured message (may contain markup).
  *

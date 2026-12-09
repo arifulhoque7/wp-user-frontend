@@ -8,7 +8,7 @@
  * bad or expired link never reaches this form: the server shows the lost
  * password form with the notice instead.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { useRef, useState } from '@wordpress/element';
 import { __ } from '@wordpress/i18n';

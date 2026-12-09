@@ -3,7 +3,7 @@
  * REST: the account page of the current user
  *
  * @package WP_User_Frontend
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 
 namespace WeDevs\Wpuf\Platform\REST\Controllers;
@@ -22,7 +22,7 @@ use WP_REST_Server;
  * `wpuf/v1/account/...`: everything is about the logged-in user and nothing
  * accepts a user id. Visitors get 401 on every route.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 class AccountController extends RestController {
 
@@ -55,7 +55,7 @@ class AccountController extends RestController {
     private $plans;
 
     /**
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param Account_Service          $account Account service
      * @param Account_Photos           $photos  Account photos
@@ -175,7 +175,7 @@ class AccountController extends RestController {
     /**
      * Logged in, else 401.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return true|WP_Error
      */
@@ -190,7 +190,7 @@ class AccountController extends RestController {
     /**
      * GET /account: profile, sections, stats, settings.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return \WP_REST_Response
      */
@@ -218,7 +218,7 @@ class AccountController extends RestController {
     /**
      * GET /account/posts
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param WP_REST_Request $request Request
      *
@@ -240,7 +240,7 @@ class AccountController extends RestController {
     /**
      * DELETE /account/posts/{id}
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param WP_REST_Request $request Request
      *
@@ -255,7 +255,7 @@ class AccountController extends RestController {
     /**
      * GET /account/sections/{slug}: the PHP output of a section.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param WP_REST_Request $request Request
      *
@@ -278,7 +278,7 @@ class AccountController extends RestController {
     /**
      * PUT /account/profile
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param WP_REST_Request $request Request
      *
@@ -301,7 +301,7 @@ class AccountController extends RestController {
     /**
      * PUT /account/password
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param WP_REST_Request $request Request
      *
@@ -321,7 +321,7 @@ class AccountController extends RestController {
     /**
      * POST /account/avatar (multipart `wpuf_file`): the profile photo (Pro).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param WP_REST_Request $request Request
      *
@@ -334,7 +334,7 @@ class AccountController extends RestController {
     /**
      * DELETE /account/avatar: back to Gravatar or initials (Pro).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return \WP_REST_Response|WP_Error
      */
@@ -345,7 +345,7 @@ class AccountController extends RestController {
     /**
      * POST /account/cover (multipart `wpuf_file`): the header cover photo (Pro).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param WP_REST_Request $request Request
      *
@@ -358,7 +358,7 @@ class AccountController extends RestController {
     /**
      * DELETE /account/cover: back to the plain header band (Pro).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return \WP_REST_Response|WP_Error
      */
@@ -402,7 +402,7 @@ class AccountController extends RestController {
      * PUT /account/billing-address: save the billing address; on the pay page
      * (`type` + `id` of the item) also the tax rate and total for it.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param WP_REST_Request $request Request
      *
@@ -441,7 +441,7 @@ class AccountController extends RestController {
      * GET /account/subscription: the user's subscription card (the account
      * page's Subscription section, Subscription_Schema::info()).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return \WP_REST_Response
      */
@@ -456,7 +456,7 @@ class AccountController extends RestController {
      * (`html`, empty with `states: false` when the country has none) and the
      * states as options (`list`).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param WP_REST_Request $request Request
      *
@@ -498,7 +498,7 @@ class AccountController extends RestController {
     /**
      * The request body as an unslashed array.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param WP_REST_Request $request Request
      *

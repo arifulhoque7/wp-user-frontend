@@ -54,7 +54,7 @@ const dialogs = {
      * fields, the AI builder's failed generation): warning icon, title,
      * corner close, OK. `options` overrides any ConfirmDialog prop.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param {*}      message   Message.
      * @param {Object} [options] ConfirmDialog props (confirmText, children, className...).

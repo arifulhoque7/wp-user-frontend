@@ -48,7 +48,7 @@ class Shortcode {
      * Stand-in for Pro's content restriction shortcodes while Pro is off:
      * the protected text stays hidden (site admins still see it).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array|string $atts    Shortcode attributes
      * @param string|null  $content Protected content
@@ -68,7 +68,7 @@ class Shortcode {
     /**
      * Stand-in for Pro's registration / profile form shortcode while Pro is off.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return string
      */

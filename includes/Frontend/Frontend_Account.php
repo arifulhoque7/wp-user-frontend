@@ -17,7 +17,7 @@ class Frontend_Account {
     /**
      * The post the current user may preview as its author on this request
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @var int
      */
@@ -383,7 +383,7 @@ class Frontend_Account {
     /**
      * The React or classic decision for this request.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return Renderer
      */
@@ -394,7 +394,7 @@ class Frontend_Account {
     /**
      * The account data and actions.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return Account_Service
      */
@@ -409,7 +409,7 @@ class Frontend_Account {
      * classic form bundle (billing, subscription, submit post), so it is
      * enqueued when any such section is listed.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return string
      */
@@ -453,7 +453,7 @@ class Frontend_Account {
          * (the editor prints through footer hooks, so a section loaded later
          * without a page load cannot bring it).
          *
-         * @since WPUF_SINCE
+         * @since 5.0.0
          *
          * @param bool  $preload Whether to preload
          * @param array $slugs   Section slugs
@@ -502,7 +502,7 @@ class Frontend_Account {
          * negative side margins that run past the screen (Hello Elementor,
          * Neve on phones), so there it stays in the content column.
          *
-         * @since WPUF_SINCE
+         * @since 5.0.0
          *
          * @param bool $align_wide Whether to add `alignwide`
          */
@@ -556,7 +556,7 @@ class Frontend_Account {
     /**
      * Let the author pass the edit_post check for the post being previewed
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array  $caps    Primitive caps the meta cap maps to.
      * @param string $cap     Capability being checked.
@@ -581,7 +581,7 @@ class Frontend_Account {
     /**
      * Drop the preview grant once the main query has its posts
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array     $posts Posts found.
      * @param \WP_Query $query The query.
@@ -599,7 +599,7 @@ class Frontend_Account {
     /**
      * Remove the preview grant filters
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return void
      */

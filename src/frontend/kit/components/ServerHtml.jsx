@@ -8,7 +8,7 @@
  * descriptions, messages) never runs scripts. A DOM event tells other scripts
  * the section is on the page.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { useEffect, useRef } from '@wordpress/element';
 

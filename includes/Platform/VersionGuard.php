@@ -3,7 +3,7 @@
  * Free/Pro version guard
  *
  * @package WP_User_Frontend
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 
 namespace WeDevs\Wpuf\Platform;
@@ -17,7 +17,7 @@ use WeDevs\Wpuf\Platform\Contracts\Hookable;
  * (wpuf_is_pro_active() is false) and one notice asks to update Pro. Pro
  * 5.0.0+ declares its platform version when its file loads.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 class VersionGuard implements Hookable {
 
@@ -47,7 +47,7 @@ class VersionGuard implements Hookable {
     /**
      * Hook the guard.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return void
      */
@@ -63,7 +63,7 @@ class VersionGuard implements Hookable {
      * While an older Pro is stopped, its content restriction does not run: a post
      * Pro restricts to members stays hidden from visitors instead of going public.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string $content Post content
      *
@@ -90,7 +90,7 @@ class VersionGuard implements Hookable {
      * The plugin file (folder/file.php) of the installed Pro, also when it is a
      * stopped older Pro, or '' when Pro is not loaded.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return string
      */
@@ -106,7 +106,7 @@ class VersionGuard implements Hookable {
     /**
      * The one-click "Update now" URL for Pro when WordPress has an update for it.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return string
      */
@@ -124,7 +124,7 @@ class VersionGuard implements Hookable {
      * most once an hour, so Pro follows free within minutes. With automatic
      * updates off nothing runs on its own; the notice's button is the way.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return void
      */
@@ -148,7 +148,7 @@ class VersionGuard implements Hookable {
      * WordPress's own plugin update for Pro. Without an offer (no valid license,
      * no connection) the admin is sent back with the reason.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return void
      */
@@ -179,7 +179,7 @@ class VersionGuard implements Hookable {
      * Whether an active Pro is older than this version needs: its main
      * class is loaded but it declares no (or an older) platform version.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return bool
      */
@@ -193,7 +193,7 @@ class VersionGuard implements Hookable {
     /**
      * Whether a Pro with these versions is too old for this version.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string|null $pro_version          Pro version ('' when not known yet), null when Pro is not active.
      * @param string|null $pro_platform_version Pro platform version, null when Pro does not declare one.
@@ -214,7 +214,7 @@ class VersionGuard implements Hookable {
      * it runs (free's own `plugins_loaded` callbacks run first: free loads
      * before Pro). Called from free's loader.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return bool Whether an older Pro was stopped
      */
@@ -240,7 +240,7 @@ class VersionGuard implements Hookable {
      * without them the site would never be offered the Pro update this
      * version asks for.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return bool Whether the updater started
      */
@@ -294,7 +294,7 @@ class VersionGuard implements Hookable {
      * When an older Pro started anyway (it loaded before free), its Vue
      * builder scripts are not loaded on the React builder.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return void
      */
@@ -312,7 +312,7 @@ class VersionGuard implements Hookable {
      * One notice on WPUF admin pages and the Plugins screen while Pro needs
      * an update.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return void
      */

@@ -3,7 +3,7 @@
  * column, sortable ID and Date, a status badge, the subtotal, the discount, the cost before
  * tax, the tax and the total paid (#1895), and a row menu.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { __, sprintf } from '@wordpress/i18n';
 import { ActionMenu, Checkbox, SortHeader } from '@wpuf/components';

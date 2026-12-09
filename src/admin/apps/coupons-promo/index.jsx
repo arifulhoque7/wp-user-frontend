@@ -3,7 +3,7 @@
  * (Admin\Screens\CouponsPromo). What Pro's coupons do, with a preview of
  * the list.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { createRoot } from '@wordpress/element';
 import { __ } from '@wordpress/i18n';

@@ -3,7 +3,7 @@
  * REST: turn a free module on or off
  *
  * @package WP_User_Frontend
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 
 namespace WeDevs\Wpuf\Platform\REST\Controllers;
@@ -18,7 +18,7 @@ use WP_REST_Server;
  * page (Pro off, assets/js/admin/wpuf-module.js), which posted
  * `wpuf_toggle_free_module` to admin-ajax before. For `manage_options`.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 class FreeModulesController extends RestController {
 
@@ -47,7 +47,7 @@ class FreeModulesController extends RestController {
     /**
      * Who may switch modules.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return true|WP_Error
      */
@@ -66,7 +66,7 @@ class FreeModulesController extends RestController {
     /**
      * POST /admin/free-modules/{module}
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param WP_REST_Request $request Request
      *

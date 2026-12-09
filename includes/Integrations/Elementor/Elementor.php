@@ -17,7 +17,7 @@ class Elementor {
     /**
      * Option holding the IDs of the pages with the User Directory widget
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @var string
      */
@@ -295,7 +295,7 @@ class Elementor {
     /**
      * Flush rewrite rules when Elementor saves a page containing the User Directory widget
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int   $post_id The post ID.
      * @param array $data    The Elementor data.
@@ -343,7 +343,7 @@ class Elementor {
      * request reads it without a query. Pages saved before the option existed are
      * found once by a scan of the published pages.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return int[]
      */
@@ -388,7 +388,7 @@ class Elementor {
      * This runs directly on init (priority 5) so the rules are registered regardless of
      * whether the free or Pro module is handling PrettyUrls.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return void
      */
@@ -418,7 +418,7 @@ class Elementor {
     /**
      * Add the profile pretty URL rewrite rule for one User Directory widget page
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string $page_slug The page slug.
      *
@@ -439,7 +439,7 @@ class Elementor {
      * using the User Directory widget via Elementor won't be detected by the
      * default shortcode-based check in PrettyUrls::get_directory_pages().
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array $directory_pages Pages already detected via shortcode.
      * @param array $all_pages       All published pages.

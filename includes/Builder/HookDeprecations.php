@@ -3,7 +3,7 @@
  * Retired Vue form builder hooks
  *
  * @package WP_User_Frontend
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 
 namespace WeDevs\Wpuf\Builder;
@@ -24,7 +24,7 @@ namespace WeDevs\Wpuf\Builder;
  *
  * Migration guide: docs/hooks/migration-vue-to-react.md (GUIDE_URL; `docs/` is not in the release zip).
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 class HookDeprecations {
 
@@ -36,7 +36,7 @@ class HookDeprecations {
     /**
      * Version the hooks were retired in (stamped at release).
      */
-    const SINCE = 'WPUF_SINCE';
+    const SINCE = '5.0.0';
 
     /**
      * Option holding the third-party callbacks found, per hook.
@@ -91,7 +91,7 @@ class HookDeprecations {
     /**
      * Register the notice and its dismiss handler.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return void
      */
@@ -103,7 +103,7 @@ class HookDeprecations {
     /**
      * Apply a retired filter.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string $name  Hook name (one of HOOKS).
      * @param mixed  $value Value to filter.
@@ -125,7 +125,7 @@ class HookDeprecations {
     /**
      * Fire a retired action; its output is discarded (Vue markup).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string $name Hook name (one of HOOKS).
      * @param mixed  ...$args Hook arguments.
@@ -151,7 +151,7 @@ class HookDeprecations {
      * Fire every retired template action once (the Vue views printed them once
      * per builder page).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return void
      */
@@ -166,7 +166,7 @@ class HookDeprecations {
     /**
      * Callbacks attached to a hook that are not WPUF's (free, Pro, Pro modules).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string $name Hook name.
      *
@@ -216,7 +216,7 @@ class HookDeprecations {
     /**
      * What replaces a retired hook ('' when the hook is not retired).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string $name Hook name.
      *
@@ -240,7 +240,7 @@ class HookDeprecations {
      * Record the outside callbacks of a retired hook for the admin notice (the
      * bridge calls this before it fires a bridged hook as deprecated).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string $name Hook name.
      *
@@ -280,7 +280,7 @@ class HookDeprecations {
     /**
      * One dismissible notice for admins while retired hooks have outside callbacks.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return void
      */
@@ -323,7 +323,7 @@ class HookDeprecations {
     /**
      * Dismiss the notice (nonce + capability), then go back.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return void
      */

@@ -5,7 +5,7 @@
  * pills, the actions on the right. Pages add their own pieces through the
  * slots (the account's photo controls, the dashboard's bio).
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { Avatar, cx } from './primitives';
 

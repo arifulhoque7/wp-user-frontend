@@ -2,7 +2,7 @@
  * A progress bar (plugin-ui Progress with its track and indicator), and the
  * inline spinner the admin screens show next to a label.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { Progress as PuiProgress, ProgressIndicator, ProgressTrack, Spinner as PuiSpinner, cn } from '@wedevs/plugin-ui';
 

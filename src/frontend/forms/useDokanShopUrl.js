@@ -5,7 +5,7 @@
  * letters, digits and dashes only, `#url-alart` (in the field's help) follows the
  * slug, and leaving the shop URL asks Dokan whether it is free (`shop_url`).
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { useEffect } from '@wordpress/element';
 

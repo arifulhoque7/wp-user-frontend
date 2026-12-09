@@ -3,7 +3,7 @@
  * Onboarding: recommended plugins
  *
  * @package WP_User_Frontend
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 
 namespace WeDevs\Wpuf\Platform\Onboarding;
@@ -15,7 +15,7 @@ use WP_Error;
  * running, and installing + activating them (one per request from the
  * plugins step, or the rest of a pick within the request's time budget).
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 class Plugin_Installer {
 
@@ -27,7 +27,7 @@ class Plugin_Installer {
     private $state;
 
     /**
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param State $state Run state
      */
@@ -38,7 +38,7 @@ class Plugin_Installer {
     /**
      * Whether the current user may install and switch on plugins.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return bool
      */
@@ -50,7 +50,7 @@ class Plugin_Installer {
      * Install and activate one picked plugin (the plugins step's progress
      * list asks for them one at a time), clearing its failure from the last run.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string $slug Recommended plugin slug
      *
@@ -98,7 +98,7 @@ class Plugin_Installer {
      * running (the step installs them one by one before it saves, so this
      * normally finds nothing left), and remember what failed.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string[] $picked Slugs the admin picked.
      *
@@ -165,7 +165,7 @@ class Plugin_Installer {
      * half way. Returns 0 when the host sets no limit, in which case there is
      * nothing to budget against.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return float seconds, 0 when the host imposes no limit
      */
@@ -185,7 +185,7 @@ class Plugin_Installer {
      * A plugin that is later deactivated or deleted comes back on the list,
      * and with it the step.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return array slug => plugin
      */
@@ -214,7 +214,7 @@ class Plugin_Installer {
     /**
      * Install a recommended plugin from wordpress.org and switch it on
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string $slug
      *
@@ -287,7 +287,7 @@ class Plugin_Installer {
      * the list is filterable so a plugin using a key not covered here can add it
      * rather than needing a change in this file.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return void
      */
@@ -309,7 +309,7 @@ class Plugin_Installer {
         /**
          * Filter the activation redirect flags cleared after a companion plugin installs
          *
-         * @since WPUF_SINCE
+         * @since 5.0.0
          *
          * @param array $transients Transient names to delete.
          */
@@ -326,7 +326,7 @@ class Plugin_Installer {
     /**
      * The companion plugins offered in the wizard
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return array
      */
@@ -361,7 +361,7 @@ class Plugin_Installer {
         /**
          * Filter the plugins recommended during onboarding
          *
-         * @since WPUF_SINCE
+         * @since 5.0.0
          *
          * @param array $plugins
          */
@@ -371,7 +371,7 @@ class Plugin_Installer {
     /**
      * Whether a plugin is present on the site
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string $basename
      *
@@ -387,7 +387,7 @@ class Plugin_Installer {
      * Plugins are matched by their folder, so a main file we did not guess
      * exactly still resolves to what is really on disk.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string $basename
      *

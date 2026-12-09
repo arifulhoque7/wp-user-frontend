@@ -3,7 +3,7 @@
  * User Directory members REST controller (frontend)
  *
  * @package WP_User_Frontend
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 
 namespace WeDevs\Wpuf\Platform\REST\Controllers;
@@ -28,7 +28,7 @@ use WP_REST_Server;
  * directories (404 otherwise), only members the directory lists, the
  * contact fields per `wpuf_ud_show_contact_info`, searches rate limited.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 class UserDirectoryMembersController extends RestController {
 
@@ -50,7 +50,7 @@ class UserDirectoryMembersController extends RestController {
     /**
      * Constructor
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param MemberService $members Members
      * @param Rate_Limit    $limiter Rate limit
@@ -63,7 +63,7 @@ class UserDirectoryMembersController extends RestController {
     /**
      * Register the routes.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return void
      */
@@ -142,7 +142,7 @@ class UserDirectoryMembersController extends RestController {
     /**
      * Anyone may read a published directory.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param WP_REST_Request $request Request
      *
@@ -159,7 +159,7 @@ class UserDirectoryMembersController extends RestController {
     /**
      * One page of members.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param WP_REST_Request $request Request
      *
@@ -195,7 +195,7 @@ class UserDirectoryMembersController extends RestController {
     /**
      * A member's profile.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param WP_REST_Request $request Request
      *
@@ -212,7 +212,7 @@ class UserDirectoryMembersController extends RestController {
     /**
      * A page of a profile tab.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param WP_REST_Request $request Request
      *

@@ -3,7 +3,7 @@
  * Subscription pack post type
  *
  * @package WP_User_Frontend
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 
 namespace WeDevs\Wpuf\Admin\Subscriptions;
@@ -16,7 +16,7 @@ use WeDevs\Wpuf\Admin\Subscription;
  * after-registration redirect). The classic edit screen (title placeholder,
  * metabox save) is gone: packs are edited in the React subscriptions screen.
  *
- * @since WPUF_SINCE Moved out of Admin\Subscription, which keeps the hooks, the
+ * @since 5.0.0 Moved out of Admin\Subscription, which keeps the hooks, the
  * static helpers and the data methods, and delegates.
  */
 class Pack_Post_Type {
@@ -29,7 +29,7 @@ class Pack_Post_Type {
     protected $admin;
 
     /**
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param Subscription $admin The facade.
      */
@@ -91,7 +91,7 @@ class Pack_Post_Type {
     /**
      * Admin URL of the subscriptions screen, on one pack's editor when given.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int|string $pack_id Pack id, 'new' for a new pack, 0 for the list.
      *
@@ -116,7 +116,7 @@ class Pack_Post_Type {
      * `post.php?post=<pack>&action=edit` links go to the subscriptions screen
      * instead of WordPress's permission message.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return void
      */

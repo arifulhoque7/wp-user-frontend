@@ -1,7 +1,7 @@
 /**
  * Shared constants for the Forms List UI.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 
 // Kit Badge tone of each post status (lists, submissions).

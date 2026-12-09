@@ -3,7 +3,7 @@
  * REST: frontend form uploads
  *
  * @package WP_User_Frontend
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 
 namespace WeDevs\Wpuf\Platform\REST\Controllers;
@@ -22,7 +22,7 @@ use WP_REST_Server;
  * handed out must match, and deleting needs ownership (or the guest cookie
  * token for a guest's own upload).
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 class UploadsController extends RestController {
 
@@ -48,7 +48,7 @@ class UploadsController extends RestController {
     private $limiter;
 
     /**
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param Upload_Service $uploads Uploads
      * @param Rate_Limit     $limiter Rate limiter
@@ -101,7 +101,7 @@ class UploadsController extends RestController {
     /**
      * The form allows this visitor to upload and the upload nonce matches.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param WP_REST_Request $request Request
      *
@@ -125,7 +125,7 @@ class UploadsController extends RestController {
      * Deleting: a logged-in user (ownership is checked by the service), or a
      * guest with the delete nonce (ownership through the guest cookie token).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param WP_REST_Request $request Request
      *
@@ -146,7 +146,7 @@ class UploadsController extends RestController {
     /**
      * POST /uploads
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param WP_REST_Request $request Request
      *
@@ -172,7 +172,7 @@ class UploadsController extends RestController {
     /**
      * DELETE /uploads/{id}
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param WP_REST_Request $request Request
      *

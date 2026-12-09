@@ -144,7 +144,7 @@ class Free_Loader extends Pro_Prompt {
     /**
      * Pro-only settings cleanup for REST requests (the builder save).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return void
      */
@@ -182,7 +182,7 @@ class Free_Loader extends Pro_Prompt {
     /**
      * @see \WeDevs\Wpuf\Free\Settings_Preview::pro_sections()
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      */
     public function pro_sections( $sections ) {
         return $this->settings_preview()->pro_sections( $sections );
@@ -191,7 +191,7 @@ class Free_Loader extends Pro_Prompt {
     /**
      * @see \WeDevs\Wpuf\Free\Settings_Preview::pro_settings()
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      */
     public function pro_settings( $settings_fields ) {
         return $this->settings_preview()->pro_settings( $settings_fields );
@@ -200,7 +200,7 @@ class Free_Loader extends Pro_Prompt {
     /**
      * @see \WeDevs\Wpuf\Free\Modules_Preview::module_menu_action()
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      */
     public function module_menu_action() {
         return $this->modules_preview()->module_menu_action();
@@ -209,7 +209,7 @@ class Free_Loader extends Pro_Prompt {
     /**
      * @see \WeDevs\Wpuf\Free\Modules_Preview::pro_modules_info()
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      */
     public function pro_modules_info() {
         return $this->modules_preview()->pro_modules_info();
@@ -218,7 +218,7 @@ class Free_Loader extends Pro_Prompt {
     /**
      * @see \WeDevs\Wpuf\Free\Form_Settings_Preview::form_settings_preview_general()
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      */
     public function form_settings_preview_general( $general_settings ) {
         return $this->form_settings_preview()->form_settings_preview_general( $general_settings );
@@ -227,7 +227,7 @@ class Free_Loader extends Pro_Prompt {
     /**
      * @see \WeDevs\Wpuf\Free\Form_Settings_Preview::form_settings_preview_notification()
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      */
     public function form_settings_preview_notification( $notification_settings ) {
         return $this->form_settings_preview()->form_settings_preview_notification( $notification_settings );
@@ -236,7 +236,7 @@ class Free_Loader extends Pro_Prompt {
     /**
      * @see \WeDevs\Wpuf\Free\Form_Settings_Preview::form_settings_preview_advanced()
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      */
     public function form_settings_preview_advanced( $advanced_settings ) {
         return $this->form_settings_preview()->form_settings_preview_advanced( $advanced_settings );
@@ -245,7 +245,7 @@ class Free_Loader extends Pro_Prompt {
     /**
      * @see \WeDevs\Wpuf\Free\Form_Settings_Preview::form_settings_preview_display()
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      */
     public function form_settings_preview_display( $display_settings ) {
         return $this->form_settings_preview()->form_settings_preview_display( $display_settings );
@@ -254,7 +254,7 @@ class Free_Loader extends Pro_Prompt {
     /**
      * @see \WeDevs\Wpuf\Free\Form_Settings_Preview::form_settings_preview_post_expiration()
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      */
     public function form_settings_preview_post_expiration( $expiration_settings ) {
         return $this->form_settings_preview()->form_settings_preview_post_expiration( $expiration_settings );
@@ -263,7 +263,7 @@ class Free_Loader extends Pro_Prompt {
     /**
      * @see \WeDevs\Wpuf\Free\Form_Settings_Preview::form_settings_modules()
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      */
     public function form_settings_modules( $settings ) {
         return $this->form_settings_preview()->form_settings_modules( $settings );
@@ -272,7 +272,7 @@ class Free_Loader extends Pro_Prompt {
     /**
      * @see \WeDevs\Wpuf\Free\Form_Settings_Preview::add_taxonomy_restriction_section()
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      */
     public function add_taxonomy_restriction_section( $sections ) {
         return $this->form_settings_preview()->add_taxonomy_restriction_section( $sections );
@@ -281,7 +281,7 @@ class Free_Loader extends Pro_Prompt {
     /**
      * @see \WeDevs\Wpuf\Free\Form_Settings_Preview::add_taxonomy_restriction_fields()
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      */
     public function add_taxonomy_restriction_fields( $fields ) {
         return $this->form_settings_preview()->add_taxonomy_restriction_fields( $fields );
@@ -290,7 +290,7 @@ class Free_Loader extends Pro_Prompt {
     /**
      * @see \WeDevs\Wpuf\Free\Subscription_Preview::wpuf_payment_gateways()
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      */
     public function wpuf_payment_gateways( $gateways ) {
         return $this->subscription_preview()->wpuf_payment_gateways( $gateways );
@@ -299,7 +299,7 @@ class Free_Loader extends Pro_Prompt {
     /**
      * @see \WeDevs\Wpuf\Free\Promo_Pages::admin_menu_top()
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      */
     public function admin_menu_top() {
         return $this->promo_pages()->admin_menu_top();
@@ -308,7 +308,7 @@ class Free_Loader extends Pro_Prompt {
     /**
      * @see \WeDevs\Wpuf\Free\Promo_Pages::reg_form_menu_action()
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      */
     public function reg_form_menu_action() {
         return $this->promo_pages()->reg_form_menu_action();
@@ -317,7 +317,7 @@ class Free_Loader extends Pro_Prompt {
     /**
      * @see \WeDevs\Wpuf\Free\Promo_Pages::admin_menu()
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      */
     public function admin_menu() {
         return $this->promo_pages()->admin_menu();
@@ -326,7 +326,7 @@ class Free_Loader extends Pro_Prompt {
     /**
      * @see \WeDevs\Wpuf\Free\Promo_Pages::admin_coupon_page()
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      */
     public function admin_coupon_page() {
         return $this->promo_pages()->admin_coupon_page();
@@ -335,7 +335,7 @@ class Free_Loader extends Pro_Prompt {
     /**
      * @see \WeDevs\Wpuf\Free\Promo_Pages::add_meta_box_post()
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      */
     public function add_meta_box_post() {
         return $this->promo_pages()->add_meta_box_post();
@@ -344,7 +344,7 @@ class Free_Loader extends Pro_Prompt {
     /**
      * @see \WeDevs\Wpuf\Free\Promo_Pages::show_banner_metabox()
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      */
     public function show_banner_metabox() {
         return $this->promo_pages()->show_banner_metabox();
@@ -353,7 +353,7 @@ class Free_Loader extends Pro_Prompt {
     /**
      * @see \WeDevs\Wpuf\Free\Promo_Pages::post_form_templates()
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      */
     public function post_form_templates( $integrations ) {
         return $this->promo_pages()->post_form_templates( $integrations );
@@ -362,14 +362,14 @@ class Free_Loader extends Pro_Prompt {
     /**
      * @see \WeDevs\Wpuf\Free\Promo_Pages::pro_form_previews()
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      */
     public function pro_form_previews( $integrations ) {
         return $this->promo_pages()->pro_form_previews( $integrations );
     }
 
     /**
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return Settings_Preview
      */
@@ -382,7 +382,7 @@ class Free_Loader extends Pro_Prompt {
     }
 
     /**
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return Modules_Preview
      */
@@ -395,7 +395,7 @@ class Free_Loader extends Pro_Prompt {
     }
 
     /**
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return Form_Settings_Preview
      */
@@ -408,7 +408,7 @@ class Free_Loader extends Pro_Prompt {
     }
 
     /**
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return Subscription_Preview
      */
@@ -421,7 +421,7 @@ class Free_Loader extends Pro_Prompt {
     }
 
     /**
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return Promo_Pages
      */

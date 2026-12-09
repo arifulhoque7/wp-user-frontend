@@ -7,7 +7,7 @@ use WeDevs\Wpuf\Legacy\Admin\List_Table_Transactions;
 /**
  * Classic Transactions screen: develop's WP_List_Table page, copied as it was (ADR 0010).
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 class Transactions {
 
@@ -19,7 +19,7 @@ class Transactions {
     /**
      * Develop's load step (Menu::transactions_screen_option()).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return void
      */
@@ -39,7 +39,7 @@ class Transactions {
     }
 
     /**
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return void
      */

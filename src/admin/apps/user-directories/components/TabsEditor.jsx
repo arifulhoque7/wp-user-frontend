@@ -5,7 +5,7 @@
  * Writes `profile_tabs` (on, in order), `profile_tabs_order` (all) and
  * `profile_tabs_labels` (renamed ones).
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { useState } from '@wordpress/element';
 import { __, sprintf } from '@wordpress/i18n';

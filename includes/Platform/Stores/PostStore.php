@@ -3,7 +3,7 @@
  * Post store
  *
  * @package WP_User_Frontend
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 
 namespace WeDevs\Wpuf\Platform\Stores;
@@ -14,14 +14,14 @@ namespace WeDevs\Wpuf\Platform\Stores;
  * Dashboard), page builder pages, and post types without a free store
  * (Tools).
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 class PostStore {
 
     /**
      * Pages that are published, drafts or private, every one.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string $orderby ID or title (ascending)
      *
@@ -42,7 +42,7 @@ class PostStore {
     /**
      * Ids of the published and draft pages whose search matches a text.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string $needle Search text
      *
@@ -63,7 +63,7 @@ class PostStore {
     /**
      * Replace the content of a page.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int    $page_id Page id
      * @param string $content Content
@@ -83,7 +83,7 @@ class PostStore {
      * Type and content of the published pages and posts that hold a WPUF
      * shortcode or the post form block (one content read).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return object[] post_type, post_content
      */
@@ -104,7 +104,7 @@ class PostStore {
      * Id and content of the pages (not trashed, auto drafts or revisions)
      * that hold a WPUF shortcode.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return object[] ID, post_content
      */
@@ -123,7 +123,7 @@ class PostStore {
     /**
      * Ids of the posts with a meta key, of any value ('') or of one value.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string $key   Meta key
      * @param string $value Meta value, '' for any
@@ -144,7 +144,7 @@ class PostStore {
     /**
      * Force-delete every post of a type (published, draft, pending, trashed).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string $post_type Post type
      *

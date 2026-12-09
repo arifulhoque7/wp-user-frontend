@@ -6,7 +6,7 @@
  * the open list. A native <dialog>: focus stays inside, Escape and the
  * backdrop close it, focus returns to the file that opened it.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { useEffect, useRef } from '@wordpress/element';
 import { __, sprintf } from '@wordpress/i18n';

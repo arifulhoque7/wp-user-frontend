@@ -3,7 +3,7 @@
  * Welcome screen
  *
  * @package WP_User_Frontend
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 
 namespace WeDevs\Wpuf\Admin\Screens;
@@ -18,7 +18,7 @@ use WeDevs\Wpuf\Platform\Stores\Stores;
  * also brings the one-time welcome (like FlyHR's): a full-screen hello the
  * first time each admin opens the admin app, unless they ran the setup.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 class Welcome extends Screen {
 
@@ -35,7 +35,7 @@ class Welcome extends Screen {
     /**
      * Menu slug
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return string
      */
@@ -46,7 +46,7 @@ class Welcome extends Screen {
     /**
      * Who may open it: as the dashboard page.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return string
      */
@@ -57,7 +57,7 @@ class Welcome extends Screen {
     /**
      * Admin app route.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return array[]
      */
@@ -81,7 +81,7 @@ class Welcome extends Screen {
     /**
      * The old page opens the route.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return string
      */
@@ -92,7 +92,7 @@ class Welcome extends Screen {
     /**
      * Nothing to do on the old page before the hop.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return void
      */
@@ -101,7 +101,7 @@ class Welcome extends Screen {
     /**
      * On the app page: the welcome app (page and one-time welcome) and its sheet.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return void
      */
@@ -117,7 +117,7 @@ class Welcome extends Screen {
     /**
      * Window globals of the route.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return array
      */
@@ -266,7 +266,7 @@ class Welcome extends Screen {
         /**
          * Whether the admin app shows the one-time welcome to this admin.
          *
-         * @since WPUF_SINCE
+         * @since 5.0.0
          *
          * @param bool $show    Show it.
          * @param int  $user_id Current user.

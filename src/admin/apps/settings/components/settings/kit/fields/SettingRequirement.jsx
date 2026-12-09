@@ -4,7 +4,7 @@
  * only; schema key `requires` = { section, fields, check: on | filled,
  * message, action }.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { useSelect } from '@wordpress/data';
 import { Button } from '@wpuf/components';

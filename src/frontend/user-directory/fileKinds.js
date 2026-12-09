@@ -3,7 +3,7 @@
  * document viewer): image, pdf, video, audio, text or other, from its mime
  * type or extension. One table, so a new type is one line.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 
 const KINDS = [

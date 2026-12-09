@@ -1,7 +1,7 @@
 /**
  * The forms list's page globals, read in one place; live getters.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 
 /** @return {Object} `wpuf_admin_script` (nonces, admin strings). */

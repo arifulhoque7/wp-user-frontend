@@ -12,7 +12,7 @@ const TONES = {
  * tone). Rows are strings or `{ text, legend: [ { tone, label, text } ] }`,
  * rendered as text. The classic builder keeps the field's `long_help` HTML.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  *
  * @param {Object} props
  * @param {Object} props.info { title, items }.

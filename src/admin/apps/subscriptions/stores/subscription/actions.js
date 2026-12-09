@@ -378,7 +378,7 @@ export function populateTaxonomyRestrictionData(item) {
  * price above 0 and a cycle of at least 1; a billing limit and a trial need at
  * least 1 when they are on. A 0 cycle reached PayPal as a 0 interval.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  *
  * @param {Object} meta Plan meta values.
  * @return {Array<Array<string>>} [ [ field id, message ] ]

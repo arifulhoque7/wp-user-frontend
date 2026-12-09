@@ -2,7 +2,7 @@
  * A read-only value the admin copies into another service (redirect URIs,
  * webhook URLs): the value in a read-only box and a Copy button.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { useState } from '@wordpress/element';
 import { __ } from '@wordpress/i18n';

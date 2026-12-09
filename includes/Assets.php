@@ -50,7 +50,7 @@ class Assets {
     /**
      * React admin assets (Admin\Bundles).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return \WeDevs\Wpuf\Admin\Bundles
      */
@@ -61,7 +61,7 @@ class Assets {
     /**
      * Frontend apps assets (Frontend\Bundles).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return \WeDevs\Wpuf\Frontend\Bundles
      */
@@ -72,7 +72,7 @@ class Assets {
     /**
      * Whether the current admin page is a React forms list or builder.
      *
-     * @since WPUF_SINCE Forwards to Admin\Bundles.
+     * @since 5.0.0 Forwards to Admin\Bundles.
      *
      * @return bool
      */
@@ -83,7 +83,7 @@ class Assets {
     /**
      * Serve the React forms stylesheet under the old handles.
      *
-     * @since WPUF_SINCE Forwards to Admin\Bundles (which hooks it).
+     * @since 5.0.0 Forwards to Admin\Bundles (which hooks it).
      *
      * @param string $src    Stylesheet URL
      * @param string $handle Handle
@@ -97,7 +97,7 @@ class Assets {
     /**
      * Body classes of the React forms list and builder.
      *
-     * @since WPUF_SINCE Forwards to Admin\Bundles (which hooks it).
+     * @since 5.0.0 Forwards to Admin\Bundles (which hooks it).
      *
      * @param string $classes Admin body classes
      *
@@ -167,7 +167,7 @@ class Assets {
      * so a rebuilt sheet reaches the browser without a version bump; the plugin
      * version for anything else.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string $src Asset URL.
      *
@@ -215,7 +215,7 @@ class Assets {
      * without a file: dependents and localized data keep working and the
      * browser does not load an HTML 404 page as a script or stylesheet.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string|false $src Source URL.
      *
@@ -338,7 +338,7 @@ class Assets {
      * Dependencies and version of a React bundle from its generated
      * `assets/js/{name}.min.asset.php`, or the fallbacks when it is missing.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string $name         Bundle name
      * @param array  $dependencies Fallback dependencies

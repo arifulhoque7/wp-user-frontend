@@ -3,7 +3,7 @@
  * Platform REST manager
  *
  * @package WP_User_Frontend
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 
 namespace WeDevs\Wpuf\Platform\REST;
@@ -19,7 +19,7 @@ use WeDevs\Wpuf\Platform\Contracts\RestRoute;
  * objects, frozen paths, arguments, permissions and responses). Replaces the
  * loop in API::init_api(), which built every controller a second time.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 class Manager implements Hookable {
 
@@ -33,7 +33,7 @@ class Manager implements Hookable {
     /**
      * Constructor
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param Container $container Platform container
      */
@@ -44,7 +44,7 @@ class Manager implements Hookable {
     /**
      * Hook route registration.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return void
      */
@@ -55,7 +55,7 @@ class Manager implements Hookable {
     /**
      * The controllers to register.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return object[] Objects with a register_routes() method
      */
@@ -85,7 +85,7 @@ class Manager implements Hookable {
         /**
          * Filter the REST controllers WPUF registers on rest_api_init.
          *
-         * @since WPUF_SINCE
+         * @since 5.0.0
          *
          * @param object[] $controllers Objects with a register_routes() method
          */
@@ -96,7 +96,7 @@ class Manager implements Hookable {
      * Register every controller's routes on each rest_api_init, as API::init_api()
      * did (a REST server built twice in one request gets the routes again).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return void
      */

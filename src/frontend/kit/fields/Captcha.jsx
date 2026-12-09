@@ -4,7 +4,7 @@
  * posted under the name the server validates (`g-recaptcha-response`,
  * `cf-turnstile-response`).
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { useEffect, useRef } from '@wordpress/element';
 import { __ } from '@wordpress/i18n';

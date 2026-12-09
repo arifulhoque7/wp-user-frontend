@@ -1,7 +1,7 @@
 /**
  * Custom hook for clipboard copy with visual feedback.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { useState, useCallback, useRef } from '@wordpress/element';
 

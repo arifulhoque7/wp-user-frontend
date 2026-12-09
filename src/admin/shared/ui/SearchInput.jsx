@@ -3,7 +3,7 @@
  * TextInput and a clear button once something is typed. The caller decides
  * when to search (as typed, debounced or on Enter).
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { __ } from '@wordpress/i18n';
 import { Search, X } from 'lucide-react';

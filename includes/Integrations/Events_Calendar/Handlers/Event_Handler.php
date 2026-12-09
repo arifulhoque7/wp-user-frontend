@@ -49,7 +49,7 @@ class Event_Handler {
      * _EventTimezone / _EventDuration. TEC 6 then has no occurrence row, and
      * its front end queries (Account page, [wpuf_dashboard]) hide the event.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int $post_id Saved post ID.
      *
@@ -106,7 +106,7 @@ class Event_Handler {
      * "- Select -" is -1, which TEC's meta sanitizing stores as post 1, so the
      * event was linked to an unrelated post.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int $post_id Saved post ID.
      *
@@ -138,7 +138,7 @@ class Event_Handler {
      * can not read, so the event ended up with no organizer. TEC keeps one
      * _EventOrganizerID row per organizer; write it that way.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int $post_id Saved post ID.
      *

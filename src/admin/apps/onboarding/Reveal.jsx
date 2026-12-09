@@ -6,7 +6,7 @@
  * (`wpuf-reveal` in tools/admin-css/src/onboarding.css); reduced motion
  * shows everything at rest.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { Fragment } from '@wordpress/element';
 

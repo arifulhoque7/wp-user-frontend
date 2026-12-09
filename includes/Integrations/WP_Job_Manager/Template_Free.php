@@ -9,7 +9,7 @@ use WeDevs\Wpuf\Admin\Forms\Form_Template;
 /**
  * "Post a Job" form template (Free)
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 class Template_Free extends Form_Template {
 
@@ -33,7 +33,7 @@ class Template_Free extends Form_Template {
     /**
      * Get form fields
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return array
      */
@@ -220,7 +220,7 @@ class Template_Free extends Form_Template {
         /**
          * Filter the WP Job Manager free-template form fields.
          *
-         * @since WPUF_SINCE
+         * @since 5.0.0
          *
          * @param array         $form_fields Field definitions.
          * @param Template_Free $template    The template instance.
@@ -231,7 +231,7 @@ class Template_Free extends Form_Template {
     /**
      * Get form settings
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return array
      */

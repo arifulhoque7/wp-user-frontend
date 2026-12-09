@@ -4,7 +4,7 @@
  * field tooltip), column cell (column / hidden / step fields refused, single
  * instance), repeat (allowed types only).
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { useCallback } from '@wordpress/element';
 import { useSelect, useDispatch } from '@wordpress/data';

@@ -5,7 +5,7 @@
  * policy and a closing call to action. Images are the old page's
  * (assets/images/premium), icons its inline SVGs.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { createRoot, useState } from '@wordpress/element';
 import { __ } from '@wordpress/i18n';

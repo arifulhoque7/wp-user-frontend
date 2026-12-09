@@ -3,7 +3,7 @@
  * documents, videos, audio, archives, others) behind small sub-tabs, as a
  * grid of thumbnails or file tiles.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { useState } from '@wordpress/element';
 import { __ } from '@wordpress/i18n';

@@ -2,7 +2,7 @@
  * Shortcodes tab: the reference list (`wpuf_tools_shortcodes_list`), each
  * shortcode and example with a copy button; Pro ones badged without Pro.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { useDispatch, useSelect } from '@wordpress/data';
 import { createInterpolateElement, useEffect, useState } from '@wordpress/element';

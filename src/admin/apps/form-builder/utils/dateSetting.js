@@ -2,7 +2,7 @@
  * Form builder date settings (form scheduling From / To) <-> the shared
  * date picker's `YYYY-MM-DD HH:mm:ss`.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 
 const pad = ( n ) => String( n ).padStart( 2, '0' );

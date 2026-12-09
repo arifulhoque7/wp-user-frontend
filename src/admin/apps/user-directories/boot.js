@@ -2,7 +2,7 @@
  * What the screen gets up front (Admin\Screens\UserDirectories::app_globals())
  * and the way to its routes.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { openRoute } from '../../app/client';
 

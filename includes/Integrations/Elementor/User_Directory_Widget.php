@@ -23,7 +23,7 @@ class User_Directory_Widget extends Widget_Base {
     /**
      * Retrieve the widget name
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return string Widget name
      */
@@ -34,7 +34,7 @@ class User_Directory_Widget extends Widget_Base {
     /**
      * Retrieve the widget title
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return string Widget title
      */
@@ -45,7 +45,7 @@ class User_Directory_Widget extends Widget_Base {
     /**
      * Retrieve the widget icon
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return string Widget icon
      */
@@ -56,7 +56,7 @@ class User_Directory_Widget extends Widget_Base {
     /**
      * Retrieve the list of widget categories
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return array Widget categories
      */
@@ -67,7 +67,7 @@ class User_Directory_Widget extends Widget_Base {
     /**
      * Retrieve the list of keywords associated with the widget
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return array Widget keywords
      */
@@ -78,7 +78,7 @@ class User_Directory_Widget extends Widget_Base {
     /**
      * Retrieve the list of styles the widget depends on
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return array
      */
@@ -98,7 +98,7 @@ class User_Directory_Widget extends Widget_Base {
     /**
      * Retrieve the list of scripts the widget depends on
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return array
      */
@@ -109,7 +109,7 @@ class User_Directory_Widget extends Widget_Base {
     /**
      * Register widget controls
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return void
      */
@@ -135,7 +135,7 @@ class User_Directory_Widget extends Widget_Base {
     /**
      * Register content controls
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return void
      */
@@ -177,7 +177,7 @@ class User_Directory_Widget extends Widget_Base {
     /**
      * Register search bar style controls
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return void
      */
@@ -298,7 +298,7 @@ class User_Directory_Widget extends Widget_Base {
     /**
      * Register filter controls style controls
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return void
      */
@@ -467,7 +467,7 @@ class User_Directory_Widget extends Widget_Base {
     /**
      * Register user card style controls
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return void
      */
@@ -592,7 +592,7 @@ class User_Directory_Widget extends Widget_Base {
     /**
      * Register user name style controls
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return void
      */
@@ -652,7 +652,7 @@ class User_Directory_Widget extends Widget_Base {
     /**
      * Register user info style controls (email, website, phone)
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return void
      */
@@ -700,7 +700,7 @@ class User_Directory_Widget extends Widget_Base {
     /**
      * Register View Profile button style controls
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return void
      */
@@ -835,7 +835,7 @@ class User_Directory_Widget extends Widget_Base {
     /**
      * Register pagination style controls
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return void
      */
@@ -909,7 +909,7 @@ class User_Directory_Widget extends Widget_Base {
     /**
      * Register profile name style controls
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return void
      */
@@ -945,7 +945,7 @@ class User_Directory_Widget extends Widget_Base {
     /**
      * Register profile contact info style controls
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return void
      */
@@ -993,7 +993,7 @@ class User_Directory_Widget extends Widget_Base {
     /**
      * Register profile tab navigation style controls
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return void
      */
@@ -1062,7 +1062,7 @@ class User_Directory_Widget extends Widget_Base {
     /**
      * Register profile bio text style controls
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return void
      */
@@ -1098,7 +1098,7 @@ class User_Directory_Widget extends Widget_Base {
     /**
      * Register Edit Profile button style controls
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return void
      */
@@ -1216,7 +1216,7 @@ class User_Directory_Widget extends Widget_Base {
     /**
      * Render the widget output on the frontend
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return void
      */
@@ -1280,7 +1280,7 @@ class User_Directory_Widget extends Widget_Base {
      * Shows the current logged-in admin's profile below the directory listing
      * so editors can preview both views simultaneously.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int $directory_id Directory post ID.
      *
@@ -1360,7 +1360,7 @@ class User_Directory_Widget extends Widget_Base {
     /**
      * Render empty state for Elementor editor
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string $message Optional custom message.
      *
@@ -1394,7 +1394,7 @@ class User_Directory_Widget extends Widget_Base {
     /**
      * Get available directories for the dropdown
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return array Array of WP_Post objects.
      */
@@ -1413,7 +1413,7 @@ class User_Directory_Widget extends Widget_Base {
     /**
      * Get directory options for the SELECT control
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return array Associative array of directory_id => title.
      */
@@ -1429,7 +1429,7 @@ class User_Directory_Widget extends Widget_Base {
     /**
      * Check if rendering in Elementor editor
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return bool
      */
@@ -1445,7 +1445,7 @@ class User_Directory_Widget extends Widget_Base {
      *
      * Empty to use server-side render() for both frontend and editor.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return void
      */

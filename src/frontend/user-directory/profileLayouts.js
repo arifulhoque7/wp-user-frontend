@@ -5,7 +5,7 @@
  * and social links show, and where the tabs line up. Profile.jsx arranges
  * the same pieces by this; user-directory.css styles the classes.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 
 export const PROFILE_LAYOUTS = {

@@ -3,7 +3,7 @@
  * REST: the admin Dashboard numbers
  *
  * @package WP_User_Frontend
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 
 namespace WeDevs\Wpuf\Platform\REST\Controllers;
@@ -21,7 +21,7 @@ use WP_REST_Server;
  * tiles, recent forms, the getting started checklist), read in a few grouped
  * queries. For the WPUF admin role.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 class AdminDashboardController extends RestController {
 
@@ -49,7 +49,7 @@ class AdminDashboardController extends RestController {
     /**
      * GET /admin/dashboard
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return \WP_REST_Response
      */

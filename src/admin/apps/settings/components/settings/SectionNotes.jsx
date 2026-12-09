@@ -4,7 +4,7 @@
  * WordPress registration (Login / Registration), the per-form SMS switch
  * (SMS), the account page social logins return to (Social Login).
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { useSelect } from '@wordpress/data';
 import { __ } from '@wordpress/i18n';

@@ -7,7 +7,7 @@
  * way they style the PHP one, and CSS written for the PHP markup keeps
  * matching.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { useEffect, useRef } from '@wordpress/element';
 import { cx } from './primitives';

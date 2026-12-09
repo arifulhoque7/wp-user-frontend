@@ -5,7 +5,7 @@
  * with the shortcode in it (core `post-new.php?post_type=page&content=`).
  * Also the notice for a registration form while WordPress registration is off.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { useEffect, useState } from '@wordpress/element';
 import { __, _n, sprintf } from '@wordpress/i18n';

@@ -3,7 +3,7 @@
  * Transactions REST controller
  *
  * @package WP_User_Frontend
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 
 namespace WeDevs\Wpuf\Platform\REST\Controllers;
@@ -21,7 +21,7 @@ use WP_REST_Server;
  * delete for site administrators (the classic page's accept already needed
  * `manage_options`; reject and delete had no check).
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 class TransactionsController extends RestController {
 
@@ -49,7 +49,7 @@ class TransactionsController extends RestController {
     /**
      * Constructor.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param TransactionService|null $transactions The transactions
      */
@@ -60,7 +60,7 @@ class TransactionsController extends RestController {
     /**
      * Register the routes.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return void
      */
@@ -196,7 +196,7 @@ class TransactionsController extends RestController {
     /**
      * Who may accept, reject and delete.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return true|WP_Error
      */
@@ -216,7 +216,7 @@ class TransactionsController extends RestController {
      * A page of rows, the tab counts and totals. A `per_page` sent is saved
      * for the user.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param WP_REST_Request $request Request
      *
@@ -263,7 +263,7 @@ class TransactionsController extends RestController {
      * Names of the user / pack / coupon a list is narrowed to (filter chips).
      * Payer names already show in the list for who may read it.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param WP_REST_Request $request Request
      *
@@ -294,7 +294,7 @@ class TransactionsController extends RestController {
     /**
      * Accept, reject or delete rows.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param WP_REST_Request $request Request
      *
@@ -321,7 +321,7 @@ class TransactionsController extends RestController {
     /**
      * A page of payment webhook events.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param WP_REST_Request $request Request
      *

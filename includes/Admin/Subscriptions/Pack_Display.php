@@ -3,7 +3,7 @@
  * Subscription pack display
  *
  * @package WP_User_Frontend
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 
 namespace WeDevs\Wpuf\Admin\Subscriptions;
@@ -16,7 +16,7 @@ use WeDevs\Wpuf\Platform\Stores\Stores;
  * The frontend side of packs: the packs page, a pack's details, the pack
  * dropdown, the notice and the permission check on forms that need a pack.
  *
- * @since WPUF_SINCE Moved out of Admin\Subscription, which keeps the hooks, the
+ * @since 5.0.0 Moved out of Admin\Subscription, which keeps the hooks, the
  * static helpers and the data methods, and delegates.
  */
 class Pack_Display {
@@ -29,7 +29,7 @@ class Pack_Display {
     protected $admin;
 
     /**
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param Subscription $admin The facade.
      */
@@ -170,7 +170,7 @@ class Pack_Display {
      * / admin contexts, an unbuilt bundle, or a callback on the classic
      * markup filter (it rewrites finished HTML, which React output is not).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string $part        Renderer part ('plans', 'plan_info')
      * @param string $html_filter The classic markup filter
@@ -216,7 +216,7 @@ class Pack_Display {
      * after `wpuf_subscription_pack_details_args`: the classic template and
      * the React plans app render from the same values.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param object $pack            Pack
      * @param array  $details_meta    get_details_meta_value()

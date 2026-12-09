@@ -2,7 +2,7 @@
  * What every data tab shares: its title, a skeleton on the first load,
  * the error, the empty state, paging; the rows dim while a page loads.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { EmptyState, Notice, Pagination, SkeletonRows } from '@wpuf/frontend-kit';
 

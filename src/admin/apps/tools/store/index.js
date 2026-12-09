@@ -5,7 +5,7 @@
  * like before, so an import shows up in Export without a reload. Busy
  * flags and the picked forms stay in the tabs.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { createReduxStore, register } from '@wordpress/data';
 

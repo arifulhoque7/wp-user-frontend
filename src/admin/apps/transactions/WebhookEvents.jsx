@@ -5,7 +5,7 @@
  * opens, one page at a time. Tools > Logs shows the outgoing side (Zapier,
  * n8n, SMS) with the same table (`out`, not collapsible).
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { useEffect, useRef, useState } from '@wordpress/element';
 import { __ } from '@wordpress/i18n';

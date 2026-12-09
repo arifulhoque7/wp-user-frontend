@@ -12,7 +12,7 @@ namespace WeDevs\Wpuf\TwoFactor;
  * `reason = 'admin_reset'`. Lower-cap roles get nothing — no UI, no
  * working POST.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 class Admin_User_Profile {
 

@@ -50,7 +50,7 @@ class Form_Field_Post_Taxonomy extends Field_Contract {
      *
      * Added to develop's copy.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string $tax_name Taxonomy slug.
      *
@@ -507,7 +507,7 @@ class Form_Field_Post_Taxonomy extends Field_Contract {
      * this field already offers are listed (same Exclude / Include / Child of settings),
      * ordered by how many posts use them.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return void
      */

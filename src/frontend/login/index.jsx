@@ -14,7 +14,7 @@
  * longer `#wpuf-login-form`, so Pro's classic layout sheets (all scoped to
  * that id) stay with the classic template.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { createRoot } from '@wordpress/element';
 import { mountAll } from '@wpuf/frontend-kit';

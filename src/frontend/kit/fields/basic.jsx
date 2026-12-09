@@ -5,7 +5,7 @@
  * the current value, `onChange( value )`, `onBlur()`, the form id and the
  * error, and renders one `li.wpuf-el` row (Field). Controlled inputs only.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { __ } from '@wordpress/i18n';
 import Field, { describedBy, isReadOnly } from '../components/Field';

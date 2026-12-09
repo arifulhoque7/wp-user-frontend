@@ -4,7 +4,7 @@
  * data: plain text (line breaks and **bold** kept), or the generation summary
  * as a list.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { __ } from '@wordpress/i18n';
 import { Fragment } from '@wordpress/element';

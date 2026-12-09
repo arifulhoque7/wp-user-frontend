@@ -3,7 +3,7 @@
  * Platform service container
  *
  * @package WP_User_Frontend
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 
 namespace WeDevs\Wpuf\Platform;
@@ -15,7 +15,7 @@ namespace WeDevs\Wpuf\Platform;
  * In-house by design (D2): a bundled third-party container would need vendor
  * scoping on every release.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 class Container {
 
@@ -50,7 +50,7 @@ class Container {
     /**
      * Register a shared service: the factory runs once, on first get().
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string   $id      Service id (usually the class name)
      * @param callable $factory Receives the container, returns the service
@@ -66,7 +66,7 @@ class Container {
     /**
      * Register a factory service: every get() returns a new instance.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string   $id      Service id
      * @param callable $factory Receives the container (and get() arguments)
@@ -82,7 +82,7 @@ class Container {
     /**
      * Resolve a service.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string $id      Service id
      * @param mixed  ...$args Extra arguments for a factory (bind) service
@@ -112,7 +112,7 @@ class Container {
      * (Tests: the WordPress test framework restores the hooks between tests, so an
      * instance built in an earlier test carries none.)
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string $id Service id
      *
@@ -125,7 +125,7 @@ class Container {
     /**
      * Whether a service id is registered.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string $id Service id
      *
@@ -138,7 +138,7 @@ class Container {
     /**
      * Whether a registered id resolves to one shared instance.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string $id Service id
      *
@@ -151,7 +151,7 @@ class Container {
     /**
      * Tag a registered service.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string $id  Service id
      * @param string $tag Tag (usually an interface name)
@@ -171,7 +171,7 @@ class Container {
     /**
      * Ids carrying a tag, in tagging order.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string $tag Tag
      *
@@ -184,7 +184,7 @@ class Container {
     /**
      * Resolve every service carrying a tag, in tagging order.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string $tag Tag
      *

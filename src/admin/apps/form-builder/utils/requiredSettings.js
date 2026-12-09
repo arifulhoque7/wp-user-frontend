@@ -4,7 +4,7 @@
  * e-mails. An empty one gave a blank button, a redirect to nowhere or a blank
  * e-mail on the frontend.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { __, _n, sprintf } from '@wordpress/i18n';
 import { applyFilters } from '@wordpress/hooks';

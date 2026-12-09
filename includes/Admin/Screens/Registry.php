@@ -3,7 +3,7 @@
  * Admin screen registry
  *
  * @package WP_User_Frontend
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 
 namespace WeDevs\Wpuf\Admin\Screens;
@@ -12,7 +12,7 @@ namespace WeDevs\Wpuf\Admin\Screens;
  * Knows the WPUF admin screens, which one is open, and captures admin notices
  * for the React screens so they print inside the screen's notice wrapper.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 class Registry {
 
@@ -40,7 +40,7 @@ class Registry {
     /**
      * Register the free screens.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      */
     public function __construct() {
         foreach ( [ new Dashboard(), new PostFormsList(), new Subscriptions(), new Settings(), new Transactions(), new Tools(), new Subscribers(), new UserDirectories(), new Premium(), new Help(), new Onboarding(), new Welcome() ] as $screen ) {
@@ -51,7 +51,7 @@ class Registry {
     /**
      * Add a screen (Pro / add-ons on `wpuf_platform_loaded`).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param Screen $screen Screen
      *
@@ -64,7 +64,7 @@ class Registry {
     /**
      * A screen by slug.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string $slug Menu slug
      *
@@ -77,7 +77,7 @@ class Registry {
     /**
      * The WPUF screen being viewed, if any.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return Screen|null
      */
@@ -94,7 +94,7 @@ class Registry {
     /**
      * Run a screen's load step and start capturing notices when it asks.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string $slug Menu slug
      *
@@ -120,7 +120,7 @@ class Registry {
      * load), also used by a classic screen for the parts it has no classic
      * version of yet.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string $slug Menu slug
      *
@@ -163,7 +163,7 @@ class Registry {
     /**
      * Screens of the admin app, in registration order.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return Screen[]
      */
@@ -221,7 +221,7 @@ class Registry {
      * (`wpuf_route`), not the fragment, so a fragment of the old URL (e.g.
      * `#wpuf_ai` on settings links) survives the redirect.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string $route Route path with optional `?query`.
      *
@@ -234,7 +234,7 @@ class Registry {
     /**
      * Render a screen.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string $slug Menu slug
      *
@@ -255,7 +255,7 @@ class Registry {
     /**
      * The new screen's render, also for the parts a classic screen has no classic version of yet.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string $slug Menu slug
      *
@@ -272,7 +272,7 @@ class Registry {
     /**
      * The classic screen of a slug when it opens classic for this user, else null.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string $slug Menu slug
      *
@@ -287,7 +287,7 @@ class Registry {
     /**
      * Open the notice buffer (first `admin_notices` callback).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return void
      */
@@ -303,7 +303,7 @@ class Registry {
     /**
      * Close the notice buffer (last `all_admin_notices` callback).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return void
      */
@@ -320,7 +320,7 @@ class Registry {
      * Print the captured notices once, in the screen's notice wrapper. The
      * markup is what the notice callbacks printed; WordPress prints it as is.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return void
      */

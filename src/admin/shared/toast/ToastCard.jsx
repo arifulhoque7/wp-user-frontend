@@ -7,7 +7,7 @@
  * screens' scoped utility classes do not reach. The title keeps sonner's
  * `data-title` (and the line `data-description`) so tests find it as before.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { AlertTriangle, CircleCheck, CircleX, Info, Loader2, X } from 'lucide-react';
 import { __ } from '@wordpress/i18n';
@@ -40,7 +40,7 @@ const S = {
 /**
  * Toast card.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  *
  * @param {Object}   props
  * @param {string}   [props.type]        success|error|warning|info|message|loading.

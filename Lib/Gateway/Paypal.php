@@ -297,7 +297,7 @@ class Paypal {
      * event at the same moment cannot both run it (a transient check and set could).
      * Claims older than the 30-day window are pruned on the way.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string $event_key Option name of the event
      *
@@ -532,7 +532,7 @@ class Paypal {
      * upserts. A claim older than ten minutes belongs to a request that died: one request takes
      * it over with a conditional UPDATE, so a webhook retry still records the payment.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string $transaction_id PayPal capture id
      *
@@ -555,7 +555,7 @@ class Paypal {
     /**
      * Release a capture id claimed by claim_transaction()
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string $transaction_id PayPal capture id
      *
@@ -695,7 +695,7 @@ class Paypal {
     /**
      * Whether this request already verified this webhook body
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string $raw_input Webhook body
      *
@@ -796,7 +796,7 @@ class Paypal {
      * the key existed is taken only when this site knows its subscription id, for
      * the same user.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array  $custom_data     Decoded custom_id
      * @param string $subscription_id PayPal subscription id
@@ -823,7 +823,7 @@ class Paypal {
     /**
      * This site's PayPal key, made once and kept in the `wpuf_paypal_site_key` option
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return string
      */
@@ -850,7 +850,7 @@ class Paypal {
      * PayPal takes at most 127 characters; when the key would not fit, the order
      * goes without it and the capture is checked as before (its stored amount).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array $data Order data.
      *

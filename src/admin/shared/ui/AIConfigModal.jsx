@@ -3,7 +3,7 @@
  * ConfirmDialog (variant card, plugin-ui look). Used by the forms list and the builder's AI
  * options (window.wpuf.components.AIConfigModal).
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { __ } from '@wordpress/i18n';
 import { KeyRound } from 'lucide-react';

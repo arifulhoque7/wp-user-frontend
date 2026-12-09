@@ -4,7 +4,7 @@
  * narrows the list on the server (`az_letter`), together with the search,
  * facets and tag.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { __ } from '@wordpress/i18n';
 import { cn } from '@wpuf/frontend-kit';

@@ -4,7 +4,7 @@
  * decoded off the main thread, on a grey box of its size that fades into
  * the photo, so nothing shifts while it loads.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { useState } from '@wordpress/element';
 import { Avatar } from '@wpuf/frontend-kit';

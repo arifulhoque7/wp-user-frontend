@@ -7,7 +7,7 @@
  * try. What the template printed through hooks (`lostpassword_form`, the
  * notices, the action links) comes captured in the boot data.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { useRef, useState } from '@wordpress/element';
 import { __ } from '@wordpress/i18n';

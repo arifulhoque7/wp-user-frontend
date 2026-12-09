@@ -3,7 +3,7 @@
  * User Directory shortcodes on the new UI
  *
  * @package WP_User_Frontend
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 
 namespace WeDevs\Wpuf\Frontend;
@@ -23,21 +23,21 @@ use WeDevs\Wpuf\Platform\UserDirectory\MemberService;
  * The first screen comes in the boot data (no flash, no extra request);
  * everything after that goes through `wpuf/v1/user-directories/{id}/members`.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 class Frontend_User_Directory {
 
     /**
      * Shortcode tags.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      */
     const TAGS = [ 'wpuf_user_listing', 'wpuf_user_listing_id' ];
 
     /**
      * Constructor
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      */
     public function __construct() {
         add_filter( 'pre_do_shortcode_tag', [ $this, 'render' ], 20, 3 );
@@ -51,7 +51,7 @@ class Frontend_User_Directory {
      * The directory alone on a bare page in its own layout, for the admin
      * list's members dialog (`?wpuf_ud_preview=<id>`, site admins only).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return void
      */
@@ -89,7 +89,7 @@ class Frontend_User_Directory {
     /**
      * Run the background Gravatar checks the directory queues for a page of members.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return void
      */
@@ -105,7 +105,7 @@ class Frontend_User_Directory {
     /**
      * The React directory in place of the module's render.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param false|string $output Short-circuit output
      * @param string       $tag    Shortcode tag
@@ -147,7 +147,7 @@ class Frontend_User_Directory {
      * to a directory, no User Directory block). Pro uses it to leave its
      * classic directory scripts and sheets off the page.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param \WP_Post $post Post
      *
@@ -234,7 +234,7 @@ class Frontend_User_Directory {
          * A-Z letter, member tag and facets, validated as the members route
          * validates its `wpuf_ud_member_query_params`).
          *
-         * @since WPUF_SINCE
+         * @since 5.0.0
          *
          * @param array $query    { search, search_by, orderby, order, page }
          * @param array $settings Directory settings
@@ -273,7 +273,7 @@ class Frontend_User_Directory {
          * Filters a directory's boot data (Pro: the A-Z index, the faceted
          * filter and copy link settings the list shows).
          *
-         * @since WPUF_SINCE
+         * @since 5.0.0
          *
          * @param array $boot     Boot data
          * @param array $settings Directory settings

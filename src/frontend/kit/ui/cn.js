@@ -5,7 +5,7 @@
  * variant maps never set the same property twice, and a caller's
  * `className` adds classes, it does not override them.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  *
  * @param {...*} parts Class values
  * @return {string} Class list

@@ -7,7 +7,7 @@
  * hooks. Pro's login settings come in the boot data (`pro`: layout, texts,
  * colours).
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { useEffect, useRef, useState } from '@wordpress/element';
 import { __ } from '@wordpress/i18n';

@@ -3,7 +3,7 @@
  * the same keys the classic form posts, the same JSON answer handled the
  * same way (message in place of the form, or a redirect).
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { applyFilters, doAction } from '@wordpress/hooks';
 import { __ } from '@wordpress/i18n';
@@ -17,7 +17,7 @@ import { UPLOAD_TEMPLATES, PASSIVE_TEMPLATES } from './validation';
  * an empty country / state select) and a server-rendered field its stored
  * value (its markup is not on the page while hidden).
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  *
  * @param {Object} field Field.
  * @param {*}      value Form value.

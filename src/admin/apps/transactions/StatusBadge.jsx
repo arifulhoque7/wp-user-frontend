@@ -1,7 +1,7 @@
 /**
  * Status of a payment row (kit Badge).
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { __ } from '@wordpress/i18n';
 import { Badge } from '@wpuf/components';

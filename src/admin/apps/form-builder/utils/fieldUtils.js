@@ -153,7 +153,7 @@ export function findFieldById( fields, id ) {
  * Form_Field_Post_Content). The builder preview follows it (R14: develop's
  * preview showed the editor for any value but `no`, a missing one included).
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  *
  * @param {*} rich Stored `rich` value.
  *
@@ -167,7 +167,7 @@ export function isRichEditor( rich ) {
  * PHP truthiness of a stored value (`'0'`, `''`, `0`, `[]`, `false`, null are
  * off), for previews of options the frontend tests with `if ( $value )`.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  *
  * @param {*} value Stored value.
  *

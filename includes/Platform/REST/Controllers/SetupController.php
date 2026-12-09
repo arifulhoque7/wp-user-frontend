@@ -3,7 +3,7 @@
  * REST: setup prerequisites and their quick actions
  *
  * @package WP_User_Frontend
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 
 namespace WeDevs\Wpuf\Platform\REST\Controllers;
@@ -20,7 +20,7 @@ use WP_REST_Server;
  * settings pick and their shortcodes, the subscription checklist) and the
  * "Add shortcode" quick action.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 class SetupController extends RestController {
 
@@ -72,7 +72,7 @@ class SetupController extends RestController {
     /**
      * Who may add a shortcode to a page: who may save the settings (MANAGE_SITE) and edit that page.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param WP_REST_Request $request Request
      *
@@ -99,7 +99,7 @@ class SetupController extends RestController {
     /**
      * GET /admin/setup/pages
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return \WP_REST_Response
      */
@@ -115,7 +115,7 @@ class SetupController extends RestController {
     /**
      * POST /admin/setup/pages/{id}/shortcode
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param WP_REST_Request $request Request
      *
@@ -135,7 +135,7 @@ class SetupController extends RestController {
     /**
      * GET /admin/setup/subscriptions
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return \WP_REST_Response
      */

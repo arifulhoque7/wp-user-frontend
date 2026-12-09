@@ -3,7 +3,7 @@
  * admin app swaps `wpuf_form_builder` when it opens another form without a
  * page load (index.jsx), and Pro adds keys to it.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 
 /** @return {Object} `wpuf_form_builder` (fields, settings, i18n, urls). */

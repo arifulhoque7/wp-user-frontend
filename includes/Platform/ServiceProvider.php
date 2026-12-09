@@ -3,7 +3,7 @@
  * Platform service provider base
  *
  * @package WP_User_Frontend
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 
 namespace WeDevs\Wpuf\Platform;
@@ -14,7 +14,7 @@ namespace WeDevs\Wpuf\Platform;
  * implements, so the bootstrap can collect e.g. every `Contracts\Hookable`
  * (FlyHR / Dokan BaseServiceProvider pattern).
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 abstract class ServiceProvider {
 
@@ -28,7 +28,7 @@ abstract class ServiceProvider {
     /**
      * Constructor
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param Container $container Platform container
      */
@@ -39,7 +39,7 @@ abstract class ServiceProvider {
     /**
      * Register the provider's services.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return void
      */
@@ -48,7 +48,7 @@ abstract class ServiceProvider {
     /**
      * Register a shared service and tag it with its class's interfaces.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string   $id      Service id (a class name, for tagging)
      * @param callable $factory Factory
@@ -63,7 +63,7 @@ abstract class ServiceProvider {
     /**
      * Register a factory service and tag it with its class's interfaces.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string   $id      Service id (a class name, for tagging)
      * @param callable $factory Factory

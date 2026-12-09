@@ -3,7 +3,7 @@
  * Transactions screen
  *
  * @package WP_User_Frontend
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 
 namespace WeDevs\Wpuf\Admin\Screens;
@@ -17,14 +17,14 @@ use WeDevs\Wpuf\Platform\Transactions\TransactionService;
  * there; an action link of develop's list table still runs first, through
  * TransactionService.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 class Transactions extends Screen {
 
     /**
      * Menu slug
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return string
      */
@@ -35,7 +35,7 @@ class Transactions extends Screen {
     /**
      * The admin app route.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return array[]
      */
@@ -59,7 +59,7 @@ class Transactions extends Screen {
     /**
      * The route the old URL opens (its status tab).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return string
      */
@@ -73,7 +73,7 @@ class Transactions extends Screen {
     /**
      * Assets of the app route.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return void
      */
@@ -85,7 +85,7 @@ class Transactions extends Screen {
     /**
      * What the route needs up front (rows load from REST).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return array
      */

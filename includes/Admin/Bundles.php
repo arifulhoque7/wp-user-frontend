@@ -3,7 +3,7 @@
  * React admin assets registry
  *
  * @package WP_User_Frontend
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 
 namespace WeDevs\Wpuf\Admin;
@@ -21,7 +21,7 @@ use WeDevs\Wpuf\Platform\Contracts\Hookable;
  * list, the `wpuf_scripts_to_register` / `wpuf_styles_to_register` filters,
  * same order): it merges these entries in. Old handles stay there.
  *
- * @since WPUF_SINCE Named Admin\Assets until the clean-up (the legacy registry is WeDevs\Wpuf\Assets).
+ * @since 5.0.0 Named Admin\Assets until the clean-up (the legacy registry is WeDevs\Wpuf\Assets).
  */
 class Bundles implements Hookable {
 
@@ -29,7 +29,7 @@ class Bundles implements Hookable {
      * Hook the stylesheet switch and body classes. Translations are set by the
      * legacy registry, which sets their translations at registration.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return void
      */
@@ -42,7 +42,7 @@ class Bundles implements Hookable {
      * Dependencies and version of a React bundle from its generated
      * `assets/js/screens/{name}.asset.php`, or the fallbacks when it is missing.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string $name         Bundle name
      * @param array  $dependencies Fallback dependencies
@@ -64,7 +64,7 @@ class Bundles implements Hookable {
      * React bundle scripts, keyed by handle without the `wpuf-` prefix, in
      * registration order.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return array
      */
@@ -232,7 +232,7 @@ class Bundles implements Hookable {
      * Version of a React admin sheet: its file's modification time (a sheet can
      * be rebuilt without its script), else the plugin version.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string $path Path under assets/.
      *
@@ -248,7 +248,7 @@ class Bundles implements Hookable {
      * React screen stylesheets, keyed by handle without the `wpuf-` prefix, in
      * registration order.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return array
      */
@@ -291,7 +291,7 @@ class Bundles implements Hookable {
     /**
      * Whether the current admin page is a React forms list or builder.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return bool
      */
@@ -308,7 +308,7 @@ class Bundles implements Hookable {
      * Both handles get enqueued on these pages; the one the page does not use
      * prints nothing.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string $src    Stylesheet URL
      * @param string $handle Handle
@@ -330,7 +330,7 @@ class Bundles implements Hookable {
     /**
      * Body classes of the React forms list and builder.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string $classes Admin body classes
      *

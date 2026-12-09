@@ -14,7 +14,7 @@
  * - `cell`: a row under a column cell's fields, shown while the cell is hovered.
  * - `empty`: centred over an empty column cell, shown while the cell is hovered.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { memo, useMemo, useState } from '@wordpress/element';
 import { useInstanceId } from '@wordpress/compose';
@@ -227,7 +227,7 @@ function InsertList( { index, container, onDone } ) {
 /**
  * Seam with the "+".
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  *
  * @param {Object} props
  * @param {number} props.index       Position a picked field lands at.

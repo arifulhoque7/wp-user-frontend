@@ -14,7 +14,7 @@ namespace WeDevs\Wpuf\TwoFactor;
  * Methods (or Pro extensions) hook that filter to provide their own
  * markup; this class doesn't know what TOTP looks like.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 class Account_Section {
 

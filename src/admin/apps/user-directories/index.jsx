@@ -3,7 +3,7 @@
  * (list) and `#/user-directories/new|:id/edit` (one setup page), on
  * `wpuf/v1/admin/user-directories` (Admin\Screens\UserDirectories).
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { createRoot } from '@wordpress/element';
 import { WpufProviders } from '@wpuf/components';

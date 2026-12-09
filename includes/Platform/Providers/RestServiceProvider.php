@@ -3,7 +3,7 @@
  * REST platform services
  *
  * @package WP_User_Frontend
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 
 namespace WeDevs\Wpuf\Platform\Providers;
@@ -43,14 +43,14 @@ use WeDevs\Wpuf\Platform\UserDirectory\MemberService;
  * frozen controllers resolve to the objects `API` built (`wpuf()->api->...`),
  * so code holding those keeps the same instances.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 class RestServiceProvider extends ServiceProvider {
 
     /**
      * Register services
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return void
      */

@@ -3,7 +3,7 @@
  * Platform capabilities
  *
  * @package WP_User_Frontend
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 
 namespace WeDevs\Wpuf\Platform;
@@ -14,7 +14,7 @@ namespace WeDevs\Wpuf\Platform;
  * `wpuf_admin_role()`, so the `wpuf_admin_role` filter keeps working; the
  * `wpuf_capability` filter can split them later.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 class Caps {
 
@@ -44,7 +44,7 @@ class Caps {
     /**
      * The WordPress capability behind a WPUF capability.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string $cap One of the Caps constants
      *
@@ -54,7 +54,7 @@ class Caps {
         /**
          * Filter the WordPress capability a WPUF admin capability needs.
          *
-         * @since WPUF_SINCE
+         * @since 5.0.0
          *
          * @param string $capability WordPress capability (default: wpuf_admin_role(), `manage_options` for MANAGE_SITE)
          * @param string $cap        WPUF capability (Caps constant)
@@ -67,7 +67,7 @@ class Caps {
     /**
      * Whether the current user has a WPUF capability.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string $cap One of the Caps constants
      *

@@ -5,7 +5,7 @@
  * template nobody registered renders a plain text input with a console
  * note, so a form never breaks on an unknown field.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { applyFilters } from '@wordpress/hooks';
 import { CheckboxField, HiddenField, HtmlField, MultiSelectField, RadioField, SectionBreakField, SelectField, TagsField, TextareaField, TextField } from './basic';

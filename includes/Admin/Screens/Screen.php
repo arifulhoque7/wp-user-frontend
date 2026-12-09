@@ -3,7 +3,7 @@
  * Admin screen base
  *
  * @package WP_User_Frontend
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 
 namespace WeDevs\Wpuf\Admin\Screens;
@@ -13,14 +13,14 @@ namespace WeDevs\Wpuf\Admin\Screens;
  * the menu keeps registering the page, the screen owns what happens on its
  * `load-*` hook and what it renders.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 abstract class Screen {
 
     /**
      * Menu slug (`page=` query value).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return string
      */
@@ -30,7 +30,7 @@ abstract class Screen {
      * Print the screen. Screens that run in the admin app print nothing on
      * their old page (the request went to the app, or a load step redirected).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return void
      */
@@ -39,7 +39,7 @@ abstract class Screen {
     /**
      * Runs on the screen's `load-*` hook, before output.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return void
      */
@@ -48,7 +48,7 @@ abstract class Screen {
     /**
      * Capability needed to open the screen.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return string
      */
@@ -60,7 +60,7 @@ abstract class Screen {
      * Whether admin notices are captured and printed inside the screen's
      * notice wrapper (React screens that show notices).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return bool
      */
@@ -73,7 +73,7 @@ abstract class Screen {
      * screens return `wpuf-admin-screen`: their Tailwind stylesheet scopes its
      * utilities to it, so they style the screen (and its portals) only.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return string
      */
@@ -85,7 +85,7 @@ abstract class Screen {
      * Whether this is the screen being viewed (by `$plugin_page`, which does
      * not change with the admin language, unlike the hook suffix).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return bool
      */
@@ -105,7 +105,7 @@ abstract class Screen {
      * (old mount element id), `notices` (shows admin notices), `bodyClasses`,
      * `group` (load group, see app_groups()).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return array[]
      */
@@ -117,7 +117,7 @@ abstract class Screen {
      * Whether this screen runs inside the admin app. When not, its routes open
      * its own page as before.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return bool
      */
@@ -136,7 +136,7 @@ abstract class Screen {
      * e.g. `/post-forms/12/edit` for `page=wpuf-post-forms&action=edit&id=12`,
      * or '' when that route is not in the app (the page renders as before).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return string
      */
@@ -148,7 +148,7 @@ abstract class Screen {
      * Query arguments of the old page request that the app page needs too
      * (they decide how the screen loads there), kept on the redirect.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return array
      */
@@ -160,7 +160,7 @@ abstract class Screen {
      * Window globals the screen's routes read, printed on the app page
      * (name => value), e.g. `[ 'wpuf_forms_list' => [ ... ] ]`.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return array
      */
@@ -175,7 +175,7 @@ abstract class Screen {
      * are on only on its routes (the list and the builder of a screen use
      * different stylesheets). Default: one group, load_in_app() + app_globals().
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return callable[]
      */
@@ -196,7 +196,7 @@ abstract class Screen {
      * only prepares its own display returns nothing here: the app page loads
      * it again, and one-time display state must not be used up on the hop.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return void
      */
@@ -208,7 +208,7 @@ abstract class Screen {
      * Load the screen on the app page: the same as on its own page by default
      * (its load hooks fire with the same arguments).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return void
      */

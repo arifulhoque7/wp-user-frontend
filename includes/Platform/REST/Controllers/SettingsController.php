@@ -17,14 +17,14 @@ use WP_REST_Server;
  * and field keys the legacy WeDevs_Settings_API screen uses, applying the SAME
  * per-field sanitize callbacks, so existing user data is never mismatched.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 class SettingsController extends RestController {
 
     /**
      * Route namespace.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @var string
      */
@@ -33,7 +33,7 @@ class SettingsController extends RestController {
     /**
      * Route base.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @var string
      */
@@ -45,7 +45,7 @@ class SettingsController extends RestController {
      * Ensures the settings schema + IA helpers are loaded, since REST requests
      * do not bootstrap the admin settings subsystem.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      */
     public function __construct() {
         // Load the schema functions now, as before (task 2.4c moved them to the store).
@@ -55,7 +55,7 @@ class SettingsController extends RestController {
     /**
      * Register the routes.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return void
      */
@@ -81,7 +81,7 @@ class SettingsController extends RestController {
      *
      * Mirrors the capability gate used by the legacy settings screen.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return bool
      */
@@ -94,7 +94,7 @@ class SettingsController extends RestController {
      * mail templates, and develop saved them through options.php, which
      * needs `manage_options` whatever `wpuf_admin_role` is filtered to.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return bool
      */
@@ -109,7 +109,7 @@ class SettingsController extends RestController {
      * wpuf_settings_fields(), so Pro and module-registered fields are included
      * automatically — never hard-coded.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param WP_REST_Request $request Request object.
      *
@@ -183,7 +183,7 @@ class SettingsController extends RestController {
          * Lets Pro/add-ons inject custom data (under `extra`) or augment field
          * options for settings that are not plain section fields.
          *
-         * @since WPUF_SINCE
+         * @since 5.0.0
          *
          * @param array $data The settings payload.
          */
@@ -206,7 +206,7 @@ class SettingsController extends RestController {
      * WeDevs_Settings_API::sanitize_options()). Unknown sections/fields are
      * ignored so a stale client cannot write arbitrary option keys.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param WP_REST_Request $request Request object.
      *
@@ -270,7 +270,7 @@ class SettingsController extends RestController {
      * the AI provider keys), as `get_items()` does: the real values never leave
      * the server.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array $saved Saved values by section.
      *
@@ -304,7 +304,7 @@ class SettingsController extends RestController {
      * Fire a legacy section hook and return its output, filtered with
      * `wp_kses_post` (form inputs are dropped: the React save does not post them).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string $hook    Hook name.
      * @param array  $section Section definition, the legacy hook argument.
@@ -322,7 +322,7 @@ class SettingsController extends RestController {
      * Filter the field texts React prints as HTML (`desc`) with `wp_kses_post`,
      * as the legacy screen printed them.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array $fields Section field definitions.
      *
@@ -351,7 +351,7 @@ class SettingsController extends RestController {
      * The value of a single read-only `<input>` in a field description, '' when
      * there is none. A URL is cleaned as a URL, anything else as text.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string $desc Field description markup.
      *
@@ -373,7 +373,7 @@ class SettingsController extends RestController {
      * Pro-feature sections are registered by Free_Loader with
      * `is_pro_preview => true`; older ones only carry a pro badge in the title.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array $section Section definition.
      *

@@ -5,7 +5,7 @@
  * the server prints (Renderer.php, Frontend_Account.php, ...), with the
  * same values; the keyframes (wpuf-shimmer) stay there too.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import cn from './cn';
 

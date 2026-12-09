@@ -15,7 +15,7 @@
  * as before. Without `wp.editor` there is nothing to fall back to and the
  * editor stays (the Code tab edits the raw HTML).
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { Suspense, lazy, useEffect, useRef, useState } from '@wordpress/element';
 import { useInstanceId } from '@wordpress/compose';

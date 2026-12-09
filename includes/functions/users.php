@@ -6,7 +6,7 @@
  * function keeps its name.
  *
  * @package WP_User_Frontend
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 
 /**
@@ -284,10 +284,10 @@ function wpuf_get_user_avatar_data( $user, $size = 96 ) {
 /**
  * Unused helper.
  *
- * @deprecated WPUF_SINCE Not used by WP User Frontend any more; kept as public API.
+ * @deprecated 5.0.0 Not used by WP User Frontend any more; kept as public API.
  */
 function wpuf_update_avatar( $user_id, $attachment_id ) {
-    _deprecated_function( __FUNCTION__, 'WPUF_SINCE' );
+    _deprecated_function( __FUNCTION__, '5.0.0' );
 
     $upload_dir   = wp_upload_dir();
     $relative_url = wp_get_attachment_url( $attachment_id );
@@ -501,7 +501,7 @@ function wpuf_get_account_sections_list( $post_type = 'page' ) {
 /**
  * Send guest verification mail
  *
- * @since WPUF_SINCE params $token and $to added
+ * @since 5.0.0 params $token and $to added
  *
  * @since 2.5.8
  *
@@ -656,7 +656,7 @@ function get_formatted_mail_body( $message, $subject ) {
  * The state field of a country: a drop-down of its states, or `nostates`
  * when it has none (the country select of the billing address).
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  *
  * @param string $country    Country code
  * @param string $field_name Name (and id, class) of the state field
@@ -687,7 +687,7 @@ function wpuf_get_states_field_html( $country, $field_name ) {
 /**
  * Retrieve a states drop down
  *
- * @deprecated WPUF_SINCE The billing script calls the REST route
+ * @deprecated 5.0.0 The billing script calls the REST route
  *             `wpuf/v1/account/billing-address/states` (wpuf_get_states_field_html()).
  *
  * @return void
@@ -705,7 +705,7 @@ function wpuf_ajax_get_states_field() {
  * Save the billing address of a user and work out the tax of the item on the
  * pay page for it.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  *
  * @param int   $user_id User
  * @param array $input   billing_add_line1, billing_add_line2, billing_city, billing_state,
@@ -739,7 +739,7 @@ function wpuf_save_billing_address( $user_id, array $input ) {
     /**
      * Filters the tax of the pay page item for a billing address (Pro answers it).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array|null $response  `tax` (rate) and `cost` (total), or null for no change
      * @param array      $post_data type, id, billing_country, billing_state
@@ -752,7 +752,7 @@ function wpuf_save_billing_address( $user_id, array $input ) {
 /**
  * Performs tax calculations and updates billing address
  *
- * @deprecated WPUF_SINCE The billing script calls the REST route
+ * @deprecated 5.0.0 The billing script calls the REST route
  *             `wpuf/v1/account/billing-address` (wpuf_save_billing_address()).
  *
  * @return void
@@ -880,7 +880,7 @@ function wpuf_map_address_fields( $address_fields ) {
  * Uses strict sanitizing, as validate_username() and wp_insert_user() do, so an
  * address like peggy+test@example.com gives the valid username "peggytest".
  *
- * @since WPUF_SINCE Strict sanitizing, a fallback base and a unique result.
+ * @since 5.0.0 Strict sanitizing, a fallback base and a unique result.
  *
  * @param string $email email address
  *
@@ -1028,7 +1028,7 @@ function wpuf_get_login_layout_options() {
      *
      * Each entry must be `[ 'label' => string, 'image' => url ]`.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array $options Layout options keyed by layout id (`layout1`…`layout7`).
      */
@@ -1145,7 +1145,7 @@ function wpuf_filter_logout_menu_items( $items ) {
  * to log out?" screen. Logged-in visitors get a link made for their own
  * session; logged-out visitors keep the CSS hiding below.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  *
  * @param string $block_content Rendered block.
  * @param array  $block         Parsed block.
@@ -1201,7 +1201,7 @@ function wpuf_logout_visibility_css() {
  * refuses roles that could take the site over, whatever they are named.
  * Shared by free registration, Pro registration and the AI form writer.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  *
  * @param string $role Role slug.
  *
@@ -1269,7 +1269,7 @@ function wpuf_is_role_allowed_for_registration( $role ) {
  * renderer can render them. Email OTP and SMS OTP ship as pro previews
  * for now — only TOTP is functional in the free MVP.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  *
  * @return array
  */
@@ -1311,7 +1311,7 @@ function wpuf_get_2fa_methods() {
  * login) call this first and send enrolled users through the WPUF login
  * form instead. Returns false when the 2FA module is off.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  *
  * @param int $user_id User ID.
  *
@@ -1326,7 +1326,7 @@ function wpuf_2fa_user_requires_challenge( $user_id ) {
 /**
  * The 2FA login controller, null when the 2FA module is not loaded
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  *
  * @return \WeDevs\Wpuf\TwoFactor\Login_Controller|null
  */

@@ -10,7 +10,7 @@
  * selection checkbox in its own first column (drawn by the table, outside
  * the filterable columns) and a vertical-dots actions menu.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { useMemo } from '@wordpress/element';
 import { __, sprintf } from '@wordpress/i18n';

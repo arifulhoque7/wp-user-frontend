@@ -24,7 +24,7 @@ class Login_Widget extends WP_Widget {
     /**
      * Log a visitor in from the widget form (REST `auth/login`).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array $input `log`, `pwd`, `rememberme`
      *
@@ -76,7 +76,7 @@ class Login_Widget extends WP_Widget {
     /**
      * Log the current user out (REST `auth/logout`).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return array `message`
      */
@@ -89,7 +89,7 @@ class Login_Widget extends WP_Widget {
     /**
      * Send the password reset e-mail from the widget form (REST `auth/lost-password`).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array $input `user_login`
      *

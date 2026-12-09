@@ -25,7 +25,7 @@ const COPIED_CLASSES = [
  * e-mail) copies the tag and shows "Copied!" for a second, as develop's
  * Clipboard.js binding on `.wpuf-long-help span[data-clipboard-text]` did.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  *
  * @param {MouseEvent} event Click event.
  */

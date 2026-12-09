@@ -9,7 +9,7 @@ use WP_Job_Manager_Post_Types;
 /**
  * Meta mapper for WP Job Manager integration
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 class Meta_Mapper {
 
@@ -21,7 +21,7 @@ class Meta_Mapper {
     /**
      * Register submission hooks.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return void
      */
@@ -34,7 +34,7 @@ class Meta_Mapper {
     /**
      * Handle new-post submission.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int   $post_id       Newly created post ID.
      * @param int   $form_id       WPUF form ID.
@@ -59,7 +59,7 @@ class Meta_Mapper {
     /**
      * Handle post-edit submission.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int   $post_id       Updated post ID.
      * @param int   $form_id       WPUF form ID.
@@ -79,7 +79,7 @@ class Meta_Mapper {
     /**
      * Is this submission targeting `job_listing`?
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array $form_settings WPUF form settings.
      *
@@ -96,7 +96,7 @@ class Meta_Mapper {
      * Runs on `wpuf_add_post_args`, before the post is inserted, so the
      * listing is never published first and no publish hooks fire for it.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array $postarr       Post data WPUF is about to insert.
      * @param int   $form_id       WPUF form ID.
@@ -114,7 +114,7 @@ class Meta_Mapper {
         /**
          * Filter the approval decision for a WPUF-submitted job listing.
          *
-         * @since WPUF_SINCE
+         * @since 5.0.0
          *
          * @param bool  $requires_approval Whether the submission should land as pending.
          * @param int   $form_id           WPUF form ID.
@@ -142,7 +142,7 @@ class Meta_Mapper {
      * canonical WPJM meta key in our templates, so pulling from `$_POST`
      * keeps the mapping one-to-one and lets us skip fields the form omits.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int $post_id Post ID.
      * @param int $form_id WPUF form ID.
@@ -179,7 +179,7 @@ class Meta_Mapper {
      * Uses wpuf_strip_shortcodes_fully() when available (it also removes
      * nested and attribute shortcodes), otherwise WordPress strip_shortcodes().
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param mixed $value Sanitized value.
      *
@@ -203,7 +203,7 @@ class Meta_Mapper {
      * Both taxonomies (`job_listing_category`, `job_listing_type`) are handled
      * by WPUF's taxonomy field directly and are intentionally absent here.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return array<string,string>
      */
@@ -222,7 +222,7 @@ class Meta_Mapper {
         /**
          * Filter the WPUF-field → WPJM-meta mapping.
          *
-         * @since WPUF_SINCE
+         * @since 5.0.0
          *
          * @param array<string,string> $mapping Default mapping.
          */
@@ -232,7 +232,7 @@ class Meta_Mapper {
     /**
      * Sanitize a value using WPJM's own callbacks where applicable.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param mixed  $value    Raw value.
      * @param string $meta_key WPJM meta key.

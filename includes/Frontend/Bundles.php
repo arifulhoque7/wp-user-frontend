@@ -3,7 +3,7 @@
  * Frontend apps assets registry
  *
  * @package WP_User_Frontend
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 
 namespace WeDevs\Wpuf\Frontend;
@@ -19,7 +19,7 @@ namespace WeDevs\Wpuf\Frontend;
  * list, the `wpuf_scripts_to_register` / `wpuf_styles_to_register` filters,
  * same order): it merges these entries in after the admin ones (Admin\Bundles).
  *
- * @since WPUF_SINCE Moved out of Admin\Bundles.
+ * @since 5.0.0 Moved out of Admin\Bundles.
  */
 class Bundles {
 
@@ -27,7 +27,7 @@ class Bundles {
      * Dependencies and version of a frontend bundle from its generated
      * `assets/js/frontend/{name}.asset.php`, or the fallbacks when it is not built.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string $name         Bundle name
      * @param array  $dependencies Fallback dependencies
@@ -49,7 +49,7 @@ class Bundles {
      * Frontend app scripts, keyed by handle without the `wpuf-` prefix, in
      * registration order.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return array
      */
@@ -127,7 +127,7 @@ class Bundles {
      * The @font-face rules of the admin app's font (Plus Jakarta Sans, shipped
      * in assets/fonts), so the frontend apps use the same type as the admin.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return string CSS
      */
@@ -154,7 +154,7 @@ class Bundles {
      * Frontend app stylesheets, keyed by handle without the `wpuf-` prefix,
      * in registration order.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return array
      */
@@ -221,7 +221,7 @@ class Bundles {
      * Version of a sheet: its file's modification time (a sheet can be
      * rebuilt without its script), else the plugin version.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string $path Path under assets/.
      *

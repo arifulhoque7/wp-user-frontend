@@ -2,7 +2,7 @@
  * The directory's search and sort bar (develop's header): search box,
  * "Sort By", an order toggle and Reset (icon buttons). Searching waits for a pause in typing.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { useEffect, useRef, useState } from '@wordpress/element';
 import { __ } from '@wordpress/i18n';

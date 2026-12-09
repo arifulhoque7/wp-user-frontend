@@ -14,7 +14,7 @@ use PragmaRX\Google2FA\Google2FA;
  * Defaults are the universal authenticator-app defaults and are not
  * configurable: SHA1, 6 digits, 30-second period, ±1 step drift.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 class TOTP_Method implements Method_Interface {
 

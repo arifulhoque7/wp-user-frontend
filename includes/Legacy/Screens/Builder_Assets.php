@@ -8,14 +8,14 @@ namespace WeDevs\Wpuf\Legacy\Screens;
  * only. The names stay develop's so code built against them (Pro's classic
  * builder scripts, add-ons) keeps its dependencies (ADR 0010).
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 class Builder_Assets {
 
     /**
      * Register develop's builder handles, replacing v5's registrations of the same names.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return void
      */

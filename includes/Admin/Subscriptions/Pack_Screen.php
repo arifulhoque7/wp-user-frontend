@@ -3,7 +3,7 @@
  * Pack admin screen
  *
  * @package WP_User_Frontend
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 
 namespace WeDevs\Wpuf\Admin\Subscriptions;
@@ -19,7 +19,7 @@ use WeDevs\Wpuf\Platform\Stores\Stores;
  * store). The classic list columns, pack metaboxes, update messages, help
  * link and footer text went with the classic editor.
  *
- * @since WPUF_SINCE Moved out of Admin_Subscription, which keeps the hooks and delegates.
+ * @since 5.0.0 Moved out of Admin_Subscription, which keeps the hooks and delegates.
  */
 class Pack_Screen {
 
@@ -31,7 +31,7 @@ class Pack_Screen {
     protected $admin;
 
     /**
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param Admin_Subscription $admin The facade.
      */
@@ -87,7 +87,7 @@ class Pack_Screen {
          * Pro and third-party plugins should use this hook to enqueue their own
          * scripts with 'wpuf-subscriptions-screen' as a dependency.
          *
-         * @since WPUF_SINCE
+         * @since 5.0.0
          *
          * @param string $script_handle The handle of the subscription React script
          */
@@ -129,7 +129,7 @@ class Pack_Screen {
      * `exclude` pack ids of its `[wpuf_sub_pack]` shortcode, so a pack card
      * can say "not on the plans page".
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return array url, edit, include, exclude
      */

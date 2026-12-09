@@ -3,7 +3,7 @@
  * the wizard state and hands its values (the names the step handlers of
  * Admin\Onboarding read) to `save`.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { useEffect, useState } from '@wordpress/element';
 import { __, _n, sprintf } from '@wordpress/i18n';

@@ -5,7 +5,7 @@
  * kit.css keeps `.wpuf-card` for the boxes other apps print as a plain
  * class (`<div className="wpuf-card">`), with the same values.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import cn from './cn';
 

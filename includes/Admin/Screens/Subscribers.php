@@ -3,7 +3,7 @@
  * Subscribers screen
  *
  * @package WP_User_Frontend
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 
 namespace WeDevs\Wpuf\Admin\Screens;
@@ -15,14 +15,14 @@ namespace WeDevs\Wpuf\Admin\Screens;
  * (`page=wpuf_subscribers&post_ID=N`) redirects there. The classic list
  * table (List_Table_Subscribers, views/subscribers.php) is gone.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 class Subscribers extends Screen {
 
     /**
      * Menu slug
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return string
      */
@@ -34,7 +34,7 @@ class Subscribers extends Screen {
      * App route of an old Subscribers request: the pack's Subscribers view,
      * or the subscriptions list without a pack.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return string
      */

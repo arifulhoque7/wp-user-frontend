@@ -3,7 +3,7 @@
  * Submission store
  *
  * @package WP_User_Frontend
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 
 namespace WeDevs\Wpuf\Platform\Stores;
@@ -17,7 +17,7 @@ use WP_Query;
  * (`_wpuf_order_id`, `_wpuf_payment_status`) and the quota flag
  * (`wpuf_post_status`: new_draft / published).
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 class SubmissionStore implements DataStore {
 
@@ -32,14 +32,14 @@ class SubmissionStore implements DataStore {
     /**
      * Meta key: the admin "lock frontend editing" flag of a post.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      */
     const LOCK = '_wpuf_lock_editing_post';
 
     /**
      * Meta key: when the lock was set (frontend edit screen).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      */
     const LOCK_TIME = '_wpuf_lock_user_editing_post_time';
 
@@ -47,14 +47,14 @@ class SubmissionStore implements DataStore {
      * Meta key: a draft saved before the first real submission (cleared
      * when it is submitted, so the submission counts as new).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      */
     const DRAFT_PENDING = '_wpuf_draft_pending';
 
     /**
      * Whether a post was submitted through a form.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int $id Post id
      *
@@ -67,7 +67,7 @@ class SubmissionStore implements DataStore {
     /**
      * The submission facts of a post.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int $id Post id
      *
@@ -92,7 +92,7 @@ class SubmissionStore implements DataStore {
     /**
      * The submission facts of a post (DataStore).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int $id Post id
      *
@@ -105,7 +105,7 @@ class SubmissionStore implements DataStore {
     /**
      * Submissions by order id (`order_id`) or form (`form_id`), as posts.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array $args { @type string $order_id @type int $form_id @type string|array $status Post status (default any) }
      *
@@ -140,7 +140,7 @@ class SubmissionStore implements DataStore {
     /**
      * Submissions matching the args.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array $args As query()
      *
@@ -154,7 +154,7 @@ class SubmissionStore implements DataStore {
      * The unpublished post of an order (id and status), as the payment
      * handlers look it up.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string $order_id Order id
      *
@@ -177,7 +177,7 @@ class SubmissionStore implements DataStore {
     /**
      * The form id of a submission.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int $post_id Post id
      *
@@ -190,7 +190,7 @@ class SubmissionStore implements DataStore {
     /**
      * The order id of a paid submission ('' when none).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int $post_id Post id
      *
@@ -204,7 +204,7 @@ class SubmissionStore implements DataStore {
      * Give a submission its order id, once: a stored order id is kept (the
      * handlers call this with a fresh id on every pass).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int    $post_id  Post id
      * @param string $order_id Order id
@@ -220,7 +220,7 @@ class SubmissionStore implements DataStore {
     /**
      * The payment status of a submission ('' when none).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int $post_id Post id
      *
@@ -233,7 +233,7 @@ class SubmissionStore implements DataStore {
     /**
      * Store the payment status of a submission (pending, completed, ...).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int    $post_id Post id
      * @param string $status  Status
@@ -247,7 +247,7 @@ class SubmissionStore implements DataStore {
     /**
      * Drop the payment status of a submission that has nothing to pay.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int $post_id Post id
      *
@@ -260,7 +260,7 @@ class SubmissionStore implements DataStore {
     /**
      * The quota flag of a submission ('', new_draft or published).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int $post_id Post id
      *
@@ -273,7 +273,7 @@ class SubmissionStore implements DataStore {
     /**
      * Store the quota flag of a submission.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int    $post_id Post id
      * @param string $flag    new_draft or published
@@ -287,7 +287,7 @@ class SubmissionStore implements DataStore {
     /**
      * Change the status of a submitted post.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int    $post_id Post id
      * @param string $status  Post status
@@ -306,7 +306,7 @@ class SubmissionStore implements DataStore {
     /**
      * Set the form a post was submitted with (the admin "form selection" metabox).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int        $post_id Post id
      * @param int|string $form_id Form id, or '' to clear the selection
@@ -320,7 +320,7 @@ class SubmissionStore implements DataStore {
     /**
      * The "lock frontend editing" flag of a post ('yes' / 'no' / '').
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int $post_id Post id
      *
@@ -333,7 +333,7 @@ class SubmissionStore implements DataStore {
     /**
      * When the lock was set, as stored (empty when never locked from the frontend).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int $post_id Post id
      *
@@ -346,7 +346,7 @@ class SubmissionStore implements DataStore {
     /**
      * Set the "lock frontend editing" flag of a post.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int    $post_id Post id
      * @param string $value   'yes', 'no' or ''
@@ -360,7 +360,7 @@ class SubmissionStore implements DataStore {
     /**
      * Detach posts from their author (privacy eraser): post_author becomes 0.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int[] $post_ids Post ids
      *
@@ -384,7 +384,7 @@ class SubmissionStore implements DataStore {
     /**
      * Set when the lock was set ('' clears it).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int        $post_id Post id
      * @param int|string $value   Timestamp or ''
@@ -400,7 +400,7 @@ class SubmissionStore implements DataStore {
      * posts table lists (publish, pending, draft, future, private; 0 when
      * none).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int    $user_id   User id
      * @param string $post_type Post type
@@ -431,7 +431,7 @@ class SubmissionStore implements DataStore {
     /**
      * Mark a post as a draft saved before its first submission.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int $post_id Post id
      *
@@ -460,7 +460,7 @@ class SubmissionStore implements DataStore {
     /**
      * A page of one form's submissions with the total, in one query.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int    $form_id   Form id
      * @param string $post_type The post type the form creates
@@ -506,7 +506,7 @@ class SubmissionStore implements DataStore {
      * One form's submissions per post status. Without a search one grouped
      * query; a search needs WP_Query's search SQL, so it counts status by status.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int      $form_id   Form id
      * @param string   $post_type The post type the form creates
@@ -571,7 +571,7 @@ class SubmissionStore implements DataStore {
      * the form's post type it created (any status but trash and auto-draft, as
      * WP_Query's `any`) and the pending ones.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array<int, string> $types Form id => the post type it creates
      *
@@ -631,7 +631,7 @@ class SubmissionStore implements DataStore {
     /**
      * One form's submissions per day (the post's local date) since a time.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int      $form_id   Form id
      * @param string   $post_type The post type the form creates
@@ -667,7 +667,7 @@ class SubmissionStore implements DataStore {
     /**
      * The latest submissions of one form, newest first.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int      $form_id   Form id
      * @param string   $post_type The post type the form creates
@@ -692,7 +692,7 @@ class SubmissionStore implements DataStore {
     /**
      * Every row of one meta key of a submitted post (get_post_meta() not single).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int    $post_id Post id
      * @param string $key     Meta key
@@ -708,7 +708,7 @@ class SubmissionStore implements DataStore {
      * inherit): since a date, in the period before it, and all of them (the
      * admin Dashboard submissions tile).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string $start  Start of this period (site time, Y-m-d H:i:s)
      * @param string $before Start of the period before (site time, Y-m-d H:i:s)
@@ -735,7 +735,7 @@ class SubmissionStore implements DataStore {
      * A page of a user's posts (WP_Query args as the dashboard query filter
      * leaves them).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array $args WP_Query args
      *
@@ -758,7 +758,7 @@ class SubmissionStore implements DataStore {
      * How many posts of a type a user has since a date (any status but
      * trash / auto draft; '' or not a date: all time).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int    $user_id User id
      * @param string $type    Post type
@@ -776,7 +776,7 @@ class SubmissionStore implements DataStore {
      * How many posts of each type each user has since a date (any status but
      * trash / auto draft; '' or not a date: all time), in one read.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string[] $types Post types
      * @param string[] $since User id => Y-m-d H:i:s ('' or not a date: all time)
@@ -817,7 +817,7 @@ class SubmissionStore implements DataStore {
     /**
      * Create or update a submitted post (an `ID` updates it).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array $postarr Post fields, unslashed (slashed here, as wp_insert_post() expects)
      *

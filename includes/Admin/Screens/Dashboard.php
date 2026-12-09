@@ -3,7 +3,7 @@
  * Dashboard screen
  *
  * @package WP_User_Frontend
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 
 namespace WeDevs\Wpuf\Admin\Screens;
@@ -16,14 +16,14 @@ use WeDevs\Wpuf\Admin\Ui_Switch;
  * comes from `wpuf/v1/admin/dashboard`. A site on the classic UI has no
  * Dashboard (its menu row and route are not added).
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 class Dashboard extends Screen {
 
     /**
      * Menu slug
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return string
      */
@@ -34,7 +34,7 @@ class Dashboard extends Screen {
     /**
      * Admin app route.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return array[]
      */
@@ -62,7 +62,7 @@ class Dashboard extends Screen {
     /**
      * The old page opens the route.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return string
      */
@@ -73,7 +73,7 @@ class Dashboard extends Screen {
     /**
      * On the app page: the Dashboard app and the admin pages sheet.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return void
      */

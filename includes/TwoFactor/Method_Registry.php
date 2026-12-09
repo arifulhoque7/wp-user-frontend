@@ -9,7 +9,7 @@ namespace WeDevs\Wpuf\TwoFactor;
  * up handlers by ID. This is what makes Email/SMS OTP additions a
  * register-and-go change rather than a controller rewrite.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 class Method_Registry {
 

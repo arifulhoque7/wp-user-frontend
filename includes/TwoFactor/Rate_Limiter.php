@@ -9,7 +9,7 @@ namespace WeDevs\Wpuf\TwoFactor;
  * not logged out of any existing session; this only blocks new TOTP
  * verifications. Counter resets on success or admin reset.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 class Rate_Limiter {
 

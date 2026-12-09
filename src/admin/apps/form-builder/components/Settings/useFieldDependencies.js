@@ -180,7 +180,7 @@ export function isFieldVisible( fieldName, settings ) {
  * isFieldVisible() with the dependencies Pro adds (`wpuf.formBuilder.fieldDependencies`),
  * for code outside React components (the save checks).
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  *
  * @param {string} fieldName Field key.
  * @param {Object} settings  Current form settings.

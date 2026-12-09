@@ -3,7 +3,7 @@
  * icon list (loaded on first open) or an uploaded image (media library).
  * Value: the icon class (`fas fa-user`) or the image URL.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { useEffect, useMemo, useRef, useState } from '@wordpress/element';
 import { __, _n, sprintf } from '@wordpress/i18n';

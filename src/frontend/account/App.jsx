@@ -5,7 +5,7 @@
  * pushState through router.js; state in the `wpuf/account` store). Sections: native (overview, posts, edit profile, change
  * password) or the PHP output of their hook (everything else).
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { useDispatch, useSelect } from '@wordpress/data';
 import { useCallback, useEffect, useMemo, useRef, useState } from '@wordpress/element';

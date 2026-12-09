@@ -3,7 +3,7 @@
  * save's own store updates land first. Code that asks "unsaved changes?"
  * right after a save waits for that.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 let pendingClean = Promise.resolve();
 

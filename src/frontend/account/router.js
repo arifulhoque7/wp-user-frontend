@@ -3,7 +3,7 @@
  * move goes through here, so the URL (`?section=`, `?pagenum=`) stays the
  * contract and the store's location always matches the address bar.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 
 /**

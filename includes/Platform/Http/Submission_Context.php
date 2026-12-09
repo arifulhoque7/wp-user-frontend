@@ -3,7 +3,7 @@
  * Runs a form submission with the request the classic admin-ajax submit had
  *
  * @package WP_User_Frontend
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 
 namespace WeDevs\Wpuf\Platform\Http;
@@ -28,21 +28,21 @@ use WP_Screen;
  * the handler's JSON exits as a value (Ajax_Abort) and restores everything
  * afterwards, also when the handler throws.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 final class Submission_Context {
 
     /**
      * Nonce action of the frontend forms.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      */
     const NONCE_ACTION = 'wpuf_form_add';
 
     /**
      * Run a submission handler.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array    $input   The posted values (unslashed unless `slashed`)
      * @param callable $handler The handler: returns the payload, or exits through Ajax_Abort
@@ -91,7 +91,7 @@ final class Submission_Context {
     /**
      * Whether the request carries a valid nonce for the action.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string $action Nonce action
      *
@@ -110,7 +110,7 @@ final class Submission_Context {
     /**
      * The answer to an expired or missing nonce.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return WP_Error
      */
@@ -125,7 +125,7 @@ final class Submission_Context {
     /**
      * Fill `$_POST` / `$_REQUEST` from the input for the call, restore them after.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array    $input   Input
      * @param bool     $slashed Whether the input is slashed already
@@ -160,7 +160,7 @@ final class Submission_Context {
      * Run a call with the admin-ajax flags and no front-end request; restore after.
      * Inside admin-ajax (the classic forms) it only runs the call.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param callable $handler Handler
      *

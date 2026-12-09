@@ -3,7 +3,7 @@
  * Subscribers REST controller
  *
  * @package WP_User_Frontend
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 
 namespace WeDevs\Wpuf\Platform\REST\Controllers;
@@ -22,7 +22,7 @@ use WP_REST_Server;
  * classic Subscribers list table (List_Table_Subscribers) with the same rows,
  * filters and counts, read through the subscribers store.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 class SubscribersController extends RestController {
 
@@ -48,7 +48,7 @@ class SubscribersController extends RestController {
     /**
      * Constructor.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param TransactionService|null $transactions The transactions service
      */
@@ -59,7 +59,7 @@ class SubscribersController extends RestController {
     /**
      * Register the routes.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return void
      */
@@ -104,7 +104,7 @@ class SubscribersController extends RestController {
     /**
      * The subscribers of a pack, with the per-status counts of the tabs.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param WP_REST_Request $request Request
      *
@@ -200,7 +200,7 @@ class SubscribersController extends RestController {
      * non-dates as stored), the gateway mark, plus the user's profile link
      * for the admins who may edit that user.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param object $row Subscribers table row
      *
@@ -235,7 +235,7 @@ class SubscribersController extends RestController {
      * since the subscription started (only public types; internal ones such
      * as templates show only when the pack limits them).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int   $pack_id   Pack ID
      * @param array $user_pack The user's `_wpuf_subscription_pack` meta
@@ -322,7 +322,7 @@ class SubscribersController extends RestController {
     /**
      * Store filter of one pack and status.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int    $pack_id Pack ID
      * @param string $status  Stored status
@@ -342,7 +342,7 @@ class SubscribersController extends RestController {
      * "Unlimited": stored as "unlimited", or as 1970-01-01 when the free pack
      * row converted "unlimited" with wpuf_date2mysql().
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string $value Stored value
      *
@@ -366,7 +366,7 @@ class SubscribersController extends RestController {
      * DELETE /admin/users/{user_id}/pack: remove a user's pack (the pack box
      * on the WP user profile screen).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param WP_REST_Request $request Request
      *

@@ -17,7 +17,7 @@ class Frontend_Account {
     /**
      * The post the current user may preview as its author on this request
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @var int
      */
@@ -530,7 +530,7 @@ class Frontend_Account {
     /**
      * Let the author pass the edit_post check for the post being previewed
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array  $caps    Primitive caps the meta cap maps to.
      * @param string $cap     Capability being checked.
@@ -555,7 +555,7 @@ class Frontend_Account {
     /**
      * Drop the preview grant once the main query has its posts
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array     $posts Posts found.
      * @param \WP_Query $query The query.
@@ -573,7 +573,7 @@ class Frontend_Account {
     /**
      * Remove the preview grant filters
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return void
      */

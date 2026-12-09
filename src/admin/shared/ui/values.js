@@ -127,7 +127,7 @@ export function dateToYmd( date ) {
  * Option keys a setting sends as an "empty list" message, not as a choice
  * (Pro View Control's `no_packs` when no subscription pack exists).
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 export const PLACEHOLDER_OPTION_KEYS = [ 'no_packs' ];
 
@@ -136,7 +136,7 @@ export const PLACEHOLDER_OPTION_KEYS = [ 'no_packs' ];
  * placeholder-only list ("No subscription packs available"), which is shown
  * as a note, never ticked or stored.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  *
  * @param {Array} options [{ value, label }].
  *

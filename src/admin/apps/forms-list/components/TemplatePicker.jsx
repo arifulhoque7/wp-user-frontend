@@ -11,7 +11,7 @@
  * lists the forms saved with the list's Save as Template (REST
  * `admin/forms/templates`); a card creates a form from it or deletes it.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { useCallback, useEffect, useMemo, useRef, useState } from '@wordpress/element';
 import { __, sprintf } from '@wordpress/i18n';

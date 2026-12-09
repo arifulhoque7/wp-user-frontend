@@ -3,7 +3,7 @@
  * AI form builder: form writer service
  *
  * @package WP_User_Frontend
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 
 namespace WeDevs\Wpuf\AI\Services;
@@ -19,7 +19,7 @@ use WP_Error;
  * generated data and applying AI modifications to one. Persists through the
  * form and field stores; takes plain arguments.
  *
- * @since WPUF_SINCE Moved out of AI\RestController.
+ * @since 5.0.0 Moved out of AI\RestController.
  */
 class Form_Writer {
 
@@ -45,7 +45,7 @@ class Form_Writer {
     protected $fields;
 
     /**
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param FormGenerator   $form_generator The provider client.
      * @param FormStore|null  $forms          The form store (container default).
@@ -60,7 +60,7 @@ class Form_Writer {
     /**
      * Create a form from the generated data.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array  $form_data { form_title, form_description, wpuf_fields, form_settings }
      * @param string $form_type post | profile | registration
@@ -238,7 +238,7 @@ class Form_Writer {
      * Apply an AI modification to a form: the provider answers with field
      * changes or a whole new form, both stored through the stores.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int   $form_id           Form id (a post, profile or registration form)
      * @param array $modification_data { prompt, current_form, conversation_context, session_id }
@@ -719,7 +719,7 @@ class Form_Writer {
      * after dropping any field whose template / input_type pairing is invalid
      * (a mismatched, object-injection definition is never persisted).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int   $form_id Form id
      * @param array $fields  Fields in order
@@ -738,7 +738,7 @@ class Form_Writer {
     /**
      * The stored provider id (`wpuf_ai`), openai by default.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return string
      */
@@ -1252,7 +1252,7 @@ class Form_Writer {
      * The form settings an editor (below the WPUF admin role) may set through
      * the AI builder, checked against what the user may do.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array $settings Settings the AI returned
      *

@@ -3,7 +3,7 @@
  * Modules screen without Pro
  *
  * @package WP_User_Frontend
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 
 namespace WeDevs\Wpuf\Admin\Screens;
@@ -17,14 +17,14 @@ use WeDevs\Wpuf\Free\Pro_Prompt;
  * laid out like Pro's modules screen; the old URL redirects there. The
  * switches call `wpuf/v1/admin/free-modules/{module}`.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 class ModulesPreview extends Screen {
 
     /**
      * Menu slug
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return string
      */
@@ -35,7 +35,7 @@ class ModulesPreview extends Screen {
     /**
      * Admin app route.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return array[]
      */
@@ -60,7 +60,7 @@ class ModulesPreview extends Screen {
     /**
      * The old page opens the route.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return string
      */
@@ -71,7 +71,7 @@ class ModulesPreview extends Screen {
     /**
      * On the app page: the React page, and the old page's load hook.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return void
      */
@@ -86,7 +86,7 @@ class ModulesPreview extends Screen {
     /**
      * Window globals of the route.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return array
      */

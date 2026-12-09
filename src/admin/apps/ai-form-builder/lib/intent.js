@@ -4,7 +4,7 @@
  * generate API (a change request) or gets a canned answer (a question,
  * greeting or off-topic message).
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 
 const PREDEFINED_PATTERNS = [

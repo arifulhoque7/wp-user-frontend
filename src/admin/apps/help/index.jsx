@@ -2,7 +2,7 @@
  * User Frontend > Help: admin app route `#/help` (Admin\Screens\Help), on the
  * shared components. Content from Admin\Help_Content via `window.wpufHelp`.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { createRoot } from '@wordpress/element';
 import { WpufProviders } from '@wpuf/components';

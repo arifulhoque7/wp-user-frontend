@@ -3,7 +3,7 @@
  * Form builder save
  *
  * @package WP_User_Frontend
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 
 namespace WeDevs\Wpuf\Builder;
@@ -22,14 +22,14 @@ use WP_Error;
  * (nonce, capability) first; this class validates the payload, normalizes it
  * like develop's form post and writes through the form store.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 class FormSave {
 
     /**
      * Save a form.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array $post_data Unslashed request body (`form_fields`, `notifications`,
      *                         `settings`, `integrations`, `legacy_settings`,
@@ -50,7 +50,7 @@ class FormSave {
         /**
          * Post types the form builder may save into.
          *
-         * @since WPUF_SINCE
+         * @since 5.0.0
          *
          * @param string[] $post_types Builder form post types.
          */
@@ -63,7 +63,7 @@ class FormSave {
         /**
          * Meta keys the form builder may store form settings under.
          *
-         * @since WPUF_SINCE
+         * @since 5.0.0
          *
          * @param string[] $keys Settings meta keys.
          */
@@ -317,7 +317,7 @@ class FormSave {
      * of the chosen redirect, and the registration e-mail of the chosen type.
      * A key the payload does not carry is not checked.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array  $settings  Form settings
      * @param string $post_type Form post type
@@ -387,7 +387,7 @@ class FormSave {
      * sharing a meta key, a registration form without the e-mail field.
      * A problem the stored form already has is not refused (grandfathered).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int   $form_id     Form id
      * @param array $form_data   Builder form fields (`post_title`)
@@ -441,7 +441,7 @@ class FormSave {
      * fields of a column belong to the form, a repeat field is its own group,
      * keys match without case, captchas store nothing.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array  $fields Form fields
      * @param string $group  Group of these fields
@@ -492,7 +492,7 @@ class FormSave {
     /**
      * Whether a field of this template is on the form (inside columns too).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array  $fields   Form fields
      * @param string $template Field template
@@ -524,7 +524,7 @@ class FormSave {
     /**
      * Whether the pay-per-post charge is required but empty (or 0)
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array $settings Form settings
      *

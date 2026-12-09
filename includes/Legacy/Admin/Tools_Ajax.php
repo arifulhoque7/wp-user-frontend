@@ -10,14 +10,14 @@ use WP_Http;
  * import_forms(), wp_ajax_wpuf_import_forms). The new Tools screen imports
  * through wpuf/v1 REST; this action exists only for the classic screen (ADR 0010).
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 class Tools_Ajax {
 
     /**
      * Ajax handler to import WPUF form (develop's code as it was).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return void
      */

@@ -2,7 +2,7 @@
  * Entry point of the AI Form Builder React app (mount #wpuf-ai-form-builder,
  * printed by Admin\Screens\AiFormBuilder, or the admin app's AI routes).
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { createRoot } from '@wordpress/element';
 import { doAction } from '@wordpress/hooks';

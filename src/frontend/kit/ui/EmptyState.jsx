@@ -2,7 +2,7 @@
  * EmptyState: the one empty state of the frontend apps (the admin
  * EmptyState "card" look), in two sizes.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import cn from './cn';
 import { Inbox } from '../icons';

@@ -12,7 +12,7 @@
  * Terms come from the schema (`choices`, the field's exclusions applied
  * server-side). Value: a list of term ids (names for text / ajax).
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { __ } from '@wordpress/i18n';
 import Field from '../components/Field';

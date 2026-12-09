@@ -4,7 +4,7 @@
  * `nextSort()` gives the sort after a click: a new column starts descending,
  * the sorted column flips.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { ArrowDown, ArrowUp, ArrowUpDown } from 'lucide-react';
 import { cn } from '@wedevs/plugin-ui';

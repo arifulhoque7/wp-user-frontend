@@ -8,7 +8,7 @@
  * and carries the list query so "Back to Directory" restores it; a
  * profile tab other than the first adds `tab`.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 
 const LIST_KEYS = [ 'search', 'search_by', 'orderby', 'order', 'dir_page', 'az_letter', 'wpuf_tag' ];

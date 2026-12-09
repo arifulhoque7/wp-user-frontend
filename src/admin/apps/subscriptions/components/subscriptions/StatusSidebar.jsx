@@ -3,7 +3,7 @@
  * DESCRIPTION: Stays beside the list and the editor; a click (also on the current status
  * DESCRIPTION: from the editor) goes to that status' list
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { __ } from '@wordpress/i18n';
 import { Tabs } from '@wpuf/components';

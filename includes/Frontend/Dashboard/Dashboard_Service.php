@@ -3,7 +3,7 @@
  * The `[wpuf_dashboard]` posts list: query, rows, columns and actions
  *
  * @package WP_User_Frontend
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 
 namespace WeDevs\Wpuf\Frontend\Dashboard;
@@ -25,14 +25,14 @@ use WP_Query;
  * the query (`author__in`, any `WP_Query` key), so the REST routes only take
  * them back with the signature the page was rendered with (sign() / verify()).
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 class Dashboard_Service {
 
     /**
      * The shortcode's own attributes and their defaults.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      */
     const DEFAULTS = [
         'form_id'        => 'off',
@@ -50,7 +50,7 @@ class Dashboard_Service {
      * Print-to-page hooks of the classic dashboard. A site that uses any of
      * them keeps the classic list, where their output still shows.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      */
     const CLASSIC_HOOKS = [
         'wpuf_dashboard_top',
@@ -71,7 +71,7 @@ class Dashboard_Service {
     private $account;
 
     /**
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param Account_Service $account Account service
      */
@@ -83,7 +83,7 @@ class Dashboard_Service {
      * The attributes the classic shortcode works with: its own keys with
      * their defaults, plus any other key the owner wrote (passed to the query).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array $atts Shortcode attributes
      *
@@ -99,7 +99,7 @@ class Dashboard_Service {
      * Whether the shortcode asks for the posts card only (`layout="list"`),
      * as the Dokan, WC Vendors and WCMp dashboards do.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array $atts Attributes (attributes())
      *
@@ -113,7 +113,7 @@ class Dashboard_Service {
      * Whether a site hooks the classic list's printed output, so the classic
      * list must render.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return bool
      */
@@ -131,7 +131,7 @@ class Dashboard_Service {
      * The attributes as the JSON string the page sends back, and its
      * signature for the current user.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array $atts Attributes (attributes())
      *
@@ -150,7 +150,7 @@ class Dashboard_Service {
      * The attributes of a signed JSON string, or an error when the signature
      * does not match (changed attributes, another user).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string $json Attributes as rendered
      * @param string $sig  Signature as rendered
@@ -171,7 +171,7 @@ class Dashboard_Service {
     /**
      * One page of the dashboard: title, columns, rows, paging, the filters in use.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array $atts    Attributes (attributes())
      * @param int   $page    Page number
@@ -233,7 +233,7 @@ class Dashboard_Service {
      * classic Delete link: deleting allowed in the settings, the author (or
      * someone who may delete others' pages), a post type the list shows.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int   $post_id Post ID
      * @param array $atts    Attributes (attributes())
@@ -266,7 +266,7 @@ class Dashboard_Service {
      * The member's filters, kept only where they narrow the owner's list: a
      * status the list shows, a post type of the list, a search string.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array $atts    Attributes
      * @param array $filters Raw filters (status, search, type)
@@ -288,7 +288,7 @@ class Dashboard_Service {
     /**
      * The statuses the list shows (`post_status="publish,pending"`).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array $atts Attributes
      *
@@ -304,7 +304,7 @@ class Dashboard_Service {
     /**
      * The post types of the list (`post_type="post,product"`).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array $atts Attributes
      *
@@ -319,7 +319,7 @@ class Dashboard_Service {
     /**
      * The `WP_Query` arguments, as `Frontend_Dashboard::post_listing()` builds them.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array $atts    Attributes
      * @param int   $page    Page number
@@ -397,7 +397,7 @@ class Dashboard_Service {
     /**
      * Which columns the list shows (the classic table's rules).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array $atts Attributes
      *
@@ -424,7 +424,7 @@ class Dashboard_Service {
      * `meta="key1,key2"`: custom fields marked as meta in a published post
      * form, in the order asked for, labelled as in the form.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string $meta Comma separated meta keys
      *
@@ -472,7 +472,7 @@ class Dashboard_Service {
     /**
      * One row: the account row plus the dashboard's own columns.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param WP_Post $post    Post
      * @param array   $atts    Attributes

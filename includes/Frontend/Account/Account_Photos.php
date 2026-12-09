@@ -3,7 +3,7 @@
  * Account photos
  *
  * @package WP_User_Frontend
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 
 namespace WeDevs\Wpuf\Frontend\Account;
@@ -19,7 +19,7 @@ use WP_Error;
  * `wpuf_cover_photo`, the meta the profile and cover photo fields write).
  * A replaced or removed photo is deleted when the user owns it.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 class Account_Photos {
 
@@ -35,7 +35,7 @@ class Account_Photos {
     protected $uploads;
 
     /**
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param Upload_Service $uploads Upload service
      */
@@ -46,7 +46,7 @@ class Account_Photos {
     /**
      * Store an uploaded photo for the current user.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array  $file The upload (`$_FILES` shape)
      * @param string $kind profile_photo|cover_photo
@@ -93,7 +93,7 @@ class Account_Photos {
     /**
      * Remove a photo of the current user.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string $kind profile_photo|cover_photo
      *
@@ -123,7 +123,7 @@ class Account_Photos {
                 /**
                  * Filters the file extensions allowed for the account cover photo.
                  *
-                 * @since WPUF_SINCE
+                 * @since 5.0.0
                  *
                  * @param string[] $extensions Extensions
                  */
@@ -131,7 +131,7 @@ class Account_Photos {
                 /**
                  * Filters the largest account cover photo, in bytes.
                  *
-                 * @since WPUF_SINCE
+                 * @since 5.0.0
                  *
                  * @param int $size Bytes (default 5 MB)
                  */

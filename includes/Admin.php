@@ -203,7 +203,7 @@ class Admin {
      * Enqueue scripts for AI form builder page
      *
      * @since 4.0.0
-     * @since WPUF_SINCE Forwards to Admin\Screens\AiFormBuilder::enqueue() (React app).
+     * @since 5.0.0 Forwards to Admin\Screens\AiFormBuilder::enqueue() (React app).
      *
      * @param string $form_type Form type ('post' or 'profile')
      * @return void

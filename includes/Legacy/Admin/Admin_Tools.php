@@ -26,7 +26,7 @@ class Admin_Tools {
     /**
      * Register the Tools > Uninstall Settings option, read by uninstall.php
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return void
      */
@@ -45,7 +45,7 @@ class Admin_Tools {
     /**
      * Keep only the known uninstall switches that are turned on
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param mixed $input Submitted value.
      *
@@ -70,7 +70,7 @@ class Admin_Tools {
     /**
      * The uninstall switches shown on User Frontend > Tools
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return array
      */
@@ -86,7 +86,7 @@ class Admin_Tools {
     /**
      * Render the Uninstall Settings box on User Frontend > Tools
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return void
      */

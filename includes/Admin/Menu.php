@@ -117,7 +117,7 @@ class Menu {
     /**
      * The admin screen registry (Admin\Screens).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return Screens\Registry
      */
@@ -247,7 +247,7 @@ class Menu {
      * Load step of the old Subscribers page: redirects to the subscriptions
      * app's Subscribers view (Admin\Screens\Subscribers).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return void
      */
@@ -352,7 +352,7 @@ class Menu {
     /**
      * Load step of the User Frontend > Dashboard page: opens the app route.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return void
      */
@@ -363,7 +363,7 @@ class Menu {
     /**
      * The User Frontend > Dashboard page content
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return void
      */

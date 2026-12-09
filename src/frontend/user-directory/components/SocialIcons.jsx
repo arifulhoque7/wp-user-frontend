@@ -3,7 +3,7 @@
  * round brand marks (cards, profile banner) or the profile sidebar's
  * "Social" list (mark, network name, external-link sign).
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { __, sprintf } from '@wordpress/i18n';
 import { icons } from '@wpuf/frontend-kit';

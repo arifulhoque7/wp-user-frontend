@@ -4,7 +4,7 @@
  * `wpuf-` BEM class kept on the element as a hook. Apps compose these with
  * layout utilities; colours, radius and shadow only through the fe tokens.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 export { default as cn } from './cn';
 export { Button, IconButton, buttonClasses } from './Button';

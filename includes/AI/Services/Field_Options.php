@@ -3,7 +3,7 @@
  * AI form builder: field options service
  *
  * @package WP_User_Frontend
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 
 namespace WeDevs\Wpuf\AI\Services;
@@ -16,7 +16,7 @@ use WP_Error;
  * multiselect) from a prompt. Shared by the REST route and the builder's
  * AJAX action; takes plain arguments.
  *
- * @since WPUF_SINCE Moved out of AI\RestController.
+ * @since 5.0.0 Moved out of AI\RestController.
  */
 class Field_Options {
 
@@ -28,7 +28,7 @@ class Field_Options {
     protected $form_generator;
 
     /**
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param FormGenerator $form_generator The provider client.
      */
@@ -39,7 +39,7 @@ class Field_Options {
     /**
      * Generate the options of a field.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string $prompt The prompt
      * @param array  $args   {
@@ -109,7 +109,7 @@ class Field_Options {
     /**
      * Sanitize generated options.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array $options Raw options from the provider: `[ 'label', 'value' ]` pairs or strings
      *

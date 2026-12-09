@@ -7,7 +7,7 @@ namespace WeDevs\Wpuf\Integrations\WP_Job_Manager;
 /**
  * Main WP Job Manager Integration Class
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 class WPUF_WP_Job_Manager_Integration {
 
@@ -28,7 +28,7 @@ class WPUF_WP_Job_Manager_Integration {
     /**
      * Initialize handlers
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return void
      */
@@ -40,7 +40,7 @@ class WPUF_WP_Job_Manager_Integration {
         /**
          * Kill-switch to disable the WPUF × WP Job Manager integration.
          *
-         * @since WPUF_SINCE
+         * @since 5.0.0
          *
          * @param bool $enabled Whether the integration should run.
          */
@@ -59,7 +59,7 @@ class WPUF_WP_Job_Manager_Integration {
         /**
          * Fires once the WP Job Manager integration has initialized.
          *
-         * @since WPUF_SINCE
+         * @since 5.0.0
          *
          * @param WPUF_WP_Job_Manager_Integration $integration The integration instance.
          */
@@ -69,7 +69,7 @@ class WPUF_WP_Job_Manager_Integration {
     /**
      * Add the free "Post a Job" form template
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array $templates Post form templates.
      *
@@ -84,7 +84,7 @@ class WPUF_WP_Job_Manager_Integration {
     /**
      * Check if WP Job Manager is active
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return bool
      */

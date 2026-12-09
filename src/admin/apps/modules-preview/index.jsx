@@ -7,7 +7,7 @@
  * Switches call `wpuf/v1/admin/free-modules/{module}`; a switched module
  * applies on the next page load, like the classic page.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { createRoot, useEffect, useMemo, useState } from '@wordpress/element';
 import { __, sprintf } from '@wordpress/i18n';

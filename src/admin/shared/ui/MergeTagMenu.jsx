@@ -10,7 +10,7 @@
  * pattern tags like `{custom_meta_key}` followed by "e.g: ..." examples), and
  * plain "You may use: {a} {b}" text.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { useEffect, useRef } from '@wordpress/element';
 import { __ } from '@wordpress/i18n';

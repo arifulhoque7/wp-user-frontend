@@ -3,7 +3,7 @@
  * What each wizard step shows
  *
  * @package WP_User_Frontend
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 
 namespace WeDevs\Wpuf\Platform\Onboarding;
@@ -16,7 +16,7 @@ use WeDevs\Wpuf\Platform\Stores\Stores;
  * choices on offer and the values stored now, plain strings only (labels
  * stripped, URLs raw: the app escapes on output).
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 class Step_Data {
 
@@ -28,7 +28,7 @@ class Step_Data {
     private $wizard;
 
     /**
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param Wizard $wizard The wizard
      */
@@ -39,7 +39,7 @@ class Step_Data {
     /**
      * Step 1: the features on offer and the picks.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return array
      */
@@ -64,7 +64,7 @@ class Step_Data {
     /**
      * Step 2: the templates and the post edit / delete switches.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return array
      */
@@ -112,7 +112,7 @@ class Step_Data {
     /**
      * Step 3: page choices, auto login and the login layouts.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return array
      */
@@ -187,7 +187,7 @@ class Step_Data {
     /**
      * Step 4: admin bar and the gateway cards.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return array
      */
@@ -228,7 +228,7 @@ class Step_Data {
     /**
      * Step 5: the companion plugins not running yet, and last run's failures.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return array
      */
@@ -263,7 +263,7 @@ class Step_Data {
     /**
      * Last step: the checklist, the opt-in and where to go next.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return array
      */
@@ -296,7 +296,7 @@ class Step_Data {
      * What the wizard has set up, one row per picked feature, each with the
      * screen that handles it.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return array[] label, done, url, link
      */
@@ -346,7 +346,7 @@ class Step_Data {
      * a Pro site with the module off reads "turn the module on" rather than
      * "no Stripe".
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return array gateway id => admin_label, icon, is_pro_preview, needs_module, needs_setup, hint
      */
@@ -390,7 +390,7 @@ class Step_Data {
         /**
          * Filter the gateway cards shown on the onboarding settings step.
          *
-         * @since WPUF_SINCE
+         * @since 5.0.0
          *
          * @param array $gateways Gateway id => card data.
          */

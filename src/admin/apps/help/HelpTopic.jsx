@@ -2,7 +2,7 @@
  * One topic: title, body (the shared partial's HTML, kses'd on the server),
  * the docs button and the related articles.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { __ } from '@wordpress/i18n';
 import { Button } from '@wpuf/components';

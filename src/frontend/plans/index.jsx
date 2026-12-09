@@ -4,7 +4,7 @@
  * rendered, with the data the server put in the root's boot script
  * (Subscription_Schema).
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { createRoot } from '@wordpress/element';
 import { SubscriptionCard, mountAll } from '@wpuf/frontend-kit';

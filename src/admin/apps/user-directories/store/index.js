@@ -5,7 +5,7 @@
  * list load writes the list: an older, slower answer (search typing, tab
  * switches) is dropped. The query (tab, search, page) stays in the route.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { createReduxStore, register } from '@wordpress/data';
 

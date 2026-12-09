@@ -3,7 +3,7 @@
  * API call), ported from develop's FormSuccessStage.vue; the texts are now
  * translatable.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { __ } from '@wordpress/i18n';
 

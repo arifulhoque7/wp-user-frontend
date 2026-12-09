@@ -3,7 +3,7 @@
  * User pack store
  *
  * @package WP_User_Frontend
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 
 namespace WeDevs\Wpuf\Platform\Stores;
@@ -15,7 +15,7 @@ use WeDevs\Wpuf\Platform\Contracts\DataStore;
  * `_wpuf_subscription_pack` (the pack array, or 'cancel'), `wpuf_fp_used`
  * (free packs used), `_wpuf_used_trial`, the expiry notice flags.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 class UserPackStore implements DataStore {
 
@@ -31,21 +31,21 @@ class UserPackStore implements DataStore {
     /**
      * Meta key: mail the user when an admin assigns a pack on the profile screen.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      */
     const ASSIGN_NOTICE = '_pack_assign_notification';
 
     /**
      * Meta key: the user's PayPal subscription id (recurring packs).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      */
     const PAYPAL_SUBSCRIPTION = '_wpuf_paypal_subscription_id';
 
     /**
      * Whether a user holds pack data.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int $id User id
      *
@@ -58,7 +58,7 @@ class UserPackStore implements DataStore {
     /**
      * A user's pack meta as stored (array, 'cancel', or '' when none).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int  $id     User id
      * @param bool $single One value (false: the raw list, as get_user_meta())
@@ -72,7 +72,7 @@ class UserPackStore implements DataStore {
     /**
      * A user's pack meta (DataStore).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int $id User id
      *
@@ -86,7 +86,7 @@ class UserPackStore implements DataStore {
      * Every stored pack: rows of `user_id` and the raw `meta_value`
      * (serialized), as the expiry cron reads them.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array $args Unused
      *
@@ -106,7 +106,7 @@ class UserPackStore implements DataStore {
     /**
      * Users holding pack data.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array $args Unused
      *
@@ -119,7 +119,7 @@ class UserPackStore implements DataStore {
     /**
      * Store a user's pack meta.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int   $user_id User id
      * @param mixed $pack    Pack array, or 'cancel'
@@ -133,7 +133,7 @@ class UserPackStore implements DataStore {
     /**
      * Remove a user's pack meta.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int $user_id User id
      *
@@ -146,7 +146,7 @@ class UserPackStore implements DataStore {
     /**
      * The pack id a user holds, false when none.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int $user_id User id
      *
@@ -161,7 +161,7 @@ class UserPackStore implements DataStore {
     /**
      * Free pack ids a user already used, keyed by id.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int $user_id User id
      *
@@ -176,7 +176,7 @@ class UserPackStore implements DataStore {
     /**
      * Remember a free pack as used.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int $user_id User id
      * @param int $pack_id Pack id
@@ -193,7 +193,7 @@ class UserPackStore implements DataStore {
     /**
      * Whether the user already used a trial.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int $user_id User id
      *
@@ -206,7 +206,7 @@ class UserPackStore implements DataStore {
     /**
      * Clear the "expiry mail sent" flags (a new non-recurring pack).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int $user_id User id
      *
@@ -220,7 +220,7 @@ class UserPackStore implements DataStore {
     /**
      * Whether an expiry notice mail was already sent to the user.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int    $user_id User id
      * @param string $notice  self::PRE_NOTICE or self::POST_NOTICE
@@ -238,7 +238,7 @@ class UserPackStore implements DataStore {
     /**
      * Record that an expiry notice mail was sent to the user.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int    $user_id User id
      * @param string $notice  self::PRE_NOTICE or self::POST_NOTICE
@@ -256,7 +256,7 @@ class UserPackStore implements DataStore {
     /**
      * The profile screen's "mail the user when a pack is assigned" flag, as stored.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int $user_id User id
      *
@@ -269,7 +269,7 @@ class UserPackStore implements DataStore {
     /**
      * Set the profile screen's "mail the user when a pack is assigned" flag.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int    $user_id User id
      * @param string $value   'yes' / 'no' (stored as given)
@@ -283,7 +283,7 @@ class UserPackStore implements DataStore {
     /**
      * The user's PayPal subscription id ('' when none).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int $user_id User id
      *
@@ -296,7 +296,7 @@ class UserPackStore implements DataStore {
     /**
      * Remember the user's PayPal subscription id.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int    $user_id         User id
      * @param string $subscription_id PayPal subscription id

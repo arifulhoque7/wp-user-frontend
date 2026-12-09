@@ -3,7 +3,7 @@
  * form overview on WPUF's tokens: range toggle (7 / 30 / 90 days), stat
  * tiles, the submissions per day and the latest submissions.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { useEffect, useState } from '@wordpress/element';
 import { __, _n, sprintf } from '@wordpress/i18n';

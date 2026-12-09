@@ -8,7 +8,7 @@
  * `span.ac_match`, the arrows move `li.ac_over`, Enter or Tab picks it,
  * Escape closes, a blur closes after 200 ms.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { useEffect, useRef, useState } from '@wordpress/element';
 import { __ } from '@wordpress/i18n';

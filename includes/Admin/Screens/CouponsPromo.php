@@ -3,7 +3,7 @@
  * Coupons screen without Pro
  *
  * @package WP_User_Frontend
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 
 namespace WeDevs\Wpuf\Admin\Screens;
@@ -16,14 +16,14 @@ use WeDevs\Wpuf\Free\Pro_Prompt;
  * do. Pro registers its own `#/coupons` screen instead (Pro's
  * Platform\Screens\Coupons).
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 class CouponsPromo extends Screen {
 
     /**
      * Menu slug
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return string
      */
@@ -34,7 +34,7 @@ class CouponsPromo extends Screen {
     /**
      * The old page callback (Free_Loader::admin_coupon_page()); the old URL redirects to the app route.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return void
      */
@@ -45,7 +45,7 @@ class CouponsPromo extends Screen {
     /**
      * Admin app route.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return array[]
      */
@@ -68,7 +68,7 @@ class CouponsPromo extends Screen {
     /**
      * The route the old URL opens.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return string
      */
@@ -79,7 +79,7 @@ class CouponsPromo extends Screen {
     /**
      * Assets of the route.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return void
      */
@@ -91,7 +91,7 @@ class CouponsPromo extends Screen {
     /**
      * Window globals of the route.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return array
      */

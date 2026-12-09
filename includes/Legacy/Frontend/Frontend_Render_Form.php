@@ -180,7 +180,7 @@ class Frontend_Render_Form {
     /**
      * Keep textarea content out of wptexturize()
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string[] $tags Tags whose content is not texturized
      *

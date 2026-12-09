@@ -3,7 +3,7 @@
  * congrats, the Gutenberg blocks pitch on Pro, back to the list) plus the
  * new directory's shortcode, with a short confetti burst on top.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { useEffect, useRef, useState } from '@wordpress/element';
 import { __ } from '@wordpress/i18n';

@@ -7,7 +7,7 @@
  * The table, cell and row-action rules stay in kit.css: Pro's invoices
  * list prints the same `wpuf-table` markup without this component.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { __ } from '@wordpress/i18n';
 import { Button, Pill } from './primitives';

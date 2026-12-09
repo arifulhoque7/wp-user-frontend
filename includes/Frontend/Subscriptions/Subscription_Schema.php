@@ -3,7 +3,7 @@
  * Boot data of the React plans app
  *
  * @package WP_User_Frontend
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 
 namespace WeDevs\Wpuf\Frontend\Subscriptions;
@@ -27,7 +27,7 @@ use WeDevs\Wpuf\User_Subscription;
  * Buying stays the classic link (registration or the payment page) and
  * cancelling the classic POST, so every handler and hook runs as before.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 class Subscription_Schema {
 
@@ -39,7 +39,7 @@ class Subscription_Schema {
     private $account;
 
     /**
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param object|null $account Frontend_Account
      */
@@ -50,7 +50,7 @@ class Subscription_Schema {
     /**
      * Boot data of the pack list.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array|string $atts Shortcode attributes (include, exclude, order, orderby)
      *
@@ -139,7 +139,7 @@ class Subscription_Schema {
         /**
          * Filters the boot data of the React pack list.
          *
-         * @since WPUF_SINCE
+         * @since 5.0.0
          *
          * @param array $data  Boot data
          * @param array $packs Packs
@@ -151,7 +151,7 @@ class Subscription_Schema {
     /**
      * Boot data of the user's subscription card.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param bool $with_slot Capture other `wpuf_account_content_subscription` callbacks
      *
@@ -173,7 +173,7 @@ class Subscription_Schema {
         /**
          * Filters the boot data of the React subscription card.
          *
-         * @since WPUF_SINCE
+         * @since 5.0.0
          *
          * @param array $data Boot data
          */
@@ -185,7 +185,7 @@ class Subscription_Schema {
      * stripped, entities decoded (`&amp;` from get_the_title() or the editor
      * would show as written).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string $value Title
      *

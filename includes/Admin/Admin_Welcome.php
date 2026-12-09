@@ -50,7 +50,7 @@ class Admin_Welcome {
      * Render the welcome page: the admin app route #/welcome opens instead
      * (Admin\Screens\Welcome).
      *
-     * @since WPUF_SINCE Renders nothing; was views/welcome-page.php
+     * @since 5.0.0 Renders nothing; was views/welcome-page.php
      *
      * @return void
      */

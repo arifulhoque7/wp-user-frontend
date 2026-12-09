@@ -3,7 +3,7 @@
  * picker that adds the link (wpuf_add_logout_to_menu()). A block theme gets
  * the Site Editor steps instead, as on the classic page.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { useState } from '@wordpress/element';
 import { __ } from '@wordpress/i18n';

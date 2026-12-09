@@ -10,7 +10,7 @@
  * caption" setting on, each row carries title / caption / description
  * (`wpuf_files_data[<id>][...]`). Value: a list of attachment ids.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { useEffect, useLayoutEffect, useRef, useState } from '@wordpress/element';
 import { __, sprintf } from '@wordpress/i18n';

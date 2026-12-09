@@ -3,7 +3,7 @@
  * (shortcode, block or Elementor widget; `wpuf/v1/admin/forms/pages`),
  * through the shared UsedOn cell, with a note when the form is a draft.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { useSelect } from '@wordpress/data';
 import { __ } from '@wordpress/i18n';

@@ -456,7 +456,7 @@ class Assets {
     /**
      * Develop's copy of an asset under assets/legacy when there is one, else the plugin's own file.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string $src Asset URL
      *
@@ -480,7 +480,7 @@ class Assets {
      * classic modal shows 246x249 SVGs in develop's plain style (labels and inputs of
      * the template's first fields), under each plugin's assets/legacy/images/templates.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string $src Template image URL
      *

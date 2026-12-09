@@ -3,7 +3,7 @@
  * REST: log in, log out and lost password of the Login widget
  *
  * @package WP_User_Frontend
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 
 namespace WeDevs\Wpuf\Platform\REST\Controllers;
@@ -24,14 +24,14 @@ use WP_REST_Server;
  * address. Logout is for logged-in users; the `wp_rest` cookie nonce
  * protects it.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 class AuthController extends RestController {
 
     /**
      * Nonce action of the widget forms.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      */
     const NONCE_ACTION = 'wpuf_lost_pass';
 
@@ -57,7 +57,7 @@ class AuthController extends RestController {
     private $limiter;
 
     /**
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param Login_Widget $widget  The widget
      * @param Rate_Limit   $limiter Rate limiter
@@ -108,7 +108,7 @@ class AuthController extends RestController {
     /**
      * Visitors only, with the widget nonce.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param WP_REST_Request $request Request
      *
@@ -129,7 +129,7 @@ class AuthController extends RestController {
     /**
      * Logged-in users only.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return true|WP_Error
      */
@@ -140,7 +140,7 @@ class AuthController extends RestController {
     /**
      * POST /auth/login
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param WP_REST_Request $request Request
      *
@@ -165,7 +165,7 @@ class AuthController extends RestController {
     /**
      * POST /auth/lost-password
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param WP_REST_Request $request Request
      *
@@ -184,7 +184,7 @@ class AuthController extends RestController {
     /**
      * POST /auth/logout
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return \WP_REST_Response
      */
@@ -195,7 +195,7 @@ class AuthController extends RestController {
     /**
      * The answer once the rate limit is reached.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return WP_Error
      */

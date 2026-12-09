@@ -10,7 +10,7 @@ use WeDevs\Wpuf\Legacy\Admin\Admin_Form_Handler;
  * with its template modal and list actions (ADR 0010). The form builder
  * (action=edit / add-new) is develop's Vue builder too.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 class Post_Forms {
 
@@ -29,7 +29,7 @@ class Post_Forms {
     /**
      * App routes the classic screen replaces: the list only (the builder stays new for now).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array $route App route
      *
@@ -42,7 +42,7 @@ class Post_Forms {
     /**
      * Develop's load step (Menu::post_form_menu_action()).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return void
      */
@@ -71,7 +71,7 @@ class Post_Forms {
      * builder on edit). v5's own builder setup on that hook is taken off for
      * this request; develop's builder handles are registered first.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return void
      */
@@ -85,7 +85,7 @@ class Post_Forms {
         /**
          * A classic builder request: add-ons swap their builder parts for the classic ones (Pro does).
          *
-         * @since WPUF_SINCE
+         * @since 5.0.0
          *
          * @param string $post_type Form post type
          */
@@ -102,7 +102,7 @@ class Post_Forms {
      * What develop's builder page had besides the builder's own files: the
      * shared admin data, no v5-only helpers.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return void
      */
@@ -118,7 +118,7 @@ class Post_Forms {
     /**
      * Develop's list assets and data (Menu::wpuf_post_forms_page()).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return void
      */
@@ -161,7 +161,7 @@ class Post_Forms {
     /**
      * Develop's list view and the template modal.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return void
      */

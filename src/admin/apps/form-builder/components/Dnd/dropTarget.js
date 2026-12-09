@@ -5,7 +5,7 @@
  * Target: `{ container, index, blocked }` or null. `blocked` marks a palette
  * field over a list that refuses it (develop showed its refusal on drop).
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { createContext, useContext, useSyncExternalStore } from '@wordpress/element';
 

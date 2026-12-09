@@ -13,7 +13,7 @@
  * - Simple marks for inline tags the starter kit lacks (sub, sup, small,
  *   mark, abbr, cite, q, kbd, ins, font, ...) and every `span`.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { Extension, Mark, Node, mergeAttributes } from '@tiptap/core';
 

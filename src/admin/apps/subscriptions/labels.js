@@ -2,7 +2,7 @@
  * Labels the subscriptions screens share: a pack's status (text + kit Badge
  * tone) and a billing period with its count, translated and pluralised.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { __, _n } from '@wordpress/i18n';
 

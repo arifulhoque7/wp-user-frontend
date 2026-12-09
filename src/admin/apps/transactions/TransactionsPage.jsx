@@ -3,7 +3,7 @@
  * filters (search, gateway, date range), the selection bar, the table and
  * the footer pagination. Tab, filters, sort and page are in the route query.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { useDispatch, useSelect } from '@wordpress/data';
 import { useCallback, useEffect, useMemo, useRef, useState } from '@wordpress/element';

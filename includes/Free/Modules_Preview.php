@@ -3,7 +3,7 @@
  * Modules Preview (free plugin only)
  *
  * @package WP_User_Frontend
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 
 namespace WeDevs\Wpuf\Free;
@@ -12,7 +12,7 @@ namespace WeDevs\Wpuf\Free;
  * The Modules page of the free plugin (the React route `#/modules`, Admin\Screens\ModulesPreview):
  * its load step, the Pro modules it previews (pro_modules_info()) and the old switch handler.
  *
- * @since WPUF_SINCE Moved out of Free_Loader (same Pro_Prompt base), which keeps the hooks and delegates.
+ * @since 5.0.0 Moved out of Free_Loader (same Pro_Prompt base), which keeps the hooks and delegates.
  */
 class Modules_Preview extends Pro_Prompt {
 
@@ -24,7 +24,7 @@ class Modules_Preview extends Pro_Prompt {
     protected $loader;
 
     /**
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param Free_Loader $loader The loader.
      */

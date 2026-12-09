@@ -10,7 +10,7 @@ use WeDevs\Wpuf\Legacy\Lib\Settings_API;
  * Opens when the user switched Settings to classic or the site forces the
  * classic screens (Admin\Ui_Switch, ADR 0010). Removed with the classic screens.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 class Settings {
 
@@ -26,7 +26,7 @@ class Settings {
     /**
      * The settings API with develop's sections and fields, set up once.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return Settings_API
      */
@@ -51,7 +51,7 @@ class Settings {
      * out or reduced to develop's shape until Pro's classic copy registers its
      * own (ADR 0010, plan phase 6).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array $fields section => fields
      *
@@ -109,7 +109,7 @@ class Settings {
      * to options.php (the new screen saves through REST and never does).
      * Hooked on admin_init by Admin\Ui_Switch.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return void
      */
@@ -139,7 +139,7 @@ class Settings {
      * added to the same option (e.g. Admin interface on the new screen) are
      * kept instead of being dropped.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string $section Option name
      *
@@ -173,7 +173,7 @@ class Settings {
      * Load step (load-{page} hook): develop's scripts and styles, the settings
      * fields for the page.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return void
      */
@@ -187,7 +187,7 @@ class Settings {
      * Develop's settings page assets; the new screen's shared admin script and
      * style are taken off this page so the two do not both run.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return void
      */
@@ -201,7 +201,7 @@ class Settings {
     /**
      * Develop's page markup, with the notice that leads back to the new screen.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return void
      */

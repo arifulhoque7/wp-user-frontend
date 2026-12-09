@@ -5,7 +5,7 @@
  * Submit Post button; empty parts are one line with the way forward. The classic quick links paragraph
  * is not shown in the new UI (the section rail lists the same links).
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { useDispatch, useSelect } from '@wordpress/data';
 import { useEffect, useState } from '@wordpress/element';

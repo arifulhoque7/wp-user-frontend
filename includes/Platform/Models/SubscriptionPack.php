@@ -3,7 +3,7 @@
  * Subscription pack model
  *
  * @package WP_User_Frontend
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 
 namespace WeDevs\Wpuf\Platform\Models;
@@ -12,14 +12,14 @@ namespace WeDevs\Wpuf\Platform\Models;
  * A subscription pack (`wpuf_subscription`) with its meta in the shape
  * `Admin\Subscription::get_subscription_meta()` returns.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 class SubscriptionPack extends Model {
 
     /**
      * A model from SubscriptionStore::read() data.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array $read `post`, `meta`
      *
@@ -42,7 +42,7 @@ class SubscriptionPack extends Model {
     /**
      * Title.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return string
      */
@@ -53,7 +53,7 @@ class SubscriptionPack extends Model {
     /**
      * Post status.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return string
      */
@@ -64,7 +64,7 @@ class SubscriptionPack extends Model {
     /**
      * One meta value (keys as get_subscription_meta() returns them).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string $key     Meta key, e.g. 'billing_amount'
      * @param mixed  $default Value when missing
@@ -80,7 +80,7 @@ class SubscriptionPack extends Model {
     /**
      * Price (`billing_amount`).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return float
      */

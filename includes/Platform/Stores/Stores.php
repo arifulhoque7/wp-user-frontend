@@ -3,7 +3,7 @@
  * Store access for legacy entry points
  *
  * @package WP_User_Frontend
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 
 namespace WeDevs\Wpuf\Platform\Stores;
@@ -14,14 +14,14 @@ use WeDevs\Wpuf\Platform\Providers\StoreServiceProvider;
  * The stores from the platform container, also before the platform boots
  * (plugin activation runs the installer without `plugins_loaded`).
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 class Stores {
 
     /**
      * Form store
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return FormStore
      */
@@ -32,7 +32,7 @@ class Stores {
     /**
      * Field store
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return FieldStore
      */
@@ -43,7 +43,7 @@ class Stores {
     /**
      * Subscription pack store
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return SubscriptionStore
      */
@@ -54,7 +54,7 @@ class Stores {
     /**
      * The transaction store.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return TransactionStore
      */
@@ -65,7 +65,7 @@ class Stores {
     /**
      * The subscriber store (the `wpuf_subscribers` table).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return SubscriberStore
      */
@@ -76,7 +76,7 @@ class Stores {
     /**
      * The user pack store (user meta).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return UserPackStore
      */
@@ -87,7 +87,7 @@ class Stores {
     /**
      * The submission store (the plugin's meta on submitted posts).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return SubmissionStore
      */
@@ -98,7 +98,7 @@ class Stores {
     /**
      * The user store (profile and photo meta).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return UserStore
      */
@@ -109,7 +109,7 @@ class Stores {
     /**
      * User directory store
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return UserDirectoryStore
      */
@@ -120,7 +120,7 @@ class Stores {
     /**
      * Settings store
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return SettingsStore
      */
@@ -131,7 +131,7 @@ class Stores {
     /**
      * Post store (pages holding the plugin's shortcodes, other post types).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return PostStore
      */

@@ -20,7 +20,7 @@
  * pill per picked option (× removes it), a pick toggles the option and the
  * list stays open, picked options carry the check.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { createContext, useContext, useEffect, useMemo, useRef, useState } from '@wordpress/element';
 import { __, sprintf } from '@wordpress/i18n';

@@ -4,7 +4,7 @@
  * design, placed inside the app root). The runtime depends on `wpuf-dialog`;
  * the browser's confirm / alert only stand in if it is missing.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { __ } from '@wordpress/i18n';
 

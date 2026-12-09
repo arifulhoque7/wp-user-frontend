@@ -7,7 +7,7 @@
  * stay local to their section; whether a section holds unsaved input
  * (`dirty`) is shared, so leaving the section asks first.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { createReduxStore, register } from '@wordpress/data';
 import { __ } from '@wordpress/i18n';

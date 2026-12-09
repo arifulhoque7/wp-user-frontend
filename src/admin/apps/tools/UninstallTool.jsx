@@ -2,7 +2,7 @@
  * Uninstall Settings: what uninstall.php removes when the plugin is deleted.
  * Same switches as the classic Tools page (option `wpuf_uninstall`).
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { useState } from '@wordpress/element';
 import { __ } from '@wordpress/i18n';

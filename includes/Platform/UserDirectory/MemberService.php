@@ -3,7 +3,7 @@
  * Directory members (frontend)
  *
  * @package WP_User_Frontend
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 
 namespace WeDevs\Wpuf\Platform\UserDirectory;
@@ -23,21 +23,21 @@ use WP_User;
  * Pro adds its layouts' fields through the `wpuf_ud_member_row` and
  * `wpuf_ud_member_profile` filters.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 class MemberService {
 
     /**
      * Posts and comments per profile tab page (develop).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      */
     const TAB_PER_PAGE = 10;
 
     /**
      * Order values a visitor may pick => WP_User_Query `orderby`.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      */
     const ORDERBY = [
         'id'           => 'ID',
@@ -98,7 +98,7 @@ class MemberService {
     /**
      * Constructor
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param DirectoryService   $directories Directory schema and defaults
      * @param UserDirectoryStore $store       Directories
@@ -116,7 +116,7 @@ class MemberService {
      * Settings of a published directory (defaults filled), null otherwise or
      * while no User Directory module is on (as develop, whose routes then do not exist).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int $id Directory id
      *
@@ -144,7 +144,7 @@ class MemberService {
      * The settings for the visitor's Grid / List choice (Pro's view switch,
      * the `view` query key): "list" shows a grid directory as the table.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array $settings Directory settings
      * @param array $query    Visitor's query
@@ -162,7 +162,7 @@ class MemberService {
     /**
      * The first published directory (free's `[wpuf_user_listing]` with no id).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return int
      */
@@ -182,7 +182,7 @@ class MemberService {
      * How a visitor may browse the directory: search, the order choices,
      * the stored order, paging.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array $settings Settings
      *
@@ -228,7 +228,7 @@ class MemberService {
      * and last name, and the About meta fields marked "search by". Free: none
      * (the search covers name and username). Never the email.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array $settings Settings
      *
@@ -292,7 +292,7 @@ class MemberService {
     /**
      * One page of members.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int   $id       Directory id
      * @param array $settings Settings
@@ -347,7 +347,7 @@ class MemberService {
          * facets, pre-filters and tag filter). Also documented in
          * modules/user-directory/Shortcode.php, which passes no visitor query.
          *
-         * @since WPUF_SINCE `$query` added.
+         * @since 5.0.0 `$query` added.
          *
          * @param array $args     WP_User_Query args
          * @param array $settings Directory settings
@@ -393,7 +393,7 @@ class MemberService {
          * Filters a page of members (Pro: which facet options still match,
          * the active member tag).
          *
-         * @since WPUF_SINCE
+         * @since 5.0.0
          *
          * @param array $page     { items, total, pages, page }
          * @param array $settings Directory settings
@@ -421,7 +421,7 @@ class MemberService {
      * Pro adds `az_letter`, `wpuf_tag` and `facets`, the classic directory's
      * URL parameters, so shared links work on both UIs.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return array Param name => REST arg schema
      */
@@ -429,7 +429,7 @@ class MemberService {
         /**
          * Filters the extra list query parameters of the members route.
          *
-         * @since WPUF_SINCE
+         * @since 5.0.0
          *
          * @param array $params Param name => REST arg schema
          */
@@ -439,7 +439,7 @@ class MemberService {
     /**
      * A member the directory lists, by id, login (username base) or id.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array  $settings Settings
      * @param string $key      Login or id from the URL
@@ -472,7 +472,7 @@ class MemberService {
     /**
      * Whether the directory lists this user (its roles, its exclusions).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array   $settings Settings
      * @param WP_User $user     User
@@ -497,7 +497,7 @@ class MemberService {
     /**
      * A member's card in the list.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param WP_User $user     Member
      * @param array   $settings Settings
@@ -551,7 +551,7 @@ class MemberService {
         /**
          * Filters a member's card data in a directory (Pro: its layouts' fields).
          *
-         * @since WPUF_SINCE
+         * @since 5.0.0
          *
          * @param array   $row      Card data
          * @param WP_User $user     Member
@@ -567,7 +567,7 @@ class MemberService {
      * `show_avatar_in_table`; then the About meta fields marked "show in
      * listing".
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array $settings Settings
      *
@@ -628,7 +628,7 @@ class MemberService {
     /**
      * The table layout's column keys and labels (aliases included).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return array Key => label
      */
@@ -721,7 +721,7 @@ class MemberService {
      * Whether an on/off directory setting is on (unset: on, as the classic
      * directory reads Show Email / Show Phone).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array  $settings Settings
      * @param string $key      Setting
@@ -737,7 +737,7 @@ class MemberService {
      * profile links, a Username column or names shown as the login), so a
      * search on the login reveals nothing new.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array $settings Settings
      *
@@ -755,7 +755,7 @@ class MemberService {
     /**
      * User fields no directory may publish, whatever an admin picks as a meta key.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string $key Meta key or user field
      *
@@ -791,7 +791,7 @@ class MemberService {
     /**
      * A member's profile header and tabs.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param WP_User $user     Member
      * @param array   $settings Settings
@@ -829,7 +829,7 @@ class MemberService {
         /**
          * Filters a member's profile data (Pro: its layouts, About tab, uploads).
          *
-         * @since WPUF_SINCE
+         * @since 5.0.0
          *
          * @param array   $profile  Profile data
          * @param WP_User $user     Member
@@ -899,7 +899,7 @@ class MemberService {
     /**
      * The profile tabs in their saved order, with their labels.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array $settings Settings
      *
@@ -927,7 +927,7 @@ class MemberService {
     /**
      * A page of one profile tab: posts, comments or files.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param WP_User $user     Member
      * @param array   $settings Settings
@@ -1193,7 +1193,7 @@ class MemberService {
      * the profile photo, else a Gravatar known to exist, else '' (the screen
      * shows initials). Unchecked Gravatars are queued for the background check.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param \WP_User[] $users Users
      * @param int        $size  Pixels
@@ -1253,7 +1253,7 @@ class MemberService {
     /**
      * Check the queued members' Gravatars (cron `wpuf_ud_check_gravatars`).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int[] $ids User ids
      *
@@ -1268,7 +1268,7 @@ class MemberService {
     /**
      * Develop's background Gravatar check (cron `wpuf_ud_check_gravatar`).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int $user_id User id
      * @param int $size    Pixels

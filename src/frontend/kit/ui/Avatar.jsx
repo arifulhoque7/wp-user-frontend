@@ -1,7 +1,7 @@
 /**
  * Avatar: the photo, or the initials on the primary colour.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import cn from './cn';
 

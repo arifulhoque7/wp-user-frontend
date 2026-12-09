@@ -1,7 +1,7 @@
 /**
  * `wpuf/v1/admin/user-directories` calls.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { request, restPath } from '@wpuf/api';
 

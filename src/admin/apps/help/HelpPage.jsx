@@ -2,7 +2,7 @@
  * Help page: title row, newsletter card, topics (nav + content card), help
  * cards. The open topic is in the route query (`#/help?topic=<id>`).
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { useState } from '@wordpress/element';
 import { __ } from '@wordpress/i18n';

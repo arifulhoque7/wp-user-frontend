@@ -3,7 +3,7 @@
  * Forms REST controller (admin)
  *
  * @package WP_User_Frontend
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 
 namespace WeDevs\Wpuf\Platform\REST\Controllers;
@@ -35,7 +35,7 @@ use WP_REST_Server;
  * Every route needs the manage-forms capability; the `{id}` routes need an id
  * that is a builder form (the templates routes: a saved template).
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 class FormsController extends RestController {
 
@@ -56,7 +56,7 @@ class FormsController extends RestController {
     /**
      * Template key prefix of a saved template in the picker (`saved_<id>`).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      */
     const SAVED_TEMPLATE_PREFIX = 'saved_';
 
@@ -77,7 +77,7 @@ class FormsController extends RestController {
     /**
      * Constructor
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param FormStore $forms Form store
      * @param FormSave  $saver Builder save
@@ -90,7 +90,7 @@ class FormsController extends RestController {
     /**
      * Register the routes.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return void
      */
@@ -368,7 +368,7 @@ class FormsController extends RestController {
      * GET /admin/forms/{id}/quick-edit: the form's name, status and list values,
      * with the options to pick from.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param WP_REST_Request $request Request
      *
@@ -404,7 +404,7 @@ class FormsController extends RestController {
      * POST /admin/forms/{id}/quick-edit: save the name, Saved / Draft and the
      * list values; each value must be one of the builder's options.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param WP_REST_Request $request Request
      *
@@ -467,7 +467,7 @@ class FormsController extends RestController {
      * GET /admin/forms/pages: the posts and pages that show each form
      * (published, or editable by the user), with view and edit links.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param WP_REST_Request $request Request
      *
@@ -515,7 +515,7 @@ class FormsController extends RestController {
      * The builder's data for a form: `wpuf_form_builder`, `wpuf_single_objects`
      * and `wpuf_mixins`, built as on the builder screen (Builder\BuilderBoot).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param WP_REST_Request $request Request
      *
@@ -540,7 +540,7 @@ class FormsController extends RestController {
      * Create a sample form of a type, as the builder page's `action=add-new`
      * did (registration forms need Pro).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param WP_REST_Request $request Request
      *
@@ -633,7 +633,7 @@ class FormsController extends RestController {
         /**
          * Create a form of this type from a template picker card.
          *
-         * @since WPUF_SINCE
+         * @since 5.0.0
          *
          * @param int|false|\WP_Error|null $form_id  Form id; null when nothing created it yet
          * @param string                   $template Template key
@@ -690,7 +690,7 @@ class FormsController extends RestController {
     /**
      * Read permission: manage forms, and edit this form.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param WP_REST_Request $request Request
      *
@@ -703,7 +703,7 @@ class FormsController extends RestController {
     /**
      * Save permission: manage forms, and edit this form.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param WP_REST_Request $request Request
      *
@@ -716,7 +716,7 @@ class FormsController extends RestController {
     /**
      * Delete permission (also trash and restore): manage forms, and delete this form.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param WP_REST_Request $request Request
      *
@@ -729,7 +729,7 @@ class FormsController extends RestController {
     /**
      * A builder form for the builder.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param WP_REST_Request $request Request
      *
@@ -762,7 +762,7 @@ class FormsController extends RestController {
     /**
      * Save a form from the builder payload.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param WP_REST_Request $request Request
      *
@@ -814,7 +814,7 @@ class FormsController extends RestController {
     /**
      * Delete a form permanently with its fields (the list's Delete Permanently).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param WP_REST_Request $request Request
      *
@@ -841,7 +841,7 @@ class FormsController extends RestController {
     /**
      * Duplicate a form as a draft (the list's Duplicate).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param WP_REST_Request $request Request
      *
@@ -868,7 +868,7 @@ class FormsController extends RestController {
     /**
      * Save a form as a template (the list's Save as Template).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param WP_REST_Request $request Request
      *
@@ -895,7 +895,7 @@ class FormsController extends RestController {
     /**
      * The saved templates of a form type.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param WP_REST_Request $request Request
      *
@@ -913,7 +913,7 @@ class FormsController extends RestController {
     /**
      * Delete a saved template.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param WP_REST_Request $request Request
      *
@@ -930,7 +930,7 @@ class FormsController extends RestController {
     /**
      * Publish a draft form (the list's Publish).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param WP_REST_Request $request Request
      *
@@ -956,7 +956,7 @@ class FormsController extends RestController {
     /**
      * Move a form to the trash (the list's Trash).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param WP_REST_Request $request Request
      *
@@ -975,7 +975,7 @@ class FormsController extends RestController {
     /**
      * Restore a form from the trash (the list's Restore).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param WP_REST_Request $request Request
      *

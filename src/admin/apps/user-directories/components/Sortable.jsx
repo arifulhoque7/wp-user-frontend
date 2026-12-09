@@ -4,7 +4,7 @@
  * handle (Space to lift, arrows to move, Space to drop, Escape to cancel),
  * rows slide out of the way while dragging.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { DndContext, KeyboardSensor, PointerSensor, closestCenter, useSensor, useSensors } from '@dnd-kit/core';
 import { SortableContext, sortableKeyboardCoordinates, useSortable, verticalListSortingStrategy } from '@dnd-kit/sortable';

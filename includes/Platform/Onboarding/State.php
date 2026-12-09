@@ -3,7 +3,7 @@
  * The onboarding wizard's own state: picked features, progress, completion, plugin errors, the activation redirect
  *
  * @package WP_User_Frontend
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 
 namespace WeDevs\Wpuf\Platform\Onboarding;
@@ -13,49 +13,49 @@ use WeDevs\Wpuf\Platform\Stores\Stores;
 /**
  * Every option and transient the wizard keeps for itself, behind named methods.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 class State {
 
     /**
      * Option: the steps done and the last step seen.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      */
     const PROGRESS_OPTION = 'wpuf_onboarding_progress';
 
     /**
      * Option: the features the admin picked (null until answered).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      */
     const FEATURES_OPTION = 'wpuf_onboarding_features';
 
     /**
      * Option: plugin install errors of the last run.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      */
     const PLUGIN_ERRORS_OPTION = 'wpuf_onboarding_plugin_errors';
 
     /**
      * Option: the wizard was completed.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      */
     const COMPLETED_OPTION = 'wpuf_onboarding_completed';
 
     /**
      * Option the legacy setup wizard reads to know setup is done.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      */
     const LEGACY_WIZARD_OPTION = 'wpuf_setup_wizard';
 
     /**
      * Transients set on activation for the one-time redirect (new and legacy wizard).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      */
     const REDIRECT_TRANSIENT        = 'wpuf_onboarding_redirect';
     const LEGACY_REDIRECT_TRANSIENT = 'wpuf_activation_redirect';
@@ -63,7 +63,7 @@ class State {
     /**
      * The picked features, or null when the admin never answered.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return array|null
      */
@@ -76,7 +76,7 @@ class State {
     /**
      * Save the picked features.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array $picked Feature ids
      *
@@ -89,7 +89,7 @@ class State {
     /**
      * Whether the wizard was completed.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return bool
      */
@@ -100,7 +100,7 @@ class State {
     /**
      * Record completion (the legacy wizard's flag too).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return void
      */
@@ -112,7 +112,7 @@ class State {
     /**
      * Steps done and the last step seen.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return array { @type string[] $completed @type string $last_step }
      */
@@ -131,7 +131,7 @@ class State {
     /**
      * Save the progress.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array $progress As progress() returns it
      *
@@ -144,7 +144,7 @@ class State {
     /**
      * Forget progress and completion (Restart).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return void
      */
@@ -156,7 +156,7 @@ class State {
     /**
      * Plugin install errors of the last run, keyed by plugin slug.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return array
      */
@@ -169,7 +169,7 @@ class State {
     /**
      * Save or clear the plugin install errors.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array $errors Empty clears them
      *
@@ -186,7 +186,7 @@ class State {
     /**
      * Whether the activation redirect is pending.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return bool
      */
@@ -197,7 +197,7 @@ class State {
     /**
      * Use up the one-time activation redirect (the legacy wizard's too, so the two never fight).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return void
      */

@@ -5,7 +5,7 @@
  * errors, touched and step live in the `wpuf/frontend-form` store (one
  * slice per instance, `formKey`); the returned shape is unchanged.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { useDispatch, useSelect } from '@wordpress/data';
 import { useCallback, useLayoutEffect, useMemo, useState } from '@wordpress/element';

@@ -5,7 +5,7 @@
  * picker: `wpuf/v1/admin/setup/pages` (Platform\Setup\Prerequisites, map:
  * { pages: { id: [ tags ] }, builder: [ ids ] }).
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { useEffect, useState } from '@wordpress/element';
 import { request, restPath } from '../api/request';

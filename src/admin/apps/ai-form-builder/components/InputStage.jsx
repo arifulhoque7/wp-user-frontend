@@ -3,7 +3,7 @@
  * integration, prompt templates, Back and Generate (develop's
  * FormInputStage.vue).
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { __ } from '@wordpress/i18n';
 import { useEffect, useMemo, useState } from '@wordpress/element';

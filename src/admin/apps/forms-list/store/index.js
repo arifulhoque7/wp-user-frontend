@@ -7,7 +7,7 @@
  * `pages` (shared by both lists): form id => the posts and pages that show it
  * (`wpuf/v1/admin/forms/pages`), loaded after each list page.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { createReduxStore, register } from '@wordpress/data';
 import { request, restPath } from '@wpuf/api';

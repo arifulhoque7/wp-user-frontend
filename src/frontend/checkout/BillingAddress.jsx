@@ -4,7 +4,7 @@
  * (TextField, SelectField in a Card), posted under the classic input names
  * (`wpuf_biiling_*`); the states load for the picked country.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { useEffect, useRef, useState } from '@wordpress/element';
 import { __ } from '@wordpress/i18n';

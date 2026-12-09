@@ -3,7 +3,7 @@
  * App renderer contract
  *
  * @package WP_User_Frontend
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 
 namespace WeDevs\Wpuf\Platform\Contracts;
@@ -14,14 +14,14 @@ namespace WeDevs\Wpuf\Platform\Contracts;
  * resolve it from the container by this interface
  * (`wpuf()->platform()->get( App_Renderer::class )`).
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 interface App_Renderer {
 
     /**
      * Whether the part renders as a React mount on this request.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string $part Part (forms, registration, profile, account, login)
      *
@@ -32,7 +32,7 @@ interface App_Renderer {
     /**
      * Run a mount build: hooks that print during it know a mount is built.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string   $part  Part
      * @param callable $build Produces the markup
@@ -44,7 +44,7 @@ interface App_Renderer {
     /**
      * Whether a mount build is running.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return bool
      */
@@ -53,7 +53,7 @@ interface App_Renderer {
     /**
      * The mount markup of a form schema, its assets enqueued.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array  $schema The form schema (Form_Schema_Provider::build())
      * @param string $part   Part
@@ -65,7 +65,7 @@ interface App_Renderer {
     /**
      * A notice in place of a part that cannot show, in the frontend notice look.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string $message Message (HTML allowed in post content)
      *
@@ -76,7 +76,7 @@ interface App_Renderer {
     /**
      * Enqueue a frontend app's script and style.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string $app App (forms, account, login)
      *

@@ -1,7 +1,7 @@
 /**
  * FormsListApp — root component for the Forms List page.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { __ } from '@wordpress/i18n';
 import { WpufProviders, PageFooter, PageHeader, PageShell } from '@wpuf/components';

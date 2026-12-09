@@ -1,7 +1,7 @@
 /**
  * Develop's AI form builder icons (inline SVG, same paths).
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 
 /**

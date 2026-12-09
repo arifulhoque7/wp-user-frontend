@@ -333,7 +333,7 @@ class Simple_Login {
      * template part or a builder we can not read, so the page is trusted unless
      * it is an Oxygen page whose layout has no [wpuf-login].
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return bool
      */
@@ -430,7 +430,7 @@ class Simple_Login {
                  * eliminating the flash-of-unstyled-content caused by JS-based
                  * class application.
                  *
-                 * @since WPUF_SINCE
+                 * @since 5.0.0
                  *
                  * @param string $layout_class CSS class for the wrapper. Default empty.
                  */
@@ -509,7 +509,7 @@ class Simple_Login {
                      * Unknown keys are exposed to overridden templates via
                      * `extract()` and are otherwise ignored.
                      *
-                     * @since WPUF_SINCE
+                     * @since 5.0.0
                      *
                      * @param array $args Template args (passed to `wpuf_load_template`).
                      */
@@ -544,7 +544,7 @@ class Simple_Login {
          * that want to surface their own error message should append to
          * `$this->cf_messages` (via this class) or hook `wpuf_login_errors`.
          *
-         * @since WPUF_SINCE
+         * @since 5.0.0
          *
          * @param bool        $is_valid Whether verification passed. Default true.
          * @param Simple_Login $context  This Simple_Login instance, for access to `cf_messages`.
@@ -565,7 +565,7 @@ class Simple_Login {
      * extension surface — extensions should hook the filter, not call this
      * directly.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param bool         $is_valid Pre-filter value (ignored; this is the default).
      * @param Simple_Login $context  Owning Simple_Login instance for error-message storage.
@@ -792,7 +792,7 @@ class Simple_Login {
      * belongs to, so core words a wrong password for that username. Keep the
      * texts an e-mail login has always shown (core's own e-mail wording).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param \WP_Error $error Error from wp_signon().
      * @param string    $email Submitted e-mail address.
@@ -1429,7 +1429,7 @@ class Simple_Login {
      * check Turnstile at all, so while the WPUF login form asks for one of them
      * such posts keep being sent to the WPUF login page.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return bool
      */
@@ -1514,7 +1514,7 @@ class Simple_Login {
      * is called where the post form prints its login message, which can render outside the
      * content (post form block in a template, Elementor widget, sidebar).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string $html Output that may hold a login-required message.
      *
@@ -1543,7 +1543,7 @@ class Simple_Login {
      * to the WPUF login page, so errors, reCAPTCHA, Turnstile and two-factor steps work the same
      * as there. Without JavaScript, or without dialog support, the links still go to the login page.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return void
      */

@@ -7,7 +7,7 @@
  * Pro's frontend bundles (comments, user activity) map lucide-react here too,
  * so every icon they import must be listed.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import {
     Dribbble,

@@ -20,14 +20,14 @@ use WeDevs\Wpuf\Admin\Onboarding;
  * - `display` stays an allowed inline style for `wp_kses`.
  *
  * @since 2.9.2
- * @since WPUF_SINCE Retired: forwards to the onboarding wizard.
+ * @since 5.0.0 Retired: forwards to the onboarding wizard.
  */
 class Setup_Wizard {
 
     /**
      * Page slug of the old wizard.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      */
     const PAGE_SLUG = 'wpuf-setup';
 
@@ -55,7 +55,7 @@ class Setup_Wizard {
     /**
      * The page has no menu entry.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return void
      */
@@ -67,7 +67,7 @@ class Setup_Wizard {
      * The old wizard's address opens the onboarding wizard.
      *
      * @since 2.9.2
-     * @since WPUF_SINCE Redirects instead of rendering the old wizard.
+     * @since 5.0.0 Redirects instead of rendering the old wizard.
      *
      * @return void
      */
@@ -88,7 +88,7 @@ class Setup_Wizard {
      * cleared so nothing acts on it later.
      *
      * @since 2.9.2
-     * @since WPUF_SINCE No redirect: Admin\Onboarding sends first installs to onboarding.
+     * @since 5.0.0 No redirect: Admin\Onboarding sends first installs to onboarding.
      *
      * @return void
      */

@@ -4,7 +4,7 @@
  * place of the form, or redirect), drafts, the login-required answer, the
  * exit warning while a form has unsaved changes.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { useEffect, useMemo, useRef, useState } from '@wordpress/element';
 import useDokanShopUrl from './useDokanShopUrl';

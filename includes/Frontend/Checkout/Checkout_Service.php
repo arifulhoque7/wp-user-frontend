@@ -3,7 +3,7 @@
  * The pay page's checkout
  *
  * @package WP_User_Frontend
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 
 namespace WeDevs\Wpuf\Frontend\Checkout;
@@ -26,7 +26,7 @@ use WP_Post;
  * boot data with the output of the checkout's printing hooks. Paying stays
  * with Payment::send_to_gateway() (the form posts to the page, as before).
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 class Checkout_Service {
 
@@ -40,7 +40,7 @@ class Checkout_Service {
     /**
      * Billing address fields: key => [ setting, posted name, classic input name ].
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      */
     const ADDRESS_FIELDS = [
         'country'    => [ 'country', 'billing_country', 'wpuf_biiling_country' ],
@@ -63,7 +63,7 @@ class Checkout_Service {
      * (not one built with Elementor: page builders keep their own render) with
      * the app built, outside the admin.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param WP_Post|null $post The page
      *
@@ -79,7 +79,7 @@ class Checkout_Service {
      * The React checkout's markup (boot data built with the classic asset
      * listeners quiet).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array $resolved resolve() with status `open`
      *
@@ -100,7 +100,7 @@ class Checkout_Service {
          * page: block themes cap `alignwide` at their wide size, classic themes
          * would run it past the screen).
          *
-         * @since WPUF_SINCE
+         * @since 5.0.0
          *
          * @param bool $align_wide Whether to add `alignwide`
          */
@@ -129,7 +129,7 @@ class Checkout_Service {
     /**
      * The pay page id (Settings > Payments).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return int
      */
@@ -140,7 +140,7 @@ class Checkout_Service {
     /**
      * The pay page query.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return array action, type ('pack' | 'post'), post_id, pack_id, user_id, gateway (the one to pre-select)
      */
@@ -166,7 +166,7 @@ class Checkout_Service {
      * Whether this request is the pay page with a checkout to show (not a gate).
      * Read before the page renders (asset loading), so it has no side effects.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param WP_Post|null $post The queried page
      *
@@ -185,7 +185,7 @@ class Checkout_Service {
      * What the page shows for this request, in the classic page's order of checks.
      * A free pack is activated here (as the classic page did on view).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param WP_Post $post The page being rendered
      *
@@ -277,7 +277,7 @@ class Checkout_Service {
      * site owner: API keys, a gateway answer) and send the customer back to
      * the checkout, which shows a caution (notice()).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string $gateway Gateway id
      * @param string $reason  What went wrong (never shown to customers)
@@ -315,7 +315,7 @@ class Checkout_Service {
      * The caution after a gateway sent the customer back: a message for
      * customers; administrators also read the logged reason.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return array|null `message`, `detail` (administrators only)
      */
@@ -338,7 +338,7 @@ class Checkout_Service {
     /**
      * Give the current user a free pack once.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int $pack_id Pack
      *
@@ -363,7 +363,7 @@ class Checkout_Service {
      * page, "Enable Payments" does not hide them (it only shapes the admin menus
      * and the setup checks warn about it), so a site that sells with it off keeps selling.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return array id => gateway (`label`, `icon`, ...)
      */
@@ -374,7 +374,7 @@ class Checkout_Service {
     /**
      * Whether "Enable Payments" is on (on by default, as the settings screen).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return bool
      */
@@ -386,7 +386,7 @@ class Checkout_Service {
      * The ticked gateways that can take a payment now, whether payments are
      * on or not (the setup checks read it).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return array id => gateway (`label`, `icon`, ...)
      */
@@ -411,7 +411,7 @@ class Checkout_Service {
          * The gateways offered at checkout: ticked in Settings > Payments. A gateway
          * that cannot take a payment yet (Pro Stripe without its keys) leaves itself out.
          *
-         * @since WPUF_SINCE
+         * @since 5.0.0
          *
          * @param array $gateways id => gateway (`label`, `icon`, ...)
          */
@@ -424,7 +424,7 @@ class Checkout_Service {
      * added only through `wpuf_payment_gateways` (Pro Stripe) keeps its place,
      * it handles recurring packs itself.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array $gateways id => gateway
      *
@@ -450,7 +450,7 @@ class Checkout_Service {
      * The order: what is paid, its price and the total (`wpuf_payment_amount`,
      * then `wpuf_billing_data`).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array       $request request()
      * @param object|null $pack    The pack (pack payments)
@@ -503,7 +503,7 @@ class Checkout_Service {
     /**
      * A pack's recurring setting.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param object $pack Pack
      *
@@ -516,7 +516,7 @@ class Checkout_Service {
     /**
      * The tax row (Pro's tax, when on).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array $billing billing_data(): the amount is the tax of its
      *                       subtotal (after a coupon), as Pro's classic row
@@ -552,7 +552,7 @@ class Checkout_Service {
      * Whether a coupon can be entered: Pro, for a pack, or for a pay-per-post
      * item when Pro prices post coupons (Coupons::get_payment_object()).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array $request request()
      *
@@ -567,7 +567,7 @@ class Checkout_Service {
     /**
      * Whether the checkout asks for the billing address.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return bool
      */
@@ -580,7 +580,7 @@ class Checkout_Service {
      * hidden; a hidden country hides the state), the user's saved address
      * (the base country / state when none) and the country / state lists.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return array fields (key => name, input, mode), values (key => value), countries, states
      */
@@ -629,7 +629,7 @@ class Checkout_Service {
      * the summary rows and what the checkout's printing hooks print (fired in
      * the classic page's order with the same arguments).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array $resolved resolve() with status `open`
      *

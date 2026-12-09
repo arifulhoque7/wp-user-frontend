@@ -4,7 +4,7 @@
  * border, the AI builder's sparkles and a soft green glow on hover, so every AI
  * entry point looks like the AI form builder it opens.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { cn } from '@wedevs/plugin-ui';
 

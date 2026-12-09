@@ -2,7 +2,7 @@
 /**
  * Provides logging capabilities for debugging purposes.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 
 defined( 'ABSPATH' ) || exit;
@@ -18,7 +18,7 @@ class WPUF_File_Logger {
      * The single instance of the class.
      *
      * @var WPUF_File_Logger
-     * @since WPUF_SINCE
+     * @since 5.0.0
      */
     protected static $_instance = null;
 
@@ -123,7 +123,7 @@ class WPUF_File_Logger {
     /**
      * The logger constructor. Initialize the default file and log_directory
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return void
      */
@@ -139,7 +139,7 @@ class WPUF_File_Logger {
      * Main WPUF_File_Logger Instance.
      * Ensures only one instance of this class is loaded or can be loaded.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return WPUF_File_Logger Main instance.
      */
@@ -154,7 +154,7 @@ class WPUF_File_Logger {
      * Get a log file name.
      * Log file name, followed by the date, followed by a hash, .log.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return bool|string The log file name or false if cannot be determined.
      */
@@ -175,7 +175,7 @@ class WPUF_File_Logger {
     /**
      * Process the message and log it to the logfile.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string          $message  The message to log.
      * @param string          $level    The log level. Default INFO.
@@ -223,7 +223,7 @@ class WPUF_File_Logger {
     /**
      * Transform log variables into the defined log format.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array $variables The log variables.
      *
@@ -248,7 +248,7 @@ class WPUF_File_Logger {
     /**
      * Exports a PHP value for logging to a string.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param mixed $value The value to export.
      *
@@ -273,7 +273,7 @@ class WPUF_File_Logger {
     /**
      * Write the log message to the log file
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string $message The formatted log message.
      * @param string $level   The log level.
@@ -294,7 +294,7 @@ class WPUF_File_Logger {
     /**
      * Opens the log for writing.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return void
      */
@@ -326,7 +326,7 @@ class WPUF_File_Logger {
     /**
      * Closes the log stream resource.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return void
      */
@@ -340,7 +340,7 @@ class WPUF_File_Logger {
     /**
      * Cache log to write later.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string $message Log entry text.
      * @param string $level   Log entry level.
@@ -358,7 +358,7 @@ class WPUF_File_Logger {
      * Write cached logs. If a log is written too early in the request, pluggable functions may be unavailable.
      * These logs will be cached and written on the 'shutdown' action.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return void
      */
@@ -374,7 +374,7 @@ class WPUF_File_Logger {
     /**
      * Delete all logs older than a defined timestamp.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param integer $timestamp Timestamp to delete logs before.
      *
@@ -399,7 +399,7 @@ class WPUF_File_Logger {
     /**
      * Clear all logs older than a defined number of days. Defaults to 60 days.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return void
      */
@@ -413,7 +413,7 @@ class WPUF_File_Logger {
     /**
      * Get all log files in the log directory.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return array
      */
@@ -437,7 +437,7 @@ class WPUF_File_Logger {
     /**
      * Close the file when the object is destructed or the script is stopped or exited.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return void
      */

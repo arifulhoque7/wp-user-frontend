@@ -3,7 +3,7 @@
  * Form Settings Preview (free plugin only)
  *
  * @package WP_User_Frontend
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 
 namespace WeDevs\Wpuf\Free;
@@ -11,7 +11,7 @@ namespace WeDevs\Wpuf\Free;
 /**
  * Pro form settings previewed in the builder: locked rows on the settings tabs, the modules menu, the taxonomy restriction rows and the option data button.
  *
- * @since WPUF_SINCE Moved out of Free_Loader (same Pro_Prompt base), which keeps the hooks and delegates.
+ * @since 5.0.0 Moved out of Free_Loader (same Pro_Prompt base), which keeps the hooks and delegates.
  */
 class Form_Settings_Preview extends Pro_Prompt {
 
@@ -23,7 +23,7 @@ class Form_Settings_Preview extends Pro_Prompt {
     protected $loader;
 
     /**
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param Free_Loader $loader The loader.
      */

@@ -3,7 +3,7 @@
  * Post queries for stores
  *
  * @package WP_User_Frontend
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 
 namespace WeDevs\Wpuf\Platform\Stores;
@@ -15,7 +15,7 @@ use WP_Query;
  * the post-based stores. Never writes (no meta defaults, unlike
  * `Admin\Subscription::get_subscriptions()`).
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 trait QueriesPosts {
 

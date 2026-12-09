@@ -3,7 +3,7 @@
  * Tools service
  *
  * @package WP_User_Frontend
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 
 namespace WeDevs\Wpuf\Platform\Tools;
@@ -23,7 +23,7 @@ use WP_Error;
  * still answers. Every write goes through the stores: forms, packs,
  * transactions and the settings sections.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 class ToolsService {
 
@@ -68,7 +68,7 @@ class ToolsService {
     /**
      * Constructor.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param FormStore|null         $forms         The form store (container default)
      * @param SubscriptionStore|null $subscriptions The subscription store (container default)
@@ -105,7 +105,7 @@ class ToolsService {
     /**
      * The uninstall switches, each on or off.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return array<string,bool>
      */
@@ -123,7 +123,7 @@ class ToolsService {
     /**
      * Save the uninstall switches in the shape the classic page stores ('on' or absent).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array $input Switch => bool.
      *
@@ -146,7 +146,7 @@ class ToolsService {
     /**
      * Install the plugin's pages (Tools > Page Installation).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return void
      */
@@ -158,7 +158,7 @@ class ToolsService {
     /**
      * Delete the plugin settings (Tools > Reset Settings).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return void
      */
@@ -178,7 +178,7 @@ class ToolsService {
     /**
      * Force-delete every post of a type (Tools > Delete Forms).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string $post_type One of self::DELETABLE
      *
@@ -204,7 +204,7 @@ class ToolsService {
     /**
      * Empty the transactions table (Tools > Transactions).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return void
      */
@@ -215,7 +215,7 @@ class ToolsService {
     /**
      * The site's navigation menus.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return array[] id, name
      */
@@ -235,7 +235,7 @@ class ToolsService {
     /**
      * Add a logout link to a menu (Tools > Add Logout to Menu).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int    $menu_id Menu term id
      * @param string $label   Link label
@@ -262,7 +262,7 @@ class ToolsService {
      * The Tools onboarding box: label, URL (decoded for navigation) and the
      * re-run warning (Platform\Onboarding\Wizard::entry_point()).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return array url, label, warning
      */
@@ -277,7 +277,7 @@ class ToolsService {
     /**
      * Published forms of a type, for the export picker.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string $post_type wpuf_forms or wpuf_profile
      *
@@ -310,7 +310,7 @@ class ToolsService {
      * classic page downloads, for every published form of the type (the
      * classic page stopped at WordPress's default 10) or the picked ones.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string $post_type wpuf_forms or wpuf_profile
      * @param int[]  $ids       Picked forms (empty: all)
@@ -350,7 +350,7 @@ class ToolsService {
      * checks the classic upload makes (Admin_Tools::check_filetype_and_ext).
      * The file is read in place and never added to the Media Library.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array $file An entry of $_FILES (name, tmp_name, size, error)
      *
@@ -400,7 +400,7 @@ class ToolsService {
      * type and status allowlisted (an imported file cannot set any other), the
      * fields, settings and notifications stored as exported.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array $forms Decoded export: `[ [ 'post_data' => [...], 'meta_data' => [ 'fields', 'settings', 'notifications' ] ], ... ]`
      *
@@ -439,7 +439,7 @@ class ToolsService {
     /**
      * The shortcode reference (Tools > Shortcodes), `wpuf_tools_shortcodes_list` applied.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return array
      */

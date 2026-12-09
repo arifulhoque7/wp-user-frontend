@@ -3,7 +3,7 @@
  * Onboarding screen
  *
  * @package WP_User_Frontend
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 
 namespace WeDevs\Wpuf\Admin\Screens;
@@ -18,14 +18,14 @@ use WeDevs\Wpuf\Platform\Caps;
  * src/admin/apps/onboarding on the shared components, steps saved through
  * wpuf/v1/onboarding.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 class Onboarding extends Screen {
 
     /**
      * Menu slug
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return string
      */
@@ -36,7 +36,7 @@ class Onboarding extends Screen {
     /**
      * Who may run it: as the wizard page.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return string
      */
@@ -47,7 +47,7 @@ class Onboarding extends Screen {
     /**
      * Admin app routes: the wizard, and one step of it.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return array[]
      */
@@ -84,7 +84,7 @@ class Onboarding extends Screen {
     /**
      * `?step=` opens that step.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return string
      */
@@ -98,7 +98,7 @@ class Onboarding extends Screen {
     /**
      * "Run Onboarding Again" (Tools) wipes the last run before the hop.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return void
      */
@@ -113,7 +113,7 @@ class Onboarding extends Screen {
     /**
      * On the app page: the wizard app and its sheet.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return void
      */
@@ -141,7 +141,7 @@ class Onboarding extends Screen {
      * Window globals: the wizard state when the page opens on it (else the
      * app fetches it from wpuf/v1/onboarding when the route opens).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return array
      */

@@ -4,7 +4,7 @@
  * (Platform\Classic\Hook_Fields). Table rows and free markup sit in one form
  * so classicFieldValues() reads them back as the classic form posted them.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { forwardRef } from '@wordpress/element';
 

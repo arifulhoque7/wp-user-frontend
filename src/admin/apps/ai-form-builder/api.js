@@ -3,7 +3,7 @@
  * `wpufAIFormBuilder` (filterable through `wpuf_ai_form_builder_localize_data`,
  * like the Vue app); request bodies are the Vue app's.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { parseJsonBody } from '@wpuf/api';
 

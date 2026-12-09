@@ -3,7 +3,7 @@
  * the `[wpuf_dashboard]` shortcode rendered (Frontend_Dashboard::mount_dashboard()),
  * with the first page and the signed attributes from the boot script.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { dispatch } from '@wordpress/data';
 import { createRoot } from '@wordpress/element';

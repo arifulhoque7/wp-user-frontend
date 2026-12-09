@@ -1,7 +1,7 @@
 /**
  * Entry point for the Forms List React application.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { createRoot } from '@wordpress/element';
 import { doAction } from '@wordpress/hooks';

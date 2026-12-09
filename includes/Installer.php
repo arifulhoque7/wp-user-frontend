@@ -137,7 +137,7 @@ class Installer {
      * Schedules the post expiry event
      *
      * @since 2.2.7
-     * @since WPUF_SINCE wpuf_cleanup_logs added
+     * @since 5.0.0 wpuf_cleanup_logs added
      */
     public function schedule_events() {
         wp_schedule_event( time(), 'daily', 'wpuf_remove_expired_post_hook' );

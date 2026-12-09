@@ -8,14 +8,14 @@ namespace WeDevs\Wpuf\Admin\Forms;
  * Replaces the markup of includes/Admin/template-parts/modal-v4.2.php: the
  * same templates, links, categories and counts, as data for the React picker.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 class Template_Picker {
 
     /**
      * Picker data for a forms list screen.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array $args {
      *     @type string $form_type      `post` or `profile`.
@@ -60,7 +60,7 @@ class Template_Picker {
                 'description' => ! empty( $template->description ) ? wp_strip_all_tags( $template->description ) : '',
                 'category'    => self::category_of( $title, $categories, $default ),
                 'enabled'     => $enabled,
-                // The plugin a disabled template waits for (name + install link), WPUF_SINCE.
+                // The plugin a disabled template waits for (name + install link), 5.0.0.
                 'requires'    => $enabled ? null : self::requirement( $template ),
                 'is_pro'      => false,
                 'url'         => $enabled
@@ -126,7 +126,7 @@ class Template_Picker {
      * Categories of the picker, with the title keywords that sort a template
      * into them (as modal-v4.2.php).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param bool $is_profile Registration forms screen.
      *
@@ -169,7 +169,7 @@ class Template_Picker {
     /**
      * Category of a template, from its title.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string $title      Template title.
      * @param array  $categories Categories with keywords.
@@ -195,7 +195,7 @@ class Template_Picker {
      * The plugin a template needs (by its class), with an install link for
      * who may install plugins. Filter `wpuf_form_template_requirement`.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param object $template Template object
      *
@@ -226,7 +226,7 @@ class Template_Picker {
         /**
          * Filters the plugin a disabled form template needs.
          *
-         * @since WPUF_SINCE
+         * @since 5.0.0
          *
          * @param array|null $found    { name, url } or null when unknown
          * @param object     $template Template object

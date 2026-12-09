@@ -2,7 +2,7 @@
  * DESCRIPTION: List view of the subscriptions: one table row per pack
  * DESCRIPTION: Same data and actions as the card (useSubscriptionItem), in the forms list table look
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { __, sprintf } from '@wordpress/i18n';
 import { Lock, Repeat, Star } from 'lucide-react';

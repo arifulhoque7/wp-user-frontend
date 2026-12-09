@@ -3,7 +3,7 @@
  * Boot data of the React `[wpuf-login]` screens
  *
  * @package WP_User_Frontend
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 
 namespace WeDevs\Wpuf\Frontend\Login;
@@ -21,7 +21,7 @@ use WeDevs\Wpuf\Platform\Stores\Stores;
  * `wpuf_login_form_bottom`, `lostpassword_form`, `resetpassword_form`, the
  * action links) is captured here and shown in place.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 class Login_Schema {
 
@@ -33,7 +33,7 @@ class Login_Schema {
     private $login;
 
     /**
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param Simple_Login $login The login handler
      */
@@ -44,7 +44,7 @@ class Login_Schema {
     /**
      * The login form (templates/login-form.php).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array $args action_url, redirect_to
      *
@@ -84,7 +84,7 @@ class Login_Schema {
          * Filters the boot data of the React login form (texts, links, the
          * captured hook output).
          *
-         * @since WPUF_SINCE
+         * @since 5.0.0
          *
          * @param array $data Boot data
          * @param array $args action_url, redirect_to
@@ -95,7 +95,7 @@ class Login_Schema {
     /**
      * The lost password form (templates/lost-pass-form.php, `?action=lostpassword`).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array $args action_url, redirect_to
      *
@@ -123,7 +123,7 @@ class Login_Schema {
         /**
          * Filters the boot data of the React lost password form.
          *
-         * @since WPUF_SINCE
+         * @since 5.0.0
          *
          * @param array $data Boot data
          * @param array $args action_url, redirect_to
@@ -134,7 +134,7 @@ class Login_Schema {
     /**
      * The reset password form (templates/reset-pass-form.php, `?action=rp`).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array $args action_url, redirect_to
      *
@@ -163,7 +163,7 @@ class Login_Schema {
         /**
          * Filters the boot data of the React reset password form.
          *
-         * @since WPUF_SINCE
+         * @since 5.0.0
          *
          * @param array $data Boot data
          * @param array $args action_url, redirect_to
@@ -174,7 +174,7 @@ class Login_Schema {
     /**
      * The reCAPTCHA / Turnstile markup the login template prints.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return string
      */
@@ -208,7 +208,7 @@ class Login_Schema {
     /**
      * The errors and messages the templates print above the form.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return string
      */
@@ -224,7 +224,7 @@ class Login_Schema {
     /**
      * What a callable prints, as a string.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param callable $print Prints
      *

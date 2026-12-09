@@ -5,7 +5,7 @@
  * bar. Plain DOM with inline styles, because it shows before React and the
  * builder sheet do; reduced motion keeps it still.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { __ } from '@wordpress/i18n';
 

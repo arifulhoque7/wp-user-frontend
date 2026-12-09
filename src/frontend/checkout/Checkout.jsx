@@ -5,7 +5,7 @@
  * scripts bound to that form (Pro Stripe) keep working. The gateways' forms
  * and the checkout hooks' output come from the server (ServerHtml).
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { useCallback, useEffect, useRef, useState } from '@wordpress/element';
 import { __ } from '@wordpress/i18n';

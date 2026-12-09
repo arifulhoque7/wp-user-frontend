@@ -10,7 +10,7 @@
  * the next route. Routes of screens that are not in the app (`mode: 'page'`)
  * open their own page.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { doAction } from '@wordpress/hooks';
 import { __ } from '@wordpress/i18n';

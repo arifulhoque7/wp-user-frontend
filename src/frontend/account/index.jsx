@@ -3,7 +3,7 @@
  * `[wpuf_account]` shortcode rendered, with the profile, sections and
  * stats the server put in the boot script.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { dispatch } from '@wordpress/data';
 import { createRoot } from '@wordpress/element';

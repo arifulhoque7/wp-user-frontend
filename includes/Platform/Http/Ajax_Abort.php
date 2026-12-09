@@ -3,7 +3,7 @@
  * Lets a legacy admin-ajax handler answer a service call instead of dying
  *
  * @package WP_User_Frontend
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 
 namespace WeDevs\Wpuf\Platform\Http;
@@ -20,7 +20,7 @@ use WP_Error;
  * would have received. Outside `collect()` nothing changes: `send()` answers
  * and dies as before.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 class Ajax_Abort extends Exception {
 
@@ -46,7 +46,7 @@ class Ajax_Abort extends Exception {
     private $status = 400;
 
     /**
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array $payload Payload (`success`, `error` or `data`, ...)
      * @param int   $status  HTTP status
@@ -61,7 +61,7 @@ class Ajax_Abort extends Exception {
     /**
      * Whether a service is collecting the answer right now.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return bool
      */
@@ -75,7 +75,7 @@ class Ajax_Abort extends Exception {
      * The handler returns its success payload when it sees `collecting()`;
      * every `send()` on the way becomes the `WP_Error` returned here.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param callable $handler The legacy handler
      *
@@ -96,7 +96,7 @@ class Ajax_Abort extends Exception {
     /**
      * Answer the AJAX client, or hand the answer to the collecting service.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array $payload The JSON payload exactly as the AJAX client gets it
      * @param int   $status  HTTP status for the collected error
@@ -117,7 +117,7 @@ class Ajax_Abort extends Exception {
     /**
      * `wp_send_json_error( $data )` with the same collect behaviour.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param mixed $data   Error data
      * @param int   $status HTTP status for the collected error
@@ -143,7 +143,7 @@ class Ajax_Abort extends Exception {
      * The collected answer as a WP_Error (code `wpuf_submit_rejected`, the
      * message the client would have shown, the payload under `data`).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return WP_Error
      */
@@ -163,7 +163,7 @@ class Ajax_Abort extends Exception {
      * The human message inside an AJAX payload (`error`, `data.error`,
      * `data.message`, `message` or a bare string).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array $payload Payload
      *

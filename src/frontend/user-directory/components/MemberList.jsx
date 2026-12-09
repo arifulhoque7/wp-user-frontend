@@ -5,7 +5,7 @@
  * (dimmed) so nothing jumps; the result count shows above the list and is
  * read out to screen readers.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { __, _n, sprintf } from '@wordpress/i18n';
 import { EmptyState, Notice, Pagination, icons } from '@wpuf/frontend-kit';

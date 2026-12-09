@@ -3,7 +3,7 @@
  * What each wizard step saves
  *
  * @package WP_User_Frontend
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 
 namespace WeDevs\Wpuf\Platform\Onboarding;
@@ -16,7 +16,7 @@ use WeDevs\Wpuf\Platform\Stores\Stores;
  * the settings store (so `wpuf_settings_saved` fires as on the settings
  * screen), forms through the form store, pages through Admin_Installer.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 class Step_Handlers {
 
@@ -28,7 +28,7 @@ class Step_Handlers {
     private $wizard;
 
     /**
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param Wizard $wizard The wizard
      */
@@ -40,7 +40,7 @@ class Step_Handlers {
      * Step 1: what the site needs. The directory and payments have no step of
      * their own, so the pick here switches them on or off.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param Step_Input $input Submitted values
      *
@@ -69,7 +69,7 @@ class Step_Handlers {
     /**
      * Step 2: the default post form and what authors may do afterwards.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param Step_Input $input Submitted values
      *
@@ -108,7 +108,7 @@ class Step_Handlers {
      * Step 3: the login, registration and account pages, auto login and the
      * login layout.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param Step_Input $input Submitted values
      *
@@ -195,7 +195,7 @@ class Step_Handlers {
     /**
      * Step 4: pages, admin bar, logout link, and payments when picked.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param Step_Input $input Submitted values
      *
@@ -232,7 +232,7 @@ class Step_Handlers {
      * missing (the step installs them one by one first, so this only runs
      * what the app did not).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param Step_Input $input Submitted values
      *
@@ -245,7 +245,7 @@ class Step_Handlers {
     /**
      * Last step: the diagnostics opt-in.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param Step_Input $input Submitted values
      *
@@ -271,7 +271,7 @@ class Step_Handlers {
     /**
      * Switch the user directory module on or off.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param bool $enabled On
      *
@@ -307,7 +307,7 @@ class Step_Handlers {
      * Switch the payment setting to the feature pick. Switching back on only
      * lifts the block: which gateways run stays with the settings step.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param bool $enabled On
      *
@@ -324,7 +324,7 @@ class Step_Handlers {
     /**
      * Create a post form from a template, through the form store.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string $template Template key
      *

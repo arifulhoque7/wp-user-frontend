@@ -77,7 +77,7 @@ class Events_Calendar_Integration {
      * that was deleted from an event form can be added back and still saves into
      * the event.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return array Meta key => field props (template + overrides of its defaults).
      */
@@ -115,7 +115,7 @@ class Events_Calendar_Integration {
         /**
          * Filters the fields of the "Events Calendar" group in the post form builder
          *
-         * @since WPUF_SINCE
+         * @since 5.0.0
          *
          * @param array $fields Meta key => field props. `template` is the field type, the rest overrides its defaults.
          */
@@ -125,7 +125,7 @@ class Events_Calendar_Integration {
     /**
      * Each event field can be added to a form only once
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array $fields Single instance field keys.
      *
@@ -141,7 +141,7 @@ class Events_Calendar_Integration {
      * The group starts empty and the builder fills it only while the form's
      * post type is tribe_events (wpuf-form-builder-wpuf-forms.js).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array $data Form builder script data.
      *
@@ -213,7 +213,7 @@ class Events_Calendar_Integration {
      * TEC's filter is switched off for these lists and replaced by
      * hide_past_published_events(), which still hides past published events.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array $args Dashboard query args.
      *
@@ -231,7 +231,7 @@ class Events_Calendar_Integration {
     /**
      * Hide finished events unless they are a draft or pending
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string    $where WHERE clause.
      * @param \WP_Query $query The query.

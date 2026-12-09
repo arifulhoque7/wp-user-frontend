@@ -3,7 +3,7 @@
  * User directory model
  *
  * @package WP_User_Frontend
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 
 namespace WeDevs\Wpuf\Platform\Models;
@@ -13,14 +13,14 @@ namespace WeDevs\Wpuf\Platform\Models;
  * settings stored as JSON in `post_content` (the shape the free and Pro
  * directory shortcodes read).
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 class UserDirectory extends Model {
 
     /**
      * A model from a post.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param \WP_Post $post Directory post
      *
@@ -42,7 +42,7 @@ class UserDirectory extends Model {
     /**
      * Title.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return string
      */
@@ -53,7 +53,7 @@ class UserDirectory extends Model {
     /**
      * Post status.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return string
      */
@@ -64,7 +64,7 @@ class UserDirectory extends Model {
     /**
      * Stored settings.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return array
      */

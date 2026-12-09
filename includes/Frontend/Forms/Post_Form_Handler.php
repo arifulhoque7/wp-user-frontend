@@ -670,7 +670,7 @@ class Post_Form_Handler {
      * Take an attachment id out of every posted upload field (`wpuf_files`),
      * so a detached Media Library pick is not stored again by this save.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int $attach_id Attachment id
      *

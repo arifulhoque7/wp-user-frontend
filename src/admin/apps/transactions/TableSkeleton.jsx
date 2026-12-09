@@ -2,7 +2,7 @@
  * Loading state of the payments table: the kit's TableSkeleton with the
  * payments columns (id, status, user, gateway, amount, date).
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { TableSkeleton as KitTableSkeleton } from '@wpuf/components';
 

@@ -3,7 +3,7 @@
  * The setup wizard
  *
  * @package WP_User_Frontend
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 
 namespace WeDevs\Wpuf\Platform\Onboarding;
@@ -21,7 +21,7 @@ use WP_Error;
  * (Admin\Onboarding, Admin\Screens\Onboarding), the REST controller and
  * Tools see one instance on every kind of request.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 class Wizard {
 
@@ -66,7 +66,7 @@ class Wizard {
     private $data = null;
 
     /**
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param State            $state   Run state
      * @param Pages            $pages   Page lookups
@@ -81,7 +81,7 @@ class Wizard {
     /**
      * The run state.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return State
      */
@@ -92,7 +92,7 @@ class Wizard {
     /**
      * Page lookups.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return Pages
      */
@@ -103,7 +103,7 @@ class Wizard {
     /**
      * Companion plugins.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return Plugin_Installer
      */
@@ -114,7 +114,7 @@ class Wizard {
     /**
      * The step savers.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return Step_Handlers
      */
@@ -129,7 +129,7 @@ class Wizard {
     /**
      * The step payloads.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return Step_Data
      */
@@ -145,7 +145,7 @@ class Wizard {
      * The steps of this run: features the admin did not pick lose their step,
      * and the plugins step goes once every companion plugin runs.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param bool $saving For a step save: the plugins step stays while its own
      *                     installs finish the list, so its save still runs.
@@ -198,7 +198,7 @@ class Wizard {
          *
          * A step's handler is called with a Step_Input of the values the step sent.
          *
-         * @since WPUF_SINCE
+         * @since 5.0.0
          *
          * @param array $steps key => label, handler
          */
@@ -210,7 +210,7 @@ class Wizard {
     /**
      * The things WPUF can do, as offered in the first step.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return array key => step (its own step, '' for none), name, desc
      */
@@ -247,7 +247,7 @@ class Wizard {
         /**
          * Filter the features offered in the onboarding wizard.
          *
-         * @since WPUF_SINCE
+         * @since 5.0.0
          *
          * @param array $features key => step, name, desc
          */
@@ -262,7 +262,7 @@ class Wizard {
      * Post forms are absent: their submenu slug is the plugin's own top level
      * slug, so hiding it would take the whole menu with it.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return array feature key => submenu slugs
      */
@@ -284,7 +284,7 @@ class Wizard {
         /**
          * Filter the menus hidden when a feature is switched off during onboarding.
          *
-         * @since WPUF_SINCE
+         * @since 5.0.0
          *
          * @param array $menus Feature key => list of submenu slugs.
          */
@@ -297,7 +297,7 @@ class Wizard {
      * The features the admin picked: all of them until the first step is
      * answered, and a running directory always counts as picked.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return string[]
      */
@@ -321,7 +321,7 @@ class Wizard {
      * Whether this site may run a user directory: always on free (its own
      * module), on Pro when the license plan carries the module.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return bool
      */
@@ -336,7 +336,7 @@ class Wizard {
     /**
      * Whether a user directory runs on this site (the Pro module or free's).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return bool
      */
@@ -352,7 +352,7 @@ class Wizard {
      * Whether a running user directory is really used: a directory was made
      * or a page shows one. A module that is only switched on is not "in use".
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return bool
      */
@@ -377,7 +377,7 @@ class Wizard {
     /**
      * Whether a feature was picked.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string $feature Feature key
      *
@@ -390,7 +390,7 @@ class Wizard {
     /**
      * Stored progress of the wizard.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return array completed (step keys), last_step
      */
@@ -409,7 +409,7 @@ class Wizard {
     /**
      * Whether the admin finished a step before (a second run).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string $step Step key
      *
@@ -422,7 +422,7 @@ class Wizard {
     /**
      * Save a step: run its handler with the submitted values, mark it done.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string $step   Step key
      * @param array  $values Submitted values (unslashed)
@@ -456,7 +456,7 @@ class Wizard {
      * The admin opened a step: remember it; opening the last step finishes
      * the run, and whoever runs the wizard skips the one-time welcome.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string $step Step key
      *
@@ -487,7 +487,7 @@ class Wizard {
     /**
      * Wipe the progress of a run so the wizard opens on step one.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return void
      */
@@ -498,7 +498,7 @@ class Wizard {
     /**
      * Whether a full run has been finished.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return bool
      */
@@ -509,7 +509,7 @@ class Wizard {
     /**
      * The old page address of a step (opens the app route).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string $step Step key
      *
@@ -529,7 +529,7 @@ class Wizard {
      * Where the Tools button sends the admin, what it says, and the warning
      * before a second run.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return array url, label, warning
      */
@@ -560,7 +560,7 @@ class Wizard {
     /**
      * Everything the wizard app shows.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return array
      */

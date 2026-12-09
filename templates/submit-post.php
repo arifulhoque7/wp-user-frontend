@@ -3,7 +3,7 @@
 /**
  * Filters the heading shown above the account page Submit Post form. Return an empty string to hide it.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  *
  * @param string $heading The "Submission Menu Label" setting, "Submit Post" by default.
  */

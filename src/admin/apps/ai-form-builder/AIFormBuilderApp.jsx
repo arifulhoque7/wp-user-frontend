@@ -3,7 +3,7 @@
  * AIFormBuilder.vue). Generation errors show develop's "Oops..." dialog and
  * return to the input; "Edit with Builder" creates the form and opens it.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { __ } from '@wordpress/i18n';
 import { useEffect, useRef, useState } from '@wordpress/element';

@@ -2,7 +2,7 @@
  * The forms list's data for a post type, from the `wpuf/forms-list` store.
  * Kept as the screen's hook (same return shape as before the store).
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { useCallback } from '@wordpress/element';
 import { useDispatch, useSelect } from '@wordpress/data';

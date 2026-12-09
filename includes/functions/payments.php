@@ -6,7 +6,7 @@
  * function keeps its name.
  *
  * @package WP_User_Frontend
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 
 use WeDevs\Wpuf\Frontend\Payment;
@@ -92,10 +92,10 @@ function wpuf_get_payment_type_label( $payment_method ) {
  *
  * @return string
  *
- * @deprecated WPUF_SINCE Not used by WP User Frontend any more; kept as public API.
+ * @deprecated 5.0.0 Not used by WP User Frontend any more; kept as public API.
  */
 function wpuf_get_subscription_page_url() {
-    _deprecated_function( __FUNCTION__, 'WPUF_SINCE' );
+    _deprecated_function( __FUNCTION__, '5.0.0' );
 
     $page_id = wpuf_get_option( 'subscription_page', 'wpuf_payment' );
 
@@ -1315,7 +1315,7 @@ function wpuf_payment_success_page( $data ) {
  * set, otherwise one line per limit of its advanced configuration (the lines
  * the pack card always printed).
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  *
  * @param WP_Post|object $pack Pack with `meta_value`
  *
@@ -1401,7 +1401,7 @@ function wpuf_subscription_pack_features( $pack ) {
     /**
      * Filters the feature lines of a subscription pack card.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string[] $features Plain text lines
      * @param object   $pack     Pack
@@ -1416,7 +1416,7 @@ function wpuf_subscription_pack_features( $pack ) {
  * other line of a cart, so anything that is not a number of zero or more is
  * emptied in the post meta, which WooCommerce treats as "no price".
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  *
  * @param int    $post_id  product id
  * @param string $meta_key price meta key, e.g. _regular_price
@@ -1445,7 +1445,7 @@ function wpuf_clean_product_price( $post_id, $meta_key ) {
  * automation or SMS service (`out`, Tools > Logs). Never put secrets, webhook
  * URLs or full payloads in the message.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  *
  * @param string $gateway   Gateway or service (paypal, stripe, razorpay, zapier, n8n, sms)
  * @param string $event     The event type
@@ -1480,7 +1480,7 @@ function wpuf_log_webhook( $gateway, $event, $status, $message = '', $reference 
  * Record what an outgoing webhook or SMS call returned (Tools > Logs): sent
  * on a 2xx answer, failed with the error or HTTP status otherwise.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  *
  * @param string          $service   zapier, n8n, sms, ...
  * @param string          $event     What was sent (form submitted, user registered, ...)

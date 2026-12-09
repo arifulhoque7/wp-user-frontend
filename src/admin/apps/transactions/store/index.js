@@ -6,7 +6,7 @@
  * dropped. The query (tab, filters, sort, page) and the selection stay in
  * the screen, which keeps them in the route.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { createReduxStore, register } from '@wordpress/data';
 

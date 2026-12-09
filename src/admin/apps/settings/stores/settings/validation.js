@@ -3,7 +3,7 @@
  * on, a payment page, at least one gateway, and the keys of each ticked
  * gateway. Saved half-done, checkout led nowhere or failed for buyers.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { __ } from '@wordpress/i18n';
 

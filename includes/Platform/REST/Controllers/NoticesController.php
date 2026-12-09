@@ -3,7 +3,7 @@
  * REST: the admin notice buttons (dismiss, ACF compatibility)
  *
  * @package WP_User_Frontend
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 
 namespace WeDevs\Wpuf\Platform\REST\Controllers;
@@ -25,7 +25,7 @@ use WP_REST_Server;
  * `wpuf_compatibility_acf` and `wpuf_migrate_acf` to admin-ajax before.
  * Same capabilities as those actions; the `wp_rest` nonce replaces theirs.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 class NoticesController extends RestController {
 
@@ -54,7 +54,7 @@ class NoticesController extends RestController {
     /**
      * The WPUF admin role; the PayPal notice asks for `manage_options` as before.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param WP_REST_Request $request Request
      *
@@ -71,7 +71,7 @@ class NoticesController extends RestController {
     /**
      * The WPUF admin role.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return true|WP_Error
      */
@@ -90,7 +90,7 @@ class NoticesController extends RestController {
     /**
      * POST /admin/notices/{notice}/dismiss
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param WP_REST_Request $request Request
      *
@@ -129,7 +129,7 @@ class NoticesController extends RestController {
     /**
      * POST /admin/integrations/acf/{compatible|migrate}
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param WP_REST_Request $request Request
      *
@@ -148,7 +148,7 @@ class NoticesController extends RestController {
     /**
      * The option key of the promotion the notice shows (from the cached feed).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return string
      */
@@ -161,7 +161,7 @@ class NoticesController extends RestController {
     /**
      * The ACF integration as the plugin built it.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return WPUF_ACF_Compatibility
      */

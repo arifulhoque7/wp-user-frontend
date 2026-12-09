@@ -3,7 +3,7 @@
  * values, urls), read in one place; a live getter, as Pro and the page
  * can update it.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 
 /** @return {Object} `wpuf_settings`. */

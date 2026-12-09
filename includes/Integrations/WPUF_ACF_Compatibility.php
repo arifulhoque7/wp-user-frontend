@@ -83,7 +83,7 @@ class WPUF_ACF_Compatibility {
     /**
      * Turn the compatible option on (REST `wpuf/v1/admin/integrations/acf/compatible`).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return void
      */
@@ -114,7 +114,7 @@ class WPUF_ACF_Compatibility {
      * reads them, then turn the compatible option on (REST
      * `wpuf/v1/admin/integrations/acf/migrate`).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return void
      */

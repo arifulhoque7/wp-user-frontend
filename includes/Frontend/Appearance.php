@@ -19,7 +19,7 @@ use WeDevs\Wpuf\Platform\Stores\Stores;
  * The result is a block of `--wpuf-fe-*` variables added to the runtime
  * stylesheet, scoped to the mounts of those apps.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 class Appearance {
 
@@ -48,7 +48,7 @@ class Appearance {
     /**
      * The variables for the chosen source (variable => CSS colour), empty for the default.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return array
      */
@@ -66,7 +66,7 @@ class Appearance {
         /**
          * Filters the colour variables of the frontend apps (Settings > Appearance).
          *
-         * @since WPUF_SINCE
+         * @since 5.0.0
          *
          * @param array  $vars   Variable (`--wpuf-fe-primary`, ...) => CSS colour
          * @param string $source default | theme | custom
@@ -85,7 +85,7 @@ class Appearance {
     /**
      * The CSS block for the runtime stylesheet, empty when nothing changes.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return string
      */
@@ -199,7 +199,7 @@ class Appearance {
      * Whether a value is a plain CSS colour this class may print: a hex colour,
      * a theme preset variable, rgb()/hsl() with numbers only, or color-mix() of those.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param mixed $value Value
      *

@@ -41,7 +41,7 @@ class Simple_Login {
      * True while a WPUF login form signs in: its reCAPTCHA was checked before
      * wp_signon(). Shared with the classic copy, which hooks the same filter.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @var bool
      */
@@ -161,7 +161,7 @@ class Simple_Login {
      * The same reCAPTCHA in core's wp_login_form() (it posts to wp-login.php but
      * never fires `login_form`), so its logins carry the token the check needs.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string $content Markup printed in the middle of the form.
      *
@@ -220,7 +220,7 @@ class Simple_Login {
      * plugins' forms) never showed it and are left alone. A token is verified
      * once per request: the classic copy hooks the same filter.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param WP_User|WP_Error $user User being signed in.
      *
@@ -251,7 +251,7 @@ class Simple_Login {
          * false for a third-party login form that posts to wp-login.php but
          * cannot show the widget.
          *
-         * @since WPUF_SINCE
+         * @since 5.0.0
          *
          * @param bool             $required True.
          * @param WP_User|WP_Error $user     User being signed in.
@@ -420,7 +420,7 @@ class Simple_Login {
      * template part or a builder we can not read, so the page is trusted unless
      * it is an Oxygen page whose layout has no [wpuf-login].
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return bool
      */
@@ -523,7 +523,7 @@ class Simple_Login {
                  * eliminating the flash-of-unstyled-content caused by JS-based
                  * class application.
                  *
-                 * @since WPUF_SINCE
+                 * @since 5.0.0
                  *
                  * @param string $layout_class CSS class for the wrapper. Default empty.
                  */
@@ -606,7 +606,7 @@ class Simple_Login {
                      * Unknown keys are exposed to overridden templates via
                      * `extract()` and are otherwise ignored.
                      *
-                     * @since WPUF_SINCE
+                     * @since 5.0.0
                      *
                      * @param array $args Template args (passed to `wpuf_load_template`).
                      */
@@ -628,7 +628,7 @@ class Simple_Login {
      * for a logged-in visitor (the logged-in view). The same rules as
      * login_form(), for the code that decides assets before it runs.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return string
      */
@@ -657,7 +657,7 @@ class Simple_Login {
     /**
      * Print the login form (login-form.php).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array $args action_url, redirect_to
      *
@@ -670,7 +670,7 @@ class Simple_Login {
     /**
      * Print the lost password form (lost-pass-form.php, `?action=lostpassword`).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array $args action_url, redirect_to
      *
@@ -683,7 +683,7 @@ class Simple_Login {
     /**
      * Print the reset password form (reset-pass-form.php, `?action=rp`).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array $args action_url, redirect_to
      *
@@ -701,7 +701,7 @@ class Simple_Login {
      * apply_reset(), the code behind the classic post; Login_Schema builds
      * their boot data.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string $part     Renderer part (login, lost_password, reset_password)
      * @param string $template Classic template
@@ -721,7 +721,7 @@ class Simple_Login {
              * A classic `[wpuf-login]` screen rendered (the scripts written for
              * its markup are needed on this page).
              *
-             * @since WPUF_SINCE
+             * @since 5.0.0
              *
              * @param string $part login, lost_password or reset_password
              */
@@ -738,7 +738,7 @@ class Simple_Login {
          * theme, as the classic template did; Pro's login layout settings
          * turn it on.
          *
-         * @since WPUF_SINCE
+         * @since 5.0.0
          *
          * @param bool   $styled Designed card
          * @param string $part   login, lost_password or reset_password
@@ -778,7 +778,7 @@ class Simple_Login {
          * that want to surface their own error message should append to
          * `$this->cf_messages` (via this class) or hook `wpuf_login_errors`.
          *
-         * @since WPUF_SINCE
+         * @since 5.0.0
          *
          * @param bool        $is_valid Whether verification passed. Default true.
          * @param Simple_Login $context  This Simple_Login instance, for access to `cf_messages`.
@@ -799,7 +799,7 @@ class Simple_Login {
      * extension surface — extensions should hook the filter, not call this
      * directly.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param bool         $is_valid Pre-filter value (ignored; this is the default).
      * @param Simple_Login $context  Owning Simple_Login instance for error-message storage.
@@ -907,7 +907,7 @@ class Simple_Login {
      * React form's fields put there by the REST route), with every check and
      * hook of the classic handler.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return string|null Where to go after logging in; null on failure (get_errors())
      */
@@ -1179,7 +1179,7 @@ class Simple_Login {
     /**
      * The lost password page after a reset link was requested.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return string
      */
@@ -1197,7 +1197,7 @@ class Simple_Login {
      * Send a reset link for the posted username / email (`$_POST`: user_login,
      * _wpnonce `wpuf_lost_pass`).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return bool True when the request is done (also for an unknown account:
      *              the answer does not tell which accounts exist); false with get_errors()
@@ -1218,7 +1218,7 @@ class Simple_Login {
      * Set the new password from the posted reset form (`$_POST`: pass1, pass2,
      * key, login, _wpnonce).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return string|null The login page with the "reset" notice; null on failure (get_errors())
      */
@@ -1289,7 +1289,7 @@ class Simple_Login {
     /**
      * Whether the reset link of this request (`key`, `login`) is valid.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return bool
      */
@@ -1305,7 +1305,7 @@ class Simple_Login {
     /**
      * The message for an invalid or expired reset link.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return string
      */
@@ -1317,7 +1317,7 @@ class Simple_Login {
      * Forget the errors and messages collected so far (a REST call handles
      * one form; the handler is shared).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return void
      */
@@ -1329,7 +1329,7 @@ class Simple_Login {
     /**
      * The errors of this request's login / reset (after `wpuf_login_errors`).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return string[]
      */
@@ -1676,7 +1676,7 @@ class Simple_Login {
     /**
      * The message for a login with a wrong username, email or password.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return string
      */
@@ -1684,7 +1684,7 @@ class Simple_Login {
         /**
          * Filters the message of a login with wrong credentials.
          *
-         * @since WPUF_SINCE
+         * @since 5.0.0
          *
          * @param string $message Message
          */
@@ -1785,7 +1785,7 @@ class Simple_Login {
      * check Turnstile at all, so while the WPUF login form asks for one of them
      * such posts keep being sent to the WPUF login page.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return bool
      */
@@ -1869,7 +1869,7 @@ class Simple_Login {
      * is called where the post form prints its login message, which can render outside the
      * content (post form block in a template, Elementor widget, sidebar).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string $html Output that may hold a login-required message.
      *
@@ -1898,7 +1898,7 @@ class Simple_Login {
      * to the WPUF login page, so errors, reCAPTCHA, Turnstile and two-factor steps work the same
      * as there. Without JavaScript, or without dialog support, the links still go to the login page.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return void
      */

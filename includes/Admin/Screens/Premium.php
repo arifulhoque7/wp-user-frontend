@@ -3,7 +3,7 @@
  * Premium screen
  *
  * @package WP_User_Frontend
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 
 namespace WeDevs\Wpuf\Admin\Screens;
@@ -13,14 +13,14 @@ namespace WeDevs\Wpuf\Admin\Screens;
  * (React app src/admin/apps/premium). The old `page=wpuf_premium` URL
  * redirects there.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 class Premium extends Screen {
 
     /**
      * Menu slug
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return string
      */
@@ -31,7 +31,7 @@ class Premium extends Screen {
     /**
      * Admin app route.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return array[]
      */
@@ -60,7 +60,7 @@ class Premium extends Screen {
     /**
      * The old page opens the route.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return string
      */
@@ -71,7 +71,7 @@ class Premium extends Screen {
     /**
      * On the app page: the Premium app and the admin pages sheet.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return void
      */
@@ -83,7 +83,7 @@ class Premium extends Screen {
     /**
      * Window globals of the route.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return array
      */

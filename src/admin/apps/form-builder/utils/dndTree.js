@@ -10,7 +10,7 @@
  * Moves keep each field object as it is (develop's stored shape: an inner field
  * is the same field object inside its parent's `inner_fields`).
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 
 export const TOP = 'top';

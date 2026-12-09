@@ -2,7 +2,7 @@
  * In place of the settings of a switched-off Pro module (IA `off`): what is
  * missing and where to turn it on, instead of a tab that just disappears.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { __, sprintf } from '@wordpress/i18n';
 import { Button, Notice } from '@wpuf/components';

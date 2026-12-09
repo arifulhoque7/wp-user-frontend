@@ -30,7 +30,7 @@ class Frontend_Form extends Frontend_Render_Form {
     /**
      * Meta key holding the SHA-256 hash of the guest verification link's random token
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @var string
      */
@@ -43,7 +43,7 @@ class Frontend_Form extends Frontend_Render_Form {
      * encrypted p_id / f_id values are not secret enough on their own to prove
      * the visitor received the e-mail.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int $post_id the guest submission
      *

@@ -8,7 +8,7 @@
  * URL (`?status=`, `?q=`, `?type=`, `?pagenum=`), so a reload or a shared
  * link opens the same list.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { useDispatch, useSelect } from '@wordpress/data';
 import { useEffect, useRef, useState } from '@wordpress/element';

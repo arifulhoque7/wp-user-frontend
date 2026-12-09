@@ -3,7 +3,7 @@
  * The values a wizard step sent
  *
  * @package WP_User_Frontend
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 
 namespace WeDevs\Wpuf\Platform\Onboarding;
@@ -13,7 +13,7 @@ namespace WeDevs\Wpuf\Platform\Onboarding;
  * already unslashed), each read sanitized for what it is: a ticked box, a
  * text value or a list of keys.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 class Step_Input {
 
@@ -25,7 +25,7 @@ class Step_Input {
     private $values;
 
     /**
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array $values Submitted values (unslashed)
      */
@@ -36,7 +36,7 @@ class Step_Input {
     /**
      * Whether a box was ticked (any non-empty value).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string $key Field name
      *
@@ -49,7 +49,7 @@ class Step_Input {
     /**
      * A text value.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string $key      Field name
      * @param string $fallback When missing or not a scalar
@@ -67,7 +67,7 @@ class Step_Input {
     /**
      * A list of keys.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string $key Field name
      *
@@ -85,7 +85,7 @@ class Step_Input {
      * Every submitted value, for a step handler added by the
      * `wpuf_onboarding_steps` filter.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return array
      */

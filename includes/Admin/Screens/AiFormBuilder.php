@@ -3,7 +3,7 @@
  * AI Form Builder screen
  *
  * @package WP_User_Frontend
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 
 namespace WeDevs\Wpuf\Admin\Screens;
@@ -21,7 +21,7 @@ use WeDevs\Wpuf\Admin\BootPayload;
  * the stage keys the old template meant to add) through the
  * `wpuf_ai_form_builder_localize_data` filter.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 class AiFormBuilder extends Screen {
 
@@ -49,7 +49,7 @@ class AiFormBuilder extends Screen {
      * page does (`wpuf_load_ai_form_builder_page`), and return the route's
      * window globals. The stage keys come from the route query in the app.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string $form_type post|profile
      *
@@ -67,7 +67,7 @@ class AiFormBuilder extends Screen {
     /**
      * Constructor.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param BootPayload|null $boot Boot payload printer.
      */
@@ -78,7 +78,7 @@ class AiFormBuilder extends Screen {
     /**
      * Screen id (set_current_screen() in AI_Form_Handler).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return string
      */
@@ -89,7 +89,7 @@ class AiFormBuilder extends Screen {
     /**
      * The React screens scope their Tailwind utilities to this class.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return string
      */
@@ -100,7 +100,7 @@ class AiFormBuilder extends Screen {
     /**
      * Enqueue the app and localize `wpufAIFormBuilder` for a form type.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string $form_type post|profile|registration
      *
@@ -144,7 +144,7 @@ class AiFormBuilder extends Screen {
      * (stage, description, prompt, formId, formTitle, confettiUrl) that the
      * old template added after the data was already printed.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string $form_type post|profile|registration
      *
@@ -195,7 +195,7 @@ class AiFormBuilder extends Screen {
     /**
      * Stage keys from the request, as the old template read them.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return array
      */
@@ -225,7 +225,7 @@ class AiFormBuilder extends Screen {
     /**
      * Print the mount point.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return void
      */

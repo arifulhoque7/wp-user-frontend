@@ -5,7 +5,7 @@
  * server (DirectoryService::options()); the server checks every value again.
  * Leaving with unsaved changes asks first (in-app routes and page loads).
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { useDispatch } from '@wordpress/data';
 import { useEffect, useMemo, useRef, useState } from '@wordpress/element';

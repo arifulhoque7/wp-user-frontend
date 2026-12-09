@@ -3,7 +3,7 @@
  * Member content store
  *
  * @package WP_User_Frontend
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 
 namespace WeDevs\Wpuf\Platform\Stores;
@@ -14,21 +14,21 @@ namespace WeDevs\Wpuf\Platform\Stores;
  * the ones sent in private messages, not the ones of drafts or private
  * posts). The only reader of these rows for the User Directory.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 class MemberContentStore {
 
     /**
      * How many files the Files tab lists at most (develop's cap).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      */
     const FILES_CAP = 200;
 
     /**
      * A page of the member's published posts.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int    $user_id   Member
      * @param int    $page      Page (from 1)
@@ -63,7 +63,7 @@ class MemberContentStore {
      * A page of the member's approved comments on published posts, with
      * their posts loaded in one query.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int $user_id  Member
      * @param int $page     Page (from 1)
@@ -115,7 +115,7 @@ class MemberContentStore {
      * Other unattached uploads, files sent in private messages and files of
      * fields the member keeps private ("Only me") are left out.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int $user_id Member
      *
@@ -205,7 +205,7 @@ class MemberContentStore {
         /**
          * Filters the attachment ids of a member that the current viewer may not see.
          *
-         * @since WPUF_SINCE
+         * @since 5.0.0
          *
          * @param int[] $ids     Attachment ids
          * @param int   $user_id Member

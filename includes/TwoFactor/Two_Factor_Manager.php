@@ -15,7 +15,7 @@ use WeDevs\WpUtils\ContainerTrait;
  * register additional methods (Email OTP, SMS OTP, etc.) by hooking
  * `wpuf_2fa_register_methods`.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 class Two_Factor_Manager {
     use ContainerTrait;
@@ -75,7 +75,7 @@ class Two_Factor_Manager {
     /**
      * Add the 2FA tab after Login / Registration on User Frontend > Settings
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array $sections Settings sections.
      *
@@ -104,7 +104,7 @@ class Two_Factor_Manager {
     /**
      * Add the 2FA settings fields
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array $fields Settings fields keyed by section.
      *

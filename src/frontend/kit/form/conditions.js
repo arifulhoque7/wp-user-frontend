@@ -12,7 +12,7 @@
  *   `less`. A choice value of `-1` (the "- Select -" option) counts as empty.
  * - A hidden field posts nothing.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 
 const on = ( value ) => 'yes' === value || 'on' === value || true === value || 'true' === value;

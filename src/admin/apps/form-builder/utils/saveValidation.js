@@ -3,7 +3,7 @@
  * fields per form type and the payment cost rules. Pure, so they are tested
  * without the builder.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import { __, sprintf } from '@wordpress/i18n';
 
@@ -127,7 +127,7 @@ const NO_VALUE_TEMPLATES = [ 'recaptcha', 'cloudflare_turnstile', 'really_simple
  * problem the edit adds is refused (more fields without a key, a key shared
  * that was not shared before).
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  *
  * @param {Array}      formFields Form fields.
  * @param {Array}      [offending] Filled with the ids of the fields to fix (first one first).
@@ -184,7 +184,7 @@ export function validateFieldMetaKeys( formFields, offending = [], before = null
  * The meta key problem of one field, for the field options (the save reports
  * the same ones): `missing`, `duplicate` or null.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  *
  * @param {Array}  formFields Form fields.
  * @param {number} id         Field id.
@@ -250,7 +250,7 @@ function metaKeyProblems( formFields ) {
  * Shortcode fields with no shortcode, or still the old sample "[your_shortcode]"
  * (it printed as text on the live form, #1960).
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  *
  * @param {Array} formFields  Form fields.
  * @param {Array} [offending] Filled with the ids of the fields to fix.
@@ -282,7 +282,7 @@ export function validateShortcodeFields( formFields, offending = [] ) {
  * Warnings for option values that would lose options when saved (the field
  * stores its options keyed by value).
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  *
  * @param {Array<Object>} options [ { label, value } ]
  * @return {string[]} Messages.

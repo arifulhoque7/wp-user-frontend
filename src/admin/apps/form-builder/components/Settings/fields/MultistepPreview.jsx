@@ -9,7 +9,7 @@ import { STORE_NAME } from '../../../store';
  * Active Background Color, Background Color). The second step is shown as
  * the current one, so done, current and upcoming are all visible.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  *
  * @param {Object} props
  * @param {Object} props.settings Resolved form settings.

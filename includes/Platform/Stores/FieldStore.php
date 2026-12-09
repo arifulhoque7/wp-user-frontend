@@ -3,7 +3,7 @@
  * Form field store
  *
  * @package WP_User_Frontend
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 
 namespace WeDevs\Wpuf\Platform\Stores;
@@ -13,14 +13,14 @@ namespace WeDevs\Wpuf\Platform\Stores;
  * top-level field (column and repeat inner fields live inside their parent's
  * content), ordered by `menu_order`.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 class FieldStore {
 
     /**
      * Fields of a form, as wpuf_get_form_fields() reads them.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int $form_id Form id
      *
@@ -33,7 +33,7 @@ class FieldStore {
     /**
      * Insert or update one field post.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int   $form_id  Form id
      * @param array $field    Field settings
@@ -68,7 +68,7 @@ class FieldStore {
      * stored fields left out of the save are deleted, except custom taxonomy
      * fields the builder hides while Pro is inactive.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int   $form_id Form id
      * @param array $fields  Fields in order
@@ -198,7 +198,7 @@ class FieldStore {
     /**
      * Copy every field of one form to another, in order.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int $from_form_id Source form id
      * @param int $to_form_id   Target form id
@@ -218,7 +218,7 @@ class FieldStore {
      * posts deleted. Fields are stored as given (no unslash), as the AI form
      * builder writes them.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int   $form_id Form id
      * @param array $fields  Fields in order
@@ -252,7 +252,7 @@ class FieldStore {
     /**
      * Delete every field post of a form (any status).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int $form_id Form id
      *
@@ -278,7 +278,7 @@ class FieldStore {
      * Field post ids holding a custom taxonomy field the builder hides while Pro
      * is inactive (its absence from a save is not a removal, task 1.11).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param int[] $field_ids Field post ids
      *

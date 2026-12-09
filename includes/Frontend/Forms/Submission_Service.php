@@ -3,7 +3,7 @@
  * Post form submissions as a service: create, update and draft without dying
  *
  * @package WP_User_Frontend
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 
 namespace WeDevs\Wpuf\Frontend\Forms;
@@ -23,7 +23,7 @@ use WP_Error;
  * posted values from `$_POST`: every call runs through Submission_Context,
  * which builds that request from the service input and restores it after.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 class Submission_Service {
 
@@ -51,7 +51,7 @@ class Submission_Service {
     private $ajax;
 
     /**
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param Post_Form_Handler $ajax The legacy submit handler
      */
@@ -66,7 +66,7 @@ class Submission_Service {
      * `post_id` (update), `wpuf_form_status`, `delete_attachments`, and the
      * `wpuf_form_add` nonce as `_wpnonce` (a form post) or `wpuf_nonce` (REST).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array $input   Submission input, unslashed
      * @param bool  $slashed True when $input already carries PHP's slashes ($_POST itself)
@@ -89,7 +89,7 @@ class Submission_Service {
     /**
      * Save a draft (the "Save Draft" button) for a logged-in user.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array $input   Submission input, unslashed
      * @param bool  $slashed True when $input already carries PHP's slashes
@@ -115,7 +115,7 @@ class Submission_Service {
      * field values go through the field classes (get_input_fields()), which
      * read the request Submission_Context built.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array $input Submission input, unslashed
      *

@@ -3,7 +3,7 @@
  * 4.5): apiFetch for JSON, XMLHttpRequest for uploads (progress). Every
  * error becomes an Error with `code`, `status` and the server's `data`.
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 import apiFetch from '@wordpress/api-fetch';
 import { __ } from '@wordpress/i18n';

@@ -3,7 +3,7 @@
  * Settings store
  *
  * @package WP_User_Frontend
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 
 namespace WeDevs\Wpuf\Platform\Stores;
@@ -14,7 +14,7 @@ namespace WeDevs\Wpuf\Platform\Stores;
  * applying each field's legacy sanitize callback (parity with
  * WeDevs_Settings_API::sanitize_options()).
  *
- * @since WPUF_SINCE
+ * @since 5.0.0
  */
 class SettingsStore {
 
@@ -28,7 +28,7 @@ class SettingsStore {
     /**
      * Registered sections.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return array
      */
@@ -41,7 +41,7 @@ class SettingsStore {
     /**
      * Registered fields of every section, keyed by section id (raw schema).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return array
      */
@@ -54,7 +54,7 @@ class SettingsStore {
     /**
      * Fields of one section, one per name (see dedupe_fields()).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string     $section_id Section id
      * @param array|null $schema     Raw schema (fields()), to avoid rebuilding it
@@ -71,7 +71,7 @@ class SettingsStore {
     /**
      * Stored values of a section.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string $section_id Section id
      * @param bool   $masked     Replace secrets with their masked copy
@@ -90,7 +90,7 @@ class SettingsStore {
      * Unknown sections and fields are ignored, so a stale client cannot write
      * arbitrary option keys.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array $incoming Changed values keyed by section id
      * @param array $extra    Own-option settings for listeners (tax rates, …)
@@ -124,7 +124,7 @@ class SettingsStore {
          * option (tax rates, role-based email templates, …) from the `$extra`
          * side-channel payload.
          *
-         * @since WPUF_SINCE
+         * @since 5.0.0
          *
          * @param array $saved    Saved values keyed by section id.
          * @param array $incoming Raw incoming section payload.
@@ -139,7 +139,7 @@ class SettingsStore {
      * Merge changed fields into a section option. Fields the section never
      * stored get their default (the legacy form posted every std).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string $section_id     Section id
      * @param array  $section_values Changed values
@@ -209,7 +209,7 @@ class SettingsStore {
      * and fire `wpuf_settings_saved`. The caller builds the values; nothing is
      * sanitized or merged here, so the stored bytes are what it wrote before.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string $section_id Section option name
      * @param mixed  $values     Section values
@@ -230,7 +230,7 @@ class SettingsStore {
     /**
      * Delete a section option (Tools > Reset Settings).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string $section_id Section option name
      *
@@ -244,7 +244,7 @@ class SettingsStore {
      * One key of a section option, or the default when it is not stored
      * (wpuf_get_option(): same keys, same fallback).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string $section_id Section option name
      * @param string $key        Field name
@@ -261,7 +261,7 @@ class SettingsStore {
      * `users_can_register`, `default_post_edit_rows`; on multisite
      * `registration` from the network options).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string $name     Option name
      * @param mixed  $fallback Value when the option is not stored
@@ -277,7 +277,7 @@ class SettingsStore {
      * Write a plain option (notice dismissals and other flags kept as their
      * own option, not in a settings section).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string    $name     Option name
      * @param mixed     $value    Value
@@ -292,7 +292,7 @@ class SettingsStore {
     /**
      * Remove a plain option.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string $name Option name
      *
@@ -305,7 +305,7 @@ class SettingsStore {
     /**
      * Set one key of a section option (wpuf_update_option()).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param string $section_id Section option name
      * @param string $key        Field name
@@ -334,7 +334,7 @@ class SettingsStore {
      * (Pro's functional field) wins, at the first one's position. Unnamed
      * fields (headers, html groupings) are kept.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array $fields Section field list
      *
@@ -365,7 +365,7 @@ class SettingsStore {
     /**
      * Find a field definition by name.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array  $fields     Section fields
      * @param string $field_name Field name
@@ -390,7 +390,7 @@ class SettingsStore {
      * range before still loads and the rest of the section still saves. A field
      * with `any_value` (options the screen fetches live) is not checked.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array $incoming Changed values keyed by section id
      *
@@ -440,7 +440,7 @@ class SettingsStore {
     /**
      * What is wrong with one value of a field, '' when it is fine.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param mixed $value Incoming value
      * @param array $field Field definition
@@ -538,7 +538,7 @@ class SettingsStore {
      * Whether an incoming value equals the stored one (lists in any order,
      * numbers and strings compared as text).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param mixed $value  Incoming value
      * @param mixed $stored Stored value
@@ -568,7 +568,7 @@ class SettingsStore {
      * list), then run the field's sanitize_callback, else a type default. JSON
      * bodies are not slashed, so values are not unslashed.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param mixed $value Raw value
      * @param array $field Field definition
@@ -623,7 +623,7 @@ class SettingsStore {
      * its label (older registrations). Pro registers the working version
      * without either.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array  $item      Field or section definition
      * @param string $label_key Key holding the label ('label' for fields, 'title' for sections)
@@ -646,7 +646,7 @@ class SettingsStore {
      * Not for display-only types, Pro previews, secrets, multiselects or
      * fields without a default.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array $field Field definition
      *
@@ -669,7 +669,7 @@ class SettingsStore {
     /**
      * Whether a field is a list multiselect (legacy `wpuf_settings_multiselect`).
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array $field Field definition
      *
@@ -683,7 +683,7 @@ class SettingsStore {
     /**
      * Whether a field holds a secret the screens only show masked.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param array $field Field definition
      *
@@ -706,7 +706,7 @@ class SettingsStore {
     /**
      * Replace secret values with their masked copy.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @param mixed $values Stored section values
      * @param array $fields Section fields
@@ -733,7 +733,7 @@ class SettingsStore {
      * Load the settings schema functions (also outside wp-admin, e.g. REST).
      * Runs once; the schema readers call it themselves.
      *
-     * @since WPUF_SINCE
+     * @since 5.0.0
      *
      * @return void
      */
