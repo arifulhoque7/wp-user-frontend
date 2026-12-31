@@ -164,6 +164,10 @@ Generated assets are gitignored, so a release only works if CI builds every Reac
    `QA_BASE_URL=http://site.test WPUF_E2E_WP_PATH=/path/to/site npx playwright test tests/releaseSmokeTest.spec.ts tests/aiFormBuilderTest.spec.ts --project=e2e`
    `releaseSmokeTest` (RS0002, RS0005, RS0007, RS0008) fails when a React screen does not mount, logs a JS error or a plugin asset returns 4xx/5xx.
 
+## Update check from 4.x (local)
+
+`tests/update/run.sh` builds a throwaway site with the last 4.x packages and sample data, updates it to this checkout (free first, then Pro first), opens the pages as each kind of visitor on both designs, compares every stored value and rolls back. Usage is at the top of the script; it needs WP-CLI, a MySQL server and the unpacked 4.x packages, and drops the database `wpuf_update_test`.
+
 ## Before Committing
 1. `composer phpcs` on changed PHP files (CI lints whole changed files on PHP 8.0).
 2. Build only the touched entry (`WPUF_ENTRY=<entry> pnpm run build:admin` / `build:frontend`, plus `node tools/admin-css/build.mjs <entry>` for admin CSS) and run the related jest suites and PHPUnit tests; full `pnpm build` once before handoff.
