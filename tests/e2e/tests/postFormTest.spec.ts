@@ -105,7 +105,7 @@ test.describe('Post-Forms', () => {
 
         await PostFormClass.createPageWithShortcodeGeneral(pfShortCode, 'Post Here');
 
-        await new BasicLogoutPage(page).logOut();
+        await new BasicLogoutPage(page).becomeVisitor();
     });
 
 
@@ -177,7 +177,7 @@ test.describe('Post-Forms', () => {
 
         await PostForm.createPageWithShortcodeGeneral(pfShortCode, 'GuestPostForm');
 
-        await new BasicLogoutPage(page).logOut();
+        await new BasicLogoutPage(page).becomeVisitor();
     });
 
     test('PF0009 : Guest is creating post from frontend', { tag: ['@Lite'] }, async () => {
@@ -317,7 +317,7 @@ test.describe('Post-Forms', () => {
 
     test('PF0025 : User edits their post from the frontend dashboard', { tag: ['@Lite', '@Test_PF0025'] }, async () => {
         // Switch from admin back to the post author.
-        await new BasicLogoutPage(page).logOut();
+        await new BasicLogoutPage(page).becomeVisitor();
         await new BasicLoginPage(page).basicLogin(Users.userEmail, Users.userPassword);
 
         const PostForm = new PostFormPage(page);

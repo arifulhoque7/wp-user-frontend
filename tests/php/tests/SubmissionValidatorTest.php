@@ -271,6 +271,55 @@ class SubmissionValidatorTest extends WP_UnitTestCase {
         $this->assertSame( '', $validator->validate( [ $url ], [ 'site' => 'HTTP://example.com' ] ) );
     }
 
+    /** 4.x had no server check, and the browser check accepts these: refusing them is a regression. */
+    public function test_url_path_may_hold_non_english_letters() {
+        $validator = new Submission_Validator();
+        $url       = $this->field( 'site', 'website_url', [ 'input_type' => 'url' ] );
+
+        $this->assertSame( '', $validator->validate( [ $url ], [ 'site' => 'https://example.com/%E0%A6%AC' ] ), 'encoded' );
+        $this->assertSame( '', $validator->validate( [ $url ], [ 'site' => 'https://example.com/বাংলা' ] ), 'as typed' );
+        $this->assertSame( '', $validator->validate( [ $url ], [ 'site' => 'https://example.com/?q=münchen' ] ), 'in the query' );
+    }
+
+    /**
+     * Forms saved on 4.x can hold an option value with a space at its end; it was accepted there.
+     *
+     * @dataProvider choice_templates
+     *
+     * @param string $template Field template
+     * @param bool   $many     Posts a list
+     */
+    public function test_an_option_value_with_an_outer_space_can_be_chosen( $template, $many ) {
+        $validator = new Submission_Validator();
+        $field     = $this->field( 'colour', $template, [ 'options' => [ 'Red ' => 'Red', ' Green' => 'Green', 'Blue' => 'Blue' ] ] );
+
+        foreach ( [ 'Blue', 'Red ', ' Green' ] as $value ) {
+            $this->assertSame( '', $validator->validate( [ $field ], [ 'colour' => $many ? [ $value ] : $value ] ), "'{$value}'" );
+        }
+
+        $this->assertSame( 'Choose one of the options in Colour.', $validator->validate( [ $field ], [ 'colour' => $many ? [ 'Pink ' ] : 'Pink ' ] ), 'still not any value' );
+    }
+
+    public function choice_templates() {
+        return [
+            'dropdown'     => [ 'dropdown_field', false ],
+            'radio'        => [ 'radio_field', false ],
+            'checkbox'     => [ 'checkbox_field', true ],
+            'multi-select' => [ 'multiple_select', true ],
+        ];
+    }
+
+    public function test_a_word_limit_counts_words_and_not_spaces() {
+        $validator = new Submission_Validator();
+        $note      = $this->field( 'note', 'textarea_field', [ 'content_restriction' => '3', 'restriction_to' => 'max', 'restriction_type' => 'word' ] );
+
+        $this->assertSame( '', $validator->validate( [ $note ], [ 'note' => 'one two three' ] ) );
+        $this->assertSame( 'Maximum 3 word is allowed for Note', $validator->validate( [ $note ], [ 'note' => 'one two three four' ] ) );
+
+        $this->assertSame( '', $validator->validate( [ $note ], [ 'note' => 'one  two three' ] ), 'two spaces' );
+        $this->assertNotSame( '', $validator->validate( [ $note ], [ 'note' => "one\ntwo\nthree\nfour\nfive" ] ), 'five words on lines' );
+    }
+
     public function test_choices_must_be_options_except_values_already_stored() {
         $validator = new Submission_Validator();
         $options   = [ 'red' => 'Red', 'blue' => 'Blue' ];

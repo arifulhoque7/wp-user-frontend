@@ -499,8 +499,14 @@ export class SettingsSetupPage extends Base {
         //Activate Plugin
         await this.validateAndFillStrings(Selectors.settingsSetup.pluginStatusCheck.fillLicenseKey, process.env.WPUF_PRO_LICENSE_KEY?.toString() || '');
         await this.page.waitForTimeout(200);
+        // Wait for the license server's answer, and show its message when it refuses the key.
+        const answered = this.page.waitForResponse(
+            (response) => 'POST' === response.request().method() && decodeURIComponent(response.url()).includes('wpuf/v1/license'),
+            { timeout: 60000 }
+        );
         await this.validateAndClick(Selectors.settingsSetup.pluginStatusCheck.submitLicenseKey);
-        await this.page.waitForTimeout(200);
+        const answer = await answered;
+        expect(answer.ok(), `License activation refused: ${answer.ok() ? '' : await answer.text()}`).toBeTruthy();
         await this.page.reload();
         await this.assertionValidate(Selectors.settingsSetup.pluginStatusCheck.activationRemaining);
         console.log('WPUF-Pro Status: License is Activated');
@@ -924,10 +930,12 @@ export class SettingsSetupPage extends Base {
         await this.validateAndClick(Selectors.resetWordpreseSite.reActivatePlugins);
         await this.validateAndFillStrings(Selectors.resetWordpreseSite.wpResetInputBox, 'reset');
         await this.validateAndClick(Selectors.resetWordpreseSite.wpResetSubmitButton);
-        await this.validateAndClick(Selectors.resetWordpreseSite.wpResetConfirmWordpressReset);
-        // WP Reset wipes the DB then reloads; poll until the site answers again
-        // instead of a fixed 20s sleep (same worst-case ceiling, faster when done).
-        await this.page.waitForTimeout(3000);
+        // WP Reset wipes the DB inside one form POST, then redirects. Wait for that page
+        // load: a login made while the POST still runs loses its session to the wipe.
+        await Promise.all([
+            this.page.waitForEvent('framenavigated', { predicate: (frame) => frame === this.page.mainFrame(), timeout: 60000 }),
+            this.validateAndClick(Selectors.resetWordpreseSite.wpResetConfirmWordpressReset),
+        ]);
         await waitForSiteReady(this.page, 60000);
 
         // The reset wipes the users/usermeta tables, so the current cookie (and any

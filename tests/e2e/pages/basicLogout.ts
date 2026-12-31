@@ -11,6 +11,17 @@ export class BasicLogoutPage extends Base {
         super(page);
     }
 
+    /**
+     * Go on as a visitor. The browser forgets the session but the server keeps it, so
+     * `basicLogin()` can restore it later; a real logout ends it and forces a new login.
+     * Use `logOut()` / `signOutFE()` only where the logout itself is under test.
+     */
+    async becomeVisitor() {
+        await this.page.context().clearCookies();
+        await this.navigateToURL(`${Urls.baseUrl}/wp-login.php?loggedout=true`);
+        await this.assertionValidate(Selectors.logout.basicLogout.logoutSuccess);
+    }
+
     async logOut() {
         await this.navigateToURL(this.wpAdminPage );
 

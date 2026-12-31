@@ -41,7 +41,7 @@ export class RegFormSettingsPage extends Base {
         }
 
         if (flag == false) {
-            await new BasicLogoutPage(this.page).logOut();
+            await new BasicLogoutPage(this.page).becomeVisitor();
         }
 
     }
@@ -63,7 +63,7 @@ export class RegFormSettingsPage extends Base {
             await this.validateAndClick(Selectors.logout.basicLogout.signOutButton);
             await new BasicLoginPage(this.page).basicLogin(Users.adminUsername, Users.adminPassword);
         } else {
-            await new BasicLogoutPage(this.page).logOut();
+            await new BasicLogoutPage(this.page).becomeVisitor();
             await new BasicLoginPage(this.page).basicLogin(Users.adminUsername, Users.adminPassword);
         }
         //Validate Registered User
@@ -134,7 +134,7 @@ export class RegFormSettingsPage extends Base {
         }
 
         if (flag == false) {
-            await new BasicLogoutPage(this.page).logOut();
+            await new BasicLogoutPage(this.page).becomeVisitor();
             await this.page.waitForTimeout(2000);
         }
     }
@@ -182,7 +182,7 @@ export class RegFormSettingsPage extends Base {
 
         await this.page.hover(Selectors.registrationForms.validateUserRegisteredAdminEnd.validateUserCreated)
         await this.validateAndClick(Selectors.regFormSettings.regSettingsSection.approveUser);
-        await new BasicLogoutPage(this.page).logOut();
+        await new BasicLogoutPage(this.page).becomeVisitor();
     }
 
     async validateLoginAfterApproval(userEmail: string, userPassword: string) {
@@ -227,7 +227,7 @@ export class RegFormSettingsPage extends Base {
         }
 
         if (flag == false) {
-            await new BasicLogoutPage(this.page).logOut();
+            await new BasicLogoutPage(this.page).becomeVisitor();
         }
     }
 
@@ -266,7 +266,7 @@ export class RegFormSettingsPage extends Base {
         }
 
         if (flag == false) {
-            await new BasicLogoutPage(this.page).logOut();
+            await new BasicLogoutPage(this.page).becomeVisitor();
         }
     }
 
@@ -300,7 +300,7 @@ export class RegFormSettingsPage extends Base {
         }
 
         if (flag == false) {
-            await new BasicLogoutPage(this.page).logOut();
+            await new BasicLogoutPage(this.page).becomeVisitor();
         }
     }
 
@@ -329,7 +329,7 @@ export class RegFormSettingsPage extends Base {
         }
 
         if (flag == false) {
-            await new BasicLogoutPage(this.page).logOut();
+            await new BasicLogoutPage(this.page).becomeVisitor();
         }
     }
 
@@ -359,7 +359,7 @@ export class RegFormSettingsPage extends Base {
         }
 
         if (flag == false) {
-            await new BasicLogoutPage(this.page).logOut();
+            await new BasicLogoutPage(this.page).becomeVisitor();
         }
     }
 
@@ -392,7 +392,7 @@ export class RegFormSettingsPage extends Base {
         }
 
         if (flag == false) {
-            await new BasicLogoutPage(this.page).logOut();
+            await new BasicLogoutPage(this.page).becomeVisitor();
         }
     }
 
@@ -432,7 +432,7 @@ export class RegFormSettingsPage extends Base {
         }
 
         if (flag == false) {
-            await new BasicLogoutPage(this.page).logOut();
+            await new BasicLogoutPage(this.page).becomeVisitor();
         }
     }
 
@@ -467,7 +467,7 @@ export class RegFormSettingsPage extends Base {
         }
 
         if (flag == false) {
-            await new BasicLogoutPage(this.page).logOut();
+            await new BasicLogoutPage(this.page).becomeVisitor();
         }
     }
 
@@ -497,7 +497,7 @@ export class RegFormSettingsPage extends Base {
         }
 
         if (flag == false) {
-            await new BasicLogoutPage(this.page).logOut();
+            await new BasicLogoutPage(this.page).becomeVisitor();
         }
     }
 
@@ -527,7 +527,7 @@ export class RegFormSettingsPage extends Base {
         }
 
         if (flag == false) {
-            await new BasicLogoutPage(this.page).logOut();
+            await new BasicLogoutPage(this.page).becomeVisitor();
         }
     }
 
@@ -828,7 +828,7 @@ export class RegFormSettingsPage extends Base {
         }
 
         if (flag == false) {
-            await new BasicLogoutPage(this.page).logOut();
+            await new BasicLogoutPage(this.page).becomeVisitor();
         }
     }
 
@@ -940,7 +940,7 @@ export class RegFormSettingsPage extends Base {
         }
 
         if (flag == false) {
-            await new BasicLogoutPage(this.page).logOut();
+            await new BasicLogoutPage(this.page).becomeVisitor();
         }
     }
 
@@ -1055,7 +1055,7 @@ export class RegFormSettingsPage extends Base {
         }
 
         if (flag == false) {
-            await new BasicLogoutPage(this.page).logOut();
+            await new BasicLogoutPage(this.page).becomeVisitor();
         }
     }
 
@@ -1100,7 +1100,7 @@ export class RegFormSettingsPage extends Base {
 
 
 
-        await new BasicLogoutPage(this.page).logOut();
+        await new BasicLogoutPage(this.page).becomeVisitor();
 
         return activationLink;
     }
@@ -1304,7 +1304,7 @@ export class RegFormSettingsPage extends Base {
                 await this.validateAndClick(Selectors.regFormSettings.saveButton);
                 flag = await this.waitForFormSaved(Selectors.regFormSettings.formSaved, Selectors.regFormSettings.saveButton);
             }
-            await new BasicLogoutPage(this.page).logOut();
+            await new BasicLogoutPage(this.page).becomeVisitor();
         }
     }
 
@@ -1354,7 +1354,7 @@ export class RegFormSettingsPage extends Base {
         }
 
         if (flag == false) {
-            await new BasicLogoutPage(this.page).logOut();
+            await new BasicLogoutPage(this.page).becomeVisitor();
         }
     }
 

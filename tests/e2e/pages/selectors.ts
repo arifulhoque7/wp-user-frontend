@@ -289,7 +289,7 @@ export const Selectors = {
             logoutButton: '//a[@class="ab-item" and contains(text(), "Log Out")]',
 
             // Validate LOGOUT
-            logoutSuccess: '//p[normalize-space(text())="You are now logged out."]',
+            logoutSuccess: '//*[self::p or contains(@class,"wpuf-message")][normalize-space()="You are now logged out."]',
             signOutButton: '(//a[normalize-space()="Log out"])[1]',
 
         },
@@ -2290,6 +2290,25 @@ export const Selectors = {
         dialog: '.wpuf-dialog',
         dialogCancel: '.wpuf-dialog .wpuf-dialog__btn--outline',
         postTitleInput: 'input[name="post_title"]',
+    },
+
+    /*********************************/
+    /**** Member's money journey *****/
+    /*********************************/
+    memberJourney: {
+        main: 'main',
+        postTitle: 'role=textbox[name=/^Post Title/]',
+        postContent: 'role=textbox[name=/^Post Content/]',
+        submit: 'role=button[name="Submit"s]',
+        orderTotal: '//*[normalize-space()="Total"]/following-sibling::*[1]',
+        couponOpen: 'role=button[name="Have a discount code?"]',
+        couponInput: '//button[normalize-space()="Apply"]/preceding::input[1]',
+        couponApply: 'role=button[name="Apply"s]',
+        bankRadio: 'role=radio[name=/^Bank Payment/]',
+        pay: 'role=button[name="Continue to Payment"]',
+        packActive: 'text="You have a subscription pack activated."',
+        cancelPack: 'role=button[name="Cancel subscription"]',
+        cancelQuestion: 'text="Cancel this subscription?"',
     },
 
     /*********************************/

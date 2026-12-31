@@ -90,9 +90,12 @@ class ProLegacyScriptRestRoutesTest extends WP_UnitTestCase {
     }
 
     public function test_comment_routes_need_a_moderator() {
-        if ( ! class_exists( 'WPUF_Comments' ) ) {
-            $this->markTestSkipped( 'Comments module is not active.' );
-        }
+        // The module is off in the test site: load it and register its routes here.
+        require_once WPUF_PRO_ROOT . '/modules/comments/comments.php';
+        new WPUF_Comments();
+        global $wp_rest_server;
+        $wp_rest_server = new WP_REST_Server(); // phpcs:ignore WordPress.WP.GlobalVariablesOverride.Prohibited
+        do_action( 'rest_api_init' );
 
         $post    = self::factory()->post->create( [ 'post_author' => self::factory()->user->create( [ 'role' => 'author' ] ) ] );
         $comment = self::factory()->comment->create( [ 'comment_post_ID' => $post ] );

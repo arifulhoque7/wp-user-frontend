@@ -493,9 +493,9 @@ export class RegFormPage extends Base {
         // field validates — wait for it to enable, then click ONCE. On success the
         // page navigates away (Dokan seller-setup wizard), so a second click would
         // hang on a button that no longer exists (the CI 3-min RF0009 timeout).
-        const registerEnabled = this.page.locator(`${Selectors.vendorRegistrationForms.dokanVendor.frontendForm.registerButton}[not(@disabled)]`);
-        await registerEnabled.waitFor({ timeout: 30000 });
-        await registerEnabled.click();
+        const registerButton = this.page.locator(Selectors.vendorRegistrationForms.dokanVendor.frontendForm.registerButton);
+        await expect(registerButton).toBeEnabled({ timeout: 30000 });
+        await registerButton.click();
         await this.page.waitForURL(/dokan-seller-setup|wpuf-registration-success|account/, { timeout: 60000 });
         return true;
     }
@@ -634,7 +634,7 @@ export class RegFormPage extends Base {
 
 
 
-        await new BasicLogoutPage(this.page).logOut();
+        await new BasicLogoutPage(this.page).becomeVisitor();
 
         return activationLink;
     }
@@ -845,7 +845,7 @@ export class RegFormPage extends Base {
 
 
 
-        await new BasicLogoutPage(this.page).logOut();
+        await new BasicLogoutPage(this.page).becomeVisitor();
 
         return activationLink;
     }
