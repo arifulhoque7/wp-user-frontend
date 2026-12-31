@@ -4,6 +4,7 @@ import { test, expect, type Page } from '@playwright/test';
 import { Selectors } from './selectors';
 import { SettingsSetupPage } from './settingsSetup';
 import { Base } from './base';
+import { Urls } from '../utils/testData';
 import {
     authFileFor,
     ensureAuthDir,
@@ -31,6 +32,13 @@ export class BasicLoginPage extends Base {
         // Fast path: re-inject a previously saved session for this role instead
         // of typing credentials again. Falls through to UI login if none/stale.
         if (await this.restoreSession(adminEmail)) {
+            return;
+        }
+
+        // No usable session: sign in with one request instead of typing. The form
+        // below stays as the fallback (and for WPUF_DISABLE_SESSION_REUSE=1).
+        if (await this.requestLogin(adminEmail, adminPassword)) {
+            await this.saveSession(adminEmail);
             return;
         }
 
@@ -115,6 +123,30 @@ export class BasicLoginPage extends Base {
             return false;
         } catch (error) {
             console.log('\x1b[33m%s\x1b[0m', `⚠️  Could not reuse session for ${identifier}: ${error}`);
+            return false;
+        }
+    }
+
+    /**
+     * Post the credentials to wp-login.php in the page's own context (it shares the
+     * browser's cookies). True only when wp-admin then opens without a login prompt.
+     */
+    async requestLogin(email: string, password: string): Promise<boolean> {
+        if (!sessionReuseEnabled()) {
+            return false;
+        }
+        try {
+            const context = this.page.context();
+            await context.clearCookies();
+            await context.request.post(`${Urls.baseUrl}/wp-login.php`, {
+                form: { log: email, pwd: password, rememberme: 'forever', 'wp-submit': 'Log In' },
+                headers: { Origin: Urls.baseUrl, Referer: `${Urls.baseUrl}/wp-login.php` },
+                maxRedirects: 0,
+            });
+            const signedIn = (await context.cookies()).some((cookie) => cookie.name.startsWith('wordpress_logged_in_'));
+            return signedIn && (await this.isLoggedIn());
+        } catch (error) {
+            console.log('\x1b[33m%s\x1b[0m', `⚠️  Request login for ${email} failed, using the form: ${error}`);
             return false;
         }
     }

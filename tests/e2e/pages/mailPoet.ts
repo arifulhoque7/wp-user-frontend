@@ -116,7 +116,7 @@ export class MailPoetPage extends Base {
      * Throws if an explicit `wpuf-error` is shown — that is a real failure, never masked.
      */
     async registerVisitorAndValidate(email: string, password: string): Promise<boolean> {
-        await new BasicLogoutPage(this.page).logOut();
+        await new BasicLogoutPage(this.page).becomeVisitor();
 
         await this.navigateToURL(this.newRegFormPage);
         await this.page.fill(Selectors.regFormSettings.inputEmail, email);

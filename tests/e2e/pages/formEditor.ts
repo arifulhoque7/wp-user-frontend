@@ -3,6 +3,7 @@ dotenv.config({ quiet: true });
 import { expect, request, type Page } from '@playwright/test';
 import { Selectors } from './selectors';
 import { Base } from './base';
+import { wpLoginForm } from '../utils/wpLoginForm';
 import { Urls } from '../utils/testData';
 
 /**
@@ -1057,18 +1058,7 @@ export class FormEditorPage extends Base {
         const subscriberPage = await context.newPage();
 
         try {
-            await subscriberPage.goto( `${ Urls.baseUrl }/wp-login.php` );
-            await subscriberPage.locator( '#user_login' ).fill( username );
-            await subscriberPage.locator( '#user_pass' ).fill( password );
-            // Wait for the login POST to land — navigating straight away races the
-            // submit and can cancel it, leaving the context logged out so the
-            // builder URL just bounces back to wp-login.
-            // WPUF can redirect a subscriber anywhere after login, so wait for the
-            // login screen itself to go away rather than for a specific URL.
-            await Promise.all( [
-                subscriberPage.waitForURL( ( url ) => ! url.pathname.includes( 'wp-login.php' ), { timeout: 30000 } ),
-                subscriberPage.locator( '#wp-submit' ).click(),
-            ] );
+            await wpLoginForm( subscriberPage, Urls.baseUrl, username, password );
 
             await subscriberPage.goto( this.accessFormWithId + formId );
 

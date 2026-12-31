@@ -59,6 +59,9 @@ export class PostFormSettingsPage extends Base {
             // Go to post forms page
             await this.navigateToURL(this.wpufPostFormPage);
 
+            // Search first: with many forms an older one is not on the list's first page.
+            await this.validateAndFillStrings(Selectors.postFormGaps.formList.searchInput, formName);
+
             // Click on the form name
             try {
                 await this.validateAndClick(Selectors.postFormSettings.clickForm(formName));

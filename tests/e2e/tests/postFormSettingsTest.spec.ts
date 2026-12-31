@@ -533,7 +533,7 @@ test.describe('Post Form Settings Tests', () => {
         const postFormSettings = new PostFormSettingsPage(page);
         await postFormSettings.enablePayPerPost(formName, '2.00', 'Order Received');
         const BasicLogout = new BasicLogoutPage(page);
-        await BasicLogout.logOut();
+        await BasicLogout.becomeVisitor();
     });
 
     test('PFS0058 : User is creating post with payment', { tag: ['@Lite'] }, async () => {
@@ -556,7 +556,7 @@ test.describe('Post Form Settings Tests', () => {
         const postFormSettings = new PostFormSettingsPage(page);
         await postFormSettings.acceptPayment();
         const BasicLogout = new BasicLogoutPage(page);
-        await BasicLogout.logOut();
+        await BasicLogout.becomeVisitor();
     });
 
     test('PFS0060 : User is validating paid post is live', { tag: ['@Lite'] }, async () => {
@@ -682,7 +682,7 @@ test.describe('Post Form Settings Tests', () => {
         const postFormSettings = new PostFormSettingsPage(page);
         await postFormSettings.settingUserComment(formName, 'open', postTitle, postContent, postExcerpt);
         const BasicLogout = new BasicLogoutPage(page);
-        await BasicLogout.logOut();
+        await BasicLogout.becomeVisitor();
     });
 
     test('PFS0081 : User is validating user comment is enabled', { tag: ['@Lite'] }, async () => {
@@ -702,7 +702,7 @@ test.describe('Post Form Settings Tests', () => {
         const postFormSettings = new PostFormSettingsPage(page);
         await postFormSettings.settingUserComment(formName, 'closed', postTitle, postContent, postExcerpt);
         const BasicLogout = new BasicLogoutPage(page);
-        await BasicLogout.logOut();
+        await BasicLogout.becomeVisitor();
     });
 
     test('PFS0083 : User is validating user comment is disabled', { tag: ['@Lite'] }, async () => {

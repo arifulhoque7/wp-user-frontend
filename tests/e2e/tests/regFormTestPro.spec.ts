@@ -106,7 +106,7 @@ test.describe('Registration-Forms', () => {
         //Change Registration settings
         await SettingsSetup.changeSettingsSetRegistrationPage(regFormPageTitle);
 
-        await new BasicLogoutPage(page).logOut();
+        await new BasicLogoutPage(page).becomeVisitor();
     });
 
 
@@ -140,7 +140,7 @@ test.describe('Registration-Forms', () => {
         // Change Registration settings
         await RegForm.createRegistrationPageUsingShortcodeLite(VendorRegistrationForm.dokanVendorFormName, VendorRegistrationForm.dokanVendorPageTitle);
         
-        await new BasicLogoutPage(page).logOut();
+        await new BasicLogoutPage(page).becomeVisitor();
     });
 
     test('RF0009 : User registering as Dokan Vendor FE', { tag: ['@Pro', '@Vendor'] }, async () => {
@@ -192,7 +192,7 @@ test.describe('Registration-Forms', () => {
         // Change Registration settings
         await RegForm.createRegistrationPageUsingShortcodeLite(VendorRegistrationForm.wcVendorFormName, VendorRegistrationForm.wcVendorPageTitle);
         
-        await new BasicLogoutPage(page).logOut();
+        await new BasicLogoutPage(page).becomeVisitor();
     });
 
     test('RF0014 : User registering as WC Vendor and validates email verification', { tag: ['@Pro', '@Vendor'] }, async () => {
@@ -266,7 +266,7 @@ test.describe('Registration-Forms', () => {
         // Create WCFM Membership Registration Page
         await RegForm.createWcfmMemberRegistrationPage(VendorRegistrationForm.wcfmMemberFormName, VendorRegistrationForm.wcfmMemberPageTitle);
 
-        await new BasicLogoutPage(page).logOut();
+        await new BasicLogoutPage(page).becomeVisitor();
     });
 
     test('RF0021 : User registering as WCFM Member and validates email verification', { tag: ['@Pro', '@Vendor'] }, async () => {

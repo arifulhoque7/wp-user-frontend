@@ -14,6 +14,7 @@ Owns the automated test strategy for **WP User Frontend Lite + Pro**. Layers, ch
 | Playwright e2e (UI) | `tests/e2e/tests/*.spec.ts`, POM `tests/e2e/pages/` | project `e2e` (sharded) after project `setup` |
 | REST API (`wpuf/v1`, no browser) | `tests/e2e/tests/api/wpufRestApi.spec.ts` (AP0001-AP0015), client `pages/api/WpufApi.ts` | project `api` |
 | Parity (develop site vs branch site) | `tests/e2e/parity/*.spec.ts`, POM `pages/parity.ts`, WP-CLI helpers `parity/wp/*.php`, fixtures `parity/fixtures/` | project `parity` (local gate, not in CI) |
+| Update from 4.x | `tests/update/` (`run.sh` seeds a throwaway 4.x site, updates it, checks data and pages) | usage at the top of `run.sh` |
 | Contract snapshots | `tests/contracts/` (static hooks, endpoints, runtime recorder, diff), see its README | PHP scripts / mu-plugin |
 
 Consult `wpuf-frontend-dev` / `wpuf-backend-dev` for app internals and `wpuf-code-review`
@@ -60,11 +61,15 @@ Current state and priority gaps (keep this map in sync as you add tests):
 | Release package smoke (screens mount, no JS errors, no asset 4xx/5xx) | ✅ | `releaseSmokeTest` (RS0002, RS0005, RS0007, RS0008) |
 | REST API (`wpuf/v1`) | 🟡 AP0001-AP0015 | `tests/api/wpufRestApi.spec.ts`; per-route permissions in PHPUnit (`RestRoutesPermissionTest`, `PlatformRestTest`) |
 | Hooks keep firing / stored data unchanged | ✅ | parity `hookBridge`, `noopSave`, `contracts`, `security`, `health`; PHPUnit `ClassicHooksKeptTest`, store tests |
-| Subscriptions (free/paid/recurring, limits, cancel) | 🟡 bank transfer only | `subscriptionTest` |
+| Subscriptions (free/paid/recurring, limits, cancel) | 🟡 bank transfer only | `subscriptionTest` (as admin), `memberJourneyTest` (as a member); PHPUnit `PackMemberRulesTest` |
 | **Payments: Stripe / PayPal** | 🔴 gap, build first | keys already in `.env-example` |
-| **Coupons & Tax** | 🔴 gap | Pro `Coupons`, `Tax` |
-| **Content / menu / taxonomy restriction** | 🟡 field visibility / role-based only | Pro restriction modules |
-| **Pro modules**: User Directory, Private Message, Social Login, SMS, other email marketing (Mailchimp / GetResponse / ConvertKit / Campaign Monitor), Zapier/N8N, SEO, Reports, User Activity/Analytics, BuddyPress, PMPro, Comments | 🔴 mostly untested (module screens only open) | Pro `modules/*` |
+| Update from 4.x (both orders, both designs, rollback, stored data unchanged) | ✅ local script, not in CI | `tests/update/run.sh`; data updates in PHPUnit `UpgradeRoutinesTest` |
+| Two-factor sign-in | 🟡 PHPUnit only (`LoginRestTest`, `TwoFactorSignInRulesTest`, `ProEmailTwoFactorTest`) | free `TwoFactor`, Pro e-mail codes |
+| Post expiration | ✅ PHPUnit (`ProPostExpirationTest`, `PackMemberRulesTest`) | Pro `Post_Expiration` |
+| **Coupons & Tax** | 🟡 coupon rules in PHPUnit (`ProCouponRulesTest`, `ProCouponLimitsTest`), checkout in `memberJourneyTest` (MJ0006); tax rates and amounts in `ProTaxRulesTest` | Pro `Coupons`, `Tax` |
+| **Content / menu / taxonomy restriction** | 🟡 post restriction, view control and shortcodes on the new UI in PHPUnit (`ProRestrictionMatrixTest`), terms, menus, REST and excerpt (`ProTaxonomyMenuRestrictionTest`); the browser is a gap | Pro restriction modules |
+| Frontend edit permission, form entry limit and schedule | ✅ PHPUnit | `FrontendEditPermissionTest`, `FormEntryLimitTest`, `FormScheduleTest`, `FormScheduleRulesTest` |
+| **Pro modules**: User Directory, Private Message, Social Login, SMS, other email marketing (Mailchimp / GetResponse / ConvertKit / Campaign Monitor), Zapier/N8N, SEO, Reports, User Activity/Analytics, BuddyPress, PMPro, Comments | 🔴 mostly untested (module screens only open); PHPUnit covers Private Message rules (`ProPrivateMessageTest`, `ProPrivateMessageRulesTest`), what SMS, Zapier, Kit and GetResponse send (`ProModuleDeliveryTest`), Social Login account rules (`ProSocialLoginRulesTest`), and account approval, comment moderation, bulk restriction and expiry mails (`ProAccountAndModerationRulesTest`) | Pro `modules/*` |
 | **Integrations**: Elementor, Events Calendar | 🔴 gap | `includes/Integrations` (free + Pro) |
 | **Negative / security / authorization in the UI** | 🟡 `@Negative` handful; parity `security` | all areas |
 

@@ -229,9 +229,9 @@ jobs:
           - group: form-editor
             files: tests/formEditorTest.spec.ts tests/allFieldTypesTest.spec.ts
             extra_plugins: ''
-          # 67 tests — subscriptions, pay-per-post, expiration, view control.
+          # 73 tests — subscriptions, a member's pack journey, pay-per-post, expiration, view control.
           - group: monetization
-            files: tests/subscriptionTest.spec.ts tests/postFormPricingTestPro.spec.ts tests/postFormExpirationTestPro.spec.ts tests/postFormViewControlTestPro.spec.ts
+            files: tests/subscriptionTest.spec.ts tests/memberJourneyTest.spec.ts tests/postFormPricingTestPro.spec.ts tests/postFormExpirationTestPro.spec.ts tests/postFormViewControlTestPro.spec.ts
             extra_plugins: ''
           # The React AI form builder and the release smoke checks.
           - group: ai-smoke

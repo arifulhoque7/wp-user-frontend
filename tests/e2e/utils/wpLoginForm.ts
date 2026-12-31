@@ -1,7 +1,21 @@
 import { type Page } from '@playwright/test';
 
 /**
- * Log in through wp-login.php and wait until the browser has left it.
+ * Sign the page's context in with one POST to wp-login.php: no form, no typing.
+ * True when WordPress set its login cookie. The page itself does not move.
+ */
+export async function wpLoginRequest( page: Page, baseUrl: string, login: string, password: string ): Promise<boolean> {
+    const context = page.context();
+    await context.request.post( `${ baseUrl }/wp-login.php`, {
+        form: { log: login, pwd: password, rememberme: 'forever', 'wp-submit': 'Log In' },
+        headers: { Origin: baseUrl, Referer: `${ baseUrl }/wp-login.php` },
+        maxRedirects: 0,
+    } );
+    return ( await context.cookies( baseUrl ) ).some( ( cookie ) => cookie.name.startsWith( 'wordpress_logged_in_' ) );
+}
+
+/**
+ * Log in and open the home page: by request, or through the form when that is refused.
  *
  * wp-login.php empties `#user_pass` about 200ms after the page loads (its
  * focus script). Under load a fill could land before that timer and be wiped,
@@ -10,6 +24,11 @@ import { type Page } from '@playwright/test';
  * right before the click.
  */
 export async function wpLoginForm( page: Page, baseUrl: string, login: string, password: string ) {
+    if ( await wpLoginRequest( page, baseUrl, login, password ).catch( () => false ) ) {
+        await page.goto( baseUrl, { waitUntil: 'load' } );
+        return;
+    }
+
     await page.goto( `${ baseUrl }/wp-login.php`, { waitUntil: 'load' } );
     await page.waitForTimeout( 500 );
 

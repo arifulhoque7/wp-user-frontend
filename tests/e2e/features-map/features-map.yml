@@ -893,6 +893,20 @@ features:
   - id: BQ0004
     name: Keyboard focus on a dashboard link shows the neutral ring, not the browser blue outline
 
+  # An ordinary member buys, uses and cancels a pack — memberJourneyTest.spec.ts
+  - id: MJ0001
+    name: A form that needs a pack is closed to a member without one
+  - id: MJ0002
+    name: Paying by bank gives no pack until the admin accepts it
+  - id: MJ0003
+    name: The accepted payment activates the pack
+  - id: MJ0004
+    name: The pack lets the member post, and only as often as it allows
+  - id: MJ0005
+    name: Cancelling ends the pack and closes the form
+  - id: MJ0006
+    name: A coupon lowers the total; a wrong code changes nothing (Pro)
+
   # New post form editor (builder chrome + frontend output) — formEditorTest.spec.ts
   - id: FE0000
     name: Admin creates a blank post form to exercise the editor

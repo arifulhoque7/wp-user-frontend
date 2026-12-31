@@ -564,9 +564,11 @@ test.describe('Onboarding Wizard Tests', () => {
         await expect(notice).toBeVisible();
         await expect(notice).toContainText('PayPal');
 
-        // These cards are a smaller decision than the feature cards, so they stay compact.
+        // These cards are a smaller decision than the feature cards, so they stay compact. The
+        // row is as tall as its tallest card: 150px when Stripe's module is off and its card
+        // also says so with a link to Modules.
         for (const card of cards) {
-            expect(card.height, `${card.label} card should stay compact`).toBeLessThanOrEqual(130);
+            expect(card.height, `${card.label} card should stay compact`).toBeLessThanOrEqual(160);
         }
     });
 

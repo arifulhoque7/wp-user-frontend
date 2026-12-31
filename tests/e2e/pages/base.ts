@@ -608,11 +608,12 @@ export class Base {
         }
     }
 
-    // Helper function to generate words with minimum length
+    // A random word of letters only: some faker words have a hyphen ("uh-huh"), which the
+    // Instagram username field rightly refuses.
     generateWordWithMinLength(minLength: number = 5): string {
-        let word = faker.word.words(1);
+        let word = '';
         while (word.length < minLength) {
-            word = faker.word.words(1);
+            word = faker.word.words(1).replace(/[^a-z]/gi, '');
         }
         return word;
     }
